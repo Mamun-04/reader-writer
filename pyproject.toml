@@ -3,9 +3,9 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "tuition-report-reader"
+name = "reader-writer"
 version = "0.1.0"
-description = "Reads scanned tuition progress forms with Claude, checks the result in code and measures how often it is right."
+description = "Reads scanned forms with Claude, checks the result in code and measures how often it is right."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = ["anthropic>=2.25,<3", "pydantic>=2.7,<3"]

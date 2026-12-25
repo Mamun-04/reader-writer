@@ -1,11 +1,12 @@
-# Tuition report reader
+# Reader & Writer
 
-Tuition centres still record pupils' progress on paper. This project reads a scanned progress form
-with Claude, checks the result in plain Python, and holds anything doubtful for a person to look at.
-It also measures how often it is right.
+Plenty of information still lives on paper forms. This project reads a scanned form with Claude, checks
+the result in plain Python, and holds anything doubtful for a person to look at. It also measures how
+often it is right. The example forms are made-up tuition progress reports.
 
-> **Status: in progress.** The data model, scoring and evaluation are in place. The reader, checks
-> and gate are being written, so there are no results yet.
+> **Status: in progress.** The data model, checks, scoring and evaluation are in place. The
+> reader, the second-read step and the writer, which will turn a checked form into a short report,
+> are still to come, so there are no results yet.
 
 ## How it works
 
