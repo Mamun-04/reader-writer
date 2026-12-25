@@ -1,11 +1,14 @@
 """Send one scanned form to Claude and get back a validated Extraction."""
 
+import base64
 from pathlib import Path
 
 import anthropic
+from pydantic import ValidationError
 
-from .config import FAST_MODEL
-from .models import Reading
+from .config import FAST_MODEL, MAX_TOKENS
+from .models import Extraction, Reading
+from .prompts import SYSTEM_PROMPT, USER_PROMPT
 
 
 class ReadError(Exception):
@@ -17,21 +20,40 @@ def read_form(
 ) -> Reading:
     """Read one PDF. The API key comes from the ANTHROPIC_API_KEY environment variable.
 
-    TODO, in order:
-      1. Use the client passed in, or create anthropic.Anthropic(). It already retries dropped
-         connections, rate limits and server errors, so no retry loop is needed.
-      2. Base64-encode the file and call client.messages.parse(...) with:
-           - model, max_tokens=MAX_TOKENS, system=SYSTEM_PROMPT
-           - one user message holding a "document" block (the PDF) and then a "text" block
-             (USER_PROMPT)
-           - output_format=Extraction, so the SDK validates the answer against models.py
-      3. Raise ReadError if stop_reason is not "end_turn" or parsed_output is None.
-         A long form cut off at max_tokens can also fail validation inside parse():
-         turn pydantic.ValidationError into a ReadError too.
-      4. Return a Reading with the extraction, the `model` argument (it is the key used for
-         prices) and the token counts from .usage.
-
     Docs: https://platform.claude.com/docs/en/build-with-claude/pdf-support
           https://platform.claude.com/docs/en/build-with-claude/structured-outputs
     """
-    raise NotImplementedError("read_form")
+    # The tests pass in a fake client. The real one retries dropped connections by itself.
+    if client is None:
+        client = anthropic.Anthropic()
+
+    # JSON can't hold raw file bytes, so base64 turns the PDF into plain characters.
+    pdf_data = base64.b64encode(pdf_path.read_bytes()).decode()
+
+    document = {
+        "type": "document",
+        "source": {"type": "base64", "media_type": "application/pdf", "data": pdf_data},
+    }
+    instruction = {"type": "text", "text": USER_PROMPT}
+
+    try:
+        response = client.messages.parse(
+            model=model,
+            max_tokens=MAX_TOKENS,
+            system=SYSTEM_PROMPT,
+            messages=[{"role": "user", "content": [document, instruction]}],
+            output_format=Extraction,
+        )
+    except ValidationError as error:
+        raise ReadError(f"The answer did not match the model: {error}") from error
+
+    # "end_turn" means Claude finished normally: no refusal, not cut off.
+    if response.stop_reason != "end_turn" or response.parsed_output is None:
+        raise ReadError(f"No usable answer (stop reason: {response.stop_reason})")
+
+    return Reading(
+        extraction=response.parsed_output,
+        model=model,
+        input_tokens=response.usage.input_tokens,
+        output_tokens=response.usage.output_tokens,
+    )

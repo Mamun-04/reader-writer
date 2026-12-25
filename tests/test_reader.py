@@ -4,12 +4,11 @@ import base64
 from types import SimpleNamespace
 
 import pytest
-from helpers import form, todo
+from helpers import form
 
 from report_reader.models import Extraction
 from report_reader.reader import ReadError, read_form
 
-pytestmark = todo
 
 
 class FakeClient:
