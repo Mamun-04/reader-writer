@@ -53,7 +53,9 @@ def check_form(
 
     # NAME_IN_COMMENT
     if cleaned.names_removed:
-        flags.append(Flag(code="NAME_IN_COMMENT", severity=Severity.WARN, detail="A name was removed"))
+        flags.append(
+            Flag(code="NAME_IN_COMMENT", severity=Severity.WARN, detail="A name was removed")
+        )
 
     # PROMPT_INJECTION
     if cleaned.text_contains_instructions:
@@ -64,6 +66,16 @@ def check_form(
                 detail="Some writing on the form tries to give the AI instructions",
             )
         )
+
+    # SUBJECT_MISSING
+    if not cleaned.subject:
+        flags.append(
+            Flag(code="SUBJECT_MISSING", severity=Severity.HOLD, detail="Subject not written")
+        )
+
+    # MONTH_MISSING
+    if not cleaned.month:
+        flags.append(Flag(code="MONTH_MISSING", severity=Severity.HOLD, detail="Month not written"))
 
     # Pick the outcome
     severities = [flag.severity for flag in flags]
