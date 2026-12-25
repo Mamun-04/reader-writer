@@ -1,0 +1,33 @@
+{
+ "pupils": {
+  "P1112": {
+   "subject": "Maths",
+   "tutor_id": "T3081"
+  },
+  "P1479": {
+   "subject": "Maths",
+   "tutor_id": "T3081"
+  },
+  "P1778": {
+   "subject": "English",
+   "tutor_id": "T3081"
+  },
+  "P1689": {
+   "subject": "Science",
+   "tutor_id": "T3092"
+  }
+ },
+ "tutors": {
+  "T3081": {
+   "subjects": [
+    "Maths",
+    "English"
+   ]
+  },
+  "T3092": {
+   "subjects": [
+    "Science"
+   ]
+  }
+ }
+}

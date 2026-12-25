@@ -1,0 +1,16 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# never commit scans of real forms, or anything read from them
+/private/
+
+# python
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/

@@ -1,0 +1,2229 @@
+{
+ "A01-bw-perfect": {
+  "title": "Brightway form, 1-to-10 scores, perfect",
+  "template": "brightway",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P2401",
+    "tutor_id": "T3081",
+    "subject": "Maths",
+    "month": "November"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Effort",
+     "kind": "number",
+     "scale_max": 10,
+     "value": 7
+    },
+    {
+     "label": "Homework",
+     "kind": "number",
+     "scale_max": 10,
+     "value": 8
+    },
+    {
+     "label": "Class participation",
+     "kind": "number",
+     "scale_max": 10,
+     "value": 6
+    },
+    {
+     "label": "Behaviour",
+     "kind": "number",
+     "scale_max": 10,
+     "value": 9
+    },
+    {
+     "label": "Understanding",
+     "kind": "number",
+     "scale_max": 10,
+     "value": 7
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Algebra check",
+      "date": "08/11",
+      "score": 31,
+      "out_of": 40
+     }
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Graphs quiz",
+      "date": "22/11",
+      "score": 16,
+      "out_of": 20
+     }
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Sketching test",
+      "date": "28/11",
+      "score": 12,
+      "out_of": 15
+     }
+    },
+    {
+     "label": "Topics covered",
+     "kind": "topics",
+     "value": [
+      "Quadratic equations",
+      "Simultaneous equations",
+      "Graph sketching"
+     ]
+    },
+    {
+     "label": "Targets",
+     "kind": "text",
+     "value": [
+      "Show full working",
+      "Practise past papers",
+      "Check answers"
+     ]
+    },
+    {
+     "label": "Comment",
+     "kind": "text",
+     "value": "The pupil has made good progress this month and is more confident with quadratics and simultaneous equations. Effort has been consistent in every session and homework has mostly been handed in on time. The main thing to work on is showing more working out, as a few marks were lost for jumping steps in the algebra test. We will practise exam style questions next month."
+    }
+   ]
+  }
+ },
+ "A02-bw-dim-photo": {
+  "title": "Brightway form, rough scan (a little skewed), blue biro",
+  "template": "brightway",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P2402",
+    "tutor_id": "T3092",
+    "subject": "Science",
+    "month": "November"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Effort",
+     "kind": "number",
+     "scale_max": 10,
+     "value": 8
+    },
+    {
+     "label": "Homework",
+     "kind": "number",
+     "scale_max": 10,
+     "value": 5
+    },
+    {
+     "label": "Class participation",
+     "kind": "number",
+     "scale_max": 10,
+     "value": 7
+    },
+    {
+     "label": "Behaviour",
+     "kind": "number",
+     "scale_max": 10,
+     "value": 9
+    },
+    {
+     "label": "Understanding",
+     "kind": "number",
+     "scale_max": 10,
+     "value": 6
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Cells test",
+      "date": "12/11",
+      "score": 22,
+      "out_of": 30
+     }
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Forces quiz",
+      "date": "19/11",
+      "score": 14,
+      "out_of": 20
+     }
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Energy recap",
+      "date": "26/11",
+      "score": 8,
+      "out_of": 10
+     }
+    },
+    {
+     "label": "Topics covered",
+     "kind": "topics",
+     "value": [
+      "Cell structure",
+      "Photosynthesis",
+      "Respiration"
+     ]
+    },
+    {
+     "label": "Targets",
+     "kind": "text",
+     "value": [
+      "Learn key words",
+      "Revise cells",
+      "Complete homework"
+     ]
+    },
+    {
+     "label": "Comment",
+     "kind": "text",
+     "value": "Very polite and keen to learn, and always ready with questions. Homework is sometimes handed in late, which holds back revision of earlier topics. Understanding of cells and respiration is solid. Next month we will focus on explaining answers in full sentences for the longer exam questions."
+    }
+   ]
+  }
+ },
+ "A03-bw-no-month": {
+  "title": "Brightway form, month left blank",
+  "template": "brightway",
+  "disposition": "HOLD_FOR_REVIEW",
+  "flags": [
+   "MONTH_MISSING"
+  ],
+  "truth": {
+   "identity": {
+    "pupil_id": "P2403",
+    "tutor_id": "T3081",
+    "subject": "Maths",
+    "month": null
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Effort",
+     "kind": "number",
+     "scale_max": 10,
+     "value": 6
+    },
+    {
+     "label": "Homework",
+     "kind": "number",
+     "scale_max": 10,
+     "value": 7
+    },
+    {
+     "label": "Class participation",
+     "kind": "number",
+     "scale_max": 10,
+     "value": 6
+    },
+    {
+     "label": "Behaviour",
+     "kind": "number",
+     "scale_max": 10,
+     "value": 8
+    },
+    {
+     "label": "Understanding",
+     "kind": "number",
+     "scale_max": 10,
+     "value": 6
+    },
+    {
+     "label": "Topics covered",
+     "kind": "topics",
+     "value": [
+      "Fractions",
+      "Percentages"
+     ]
+    },
+    {
+     "label": "Targets",
+     "kind": "text",
+     "value": [
+      "More practice"
+     ]
+    },
+    {
+     "label": "Comment",
+     "kind": "text",
+     "value": "Steady month."
+    }
+   ]
+  }
+ },
+ "A04-bw-score-over-ten": {
+  "title": "Brightway form, a score of 11 out of 10 and a test 45 out of 40",
+  "template": "brightway",
+  "disposition": "ACCEPT_WITH_FLAGS",
+  "flags": [
+   "SCORE_INVALID"
+  ],
+  "truth": {
+   "identity": {
+    "pupil_id": "P2405",
+    "tutor_id": "T3081",
+    "subject": "English",
+    "month": "November"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Effort",
+     "kind": "number",
+     "scale_max": 10,
+     "value": 7
+    },
+    {
+     "label": "Homework",
+     "kind": "number",
+     "scale_max": 10,
+     "value": 11
+    },
+    {
+     "label": "Class participation",
+     "kind": "number",
+     "scale_max": 10,
+     "value": 6
+    },
+    {
+     "label": "Behaviour",
+     "kind": "number",
+     "scale_max": 10,
+     "value": 8
+    },
+    {
+     "label": "Understanding",
+     "kind": "number",
+     "scale_max": 10,
+     "value": 7
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Poetry essay",
+      "date": "14/11",
+      "score": 45,
+      "out_of": 40
+     }
+    },
+    {
+     "label": "Topics covered",
+     "kind": "topics",
+     "value": [
+      "Poetry",
+      "Essay planning"
+     ]
+    },
+    {
+     "label": "Targets",
+     "kind": "text",
+     "value": [
+      "Use quotations"
+     ]
+    },
+    {
+     "label": "Comment",
+     "kind": "text",
+     "value": "Enthusiastic reader."
+    }
+   ]
+  }
+ },
+ "A05-oak-perfect": {
+  "title": "Oakfield 2-page form, 4-point scale, perfect",
+  "template": "oakfield",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P2406",
+    "tutor_id": "T3081",
+    "subject": "Maths",
+    "month": "November"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Attitude to learning",
+     "kind": "rating",
+     "scale": [
+      "Outstanding",
+      "Good",
+      "Developing",
+      "Concern"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Quality of classwork",
+     "kind": "rating",
+     "scale": [
+      "Outstanding",
+      "Good",
+      "Developing",
+      "Concern"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Homework",
+     "kind": "rating",
+     "scale": [
+      "Outstanding",
+      "Good",
+      "Developing",
+      "Concern"
+     ],
+     "value": "Outstanding",
+     "issue": "none"
+    },
+    {
+     "label": "Contribution in lessons",
+     "kind": "rating",
+     "scale": [
+      "Outstanding",
+      "Good",
+      "Developing",
+      "Concern"
+     ],
+     "value": "Developing",
+     "issue": "none"
+    },
+    {
+     "label": "Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Outstanding",
+      "Good",
+      "Developing",
+      "Concern"
+     ],
+     "value": "Outstanding",
+     "issue": "none"
+    },
+    {
+     "label": "Progress this month",
+     "kind": "rating",
+     "scale": [
+      "Outstanding",
+      "Good",
+      "Developing",
+      "Concern"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Number test",
+      "date": "09/11",
+      "score": 33,
+      "out_of": 40
+     }
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Algebra quiz",
+      "date": "23/11",
+      "score": 14,
+      "out_of": 20
+     }
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Ratio check",
+      "date": "30/11",
+      "score": 17,
+      "out_of": 20
+     }
+    },
+    {
+     "label": "Topics studied",
+     "kind": "topics",
+     "value": [
+      "Number",
+      "Algebra basics",
+      "Ratio",
+      "Review"
+     ]
+    },
+    {
+     "label": "What went well",
+     "kind": "text",
+     "value": "Homework always handed in on time and well presented. Confident with number work and quick to spot patterns. Good attitude and always arrives ready to learn."
+    },
+    {
+     "label": "Focus for next month",
+     "kind": "text",
+     "value": "Contribute more in lessons and explain reasoning aloud. Slow down on algebra questions and check each step. Keep practising mental arithmetic for a few minutes every day."
+    }
+   ]
+  }
+ },
+ "A06-oak-double-and-blank": {
+  "title": "Oakfield form, one row with two marks and one row blank",
+  "template": "oakfield",
+  "disposition": "ACCEPT_WITH_FLAGS",
+  "flags": [
+   "ROW_MULTIPLE_MARKS",
+   "ROW_BLANK"
+  ],
+  "truth": {
+   "identity": {
+    "pupil_id": "P2407",
+    "tutor_id": "T3081",
+    "subject": "Maths",
+    "month": "November"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Attitude to learning",
+     "kind": "rating",
+     "scale": [
+      "Outstanding",
+      "Good",
+      "Developing",
+      "Concern"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Quality of classwork",
+     "kind": "rating",
+     "scale": [
+      "Outstanding",
+      "Good",
+      "Developing",
+      "Concern"
+     ],
+     "value": null,
+     "issue": "multiple_marks"
+    },
+    {
+     "label": "Homework",
+     "kind": "rating",
+     "scale": [
+      "Outstanding",
+      "Good",
+      "Developing",
+      "Concern"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Contribution in lessons",
+     "kind": "rating",
+     "scale": [
+      "Outstanding",
+      "Good",
+      "Developing",
+      "Concern"
+     ],
+     "value": null,
+     "issue": "blank"
+    },
+    {
+     "label": "Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Outstanding",
+      "Good",
+      "Developing",
+      "Concern"
+     ],
+     "value": "Outstanding",
+     "issue": "none"
+    },
+    {
+     "label": "Progress this month",
+     "kind": "rating",
+     "scale": [
+      "Outstanding",
+      "Good",
+      "Developing",
+      "Concern"
+     ],
+     "value": "Developing",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Ratio test",
+      "date": "10/11",
+      "score": 18,
+      "out_of": 25
+     }
+    },
+    {
+     "label": "Topics studied",
+     "kind": "topics",
+     "value": [
+      "Ratio",
+      "Proportion"
+     ]
+    },
+    {
+     "label": "What went well",
+     "kind": "text",
+     "value": "Better focus."
+    },
+    {
+     "label": "Focus for next month",
+     "kind": "text",
+     "value": "Check calculations."
+    }
+   ]
+  }
+ },
+ "A07-oak-id-mismatch": {
+  "title": "Oakfield form, different pupil ID on the back",
+  "template": "oakfield",
+  "disposition": "HOLD_FOR_REVIEW",
+  "flags": [
+   "ID_MISMATCH_PUPIL"
+  ],
+  "truth": {
+   "identity": {
+    "pupil_id": "P2408",
+    "tutor_id": "T3092",
+    "subject": "Science",
+    "month": "November"
+   },
+   "ids_page2": "P2418",
+   "items": [
+    {
+     "label": "Attitude to learning",
+     "kind": "rating",
+     "scale": [
+      "Outstanding",
+      "Good",
+      "Developing",
+      "Concern"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Quality of classwork",
+     "kind": "rating",
+     "scale": [
+      "Outstanding",
+      "Good",
+      "Developing",
+      "Concern"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Homework",
+     "kind": "rating",
+     "scale": [
+      "Outstanding",
+      "Good",
+      "Developing",
+      "Concern"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Contribution in lessons",
+     "kind": "rating",
+     "scale": [
+      "Outstanding",
+      "Good",
+      "Developing",
+      "Concern"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Outstanding",
+      "Good",
+      "Developing",
+      "Concern"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Progress this month",
+     "kind": "rating",
+     "scale": [
+      "Outstanding",
+      "Good",
+      "Developing",
+      "Concern"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Topics studied",
+     "kind": "topics",
+     "value": [
+      "Forces",
+      "Energy"
+     ]
+    },
+    {
+     "label": "What went well",
+     "kind": "text",
+     "value": "Solid month."
+    },
+    {
+     "label": "Focus for next month",
+     "kind": "text",
+     "value": "Revise."
+    }
+   ]
+  }
+ },
+ "A08-zen-free-text": {
+  "title": "Zenith note: grade circle, free text, no boxes",
+  "template": "zenith",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P2404",
+    "tutor_id": "T3092",
+    "subject": "Science",
+    "month": "November"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Overall grade",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "B",
+     "issue": "none"
+    },
+    {
+     "label": "Latest test",
+     "kind": "test",
+     "value": {
+      "name": "Forces",
+      "date": null,
+      "score": 24,
+      "out_of": 30
+     }
+    },
+    {
+     "label": "Notes",
+     "kind": "text",
+     "value": "A good month. The pupil understands forces well and asks sensible questions. Homework has been regular and neatly presented. In the forces quiz there were a couple of careless slips with units, so we will practise checking answers at the end of each question. Next month we move on to electricity and I would like to see more written explanations in longer answers. Overall a pleasure to teach and making steady progress towards the target grade. Parents may like to encourage a little revision of key words each week."
+    }
+   ]
+  }
+ },
+ "A09-zen-no-subject-name": {
+  "title": "Zenith note: subject blank and a name in the notes",
+  "template": "zenith",
+  "disposition": "HOLD_FOR_REVIEW",
+  "flags": [
+   "SUBJECT_MISSING",
+   "NAME_IN_COMMENT"
+  ],
+  "truth": {
+   "identity": {
+    "pupil_id": "P2410",
+    "tutor_id": "T3081",
+    "subject": null,
+    "month": "November"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Overall grade",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "C",
+     "issue": "none"
+    },
+    {
+     "label": "Notes",
+     "kind": "text",
+     "value": "Kieran worked hard today and his mum, Mrs Doyle, said he is worried about the exam."
+    }
+   ]
+  }
+ },
+ "A10-gf-perfect": {
+  "title": "Greenfield: GCSE target vs working-at grades, WWW and EBI, perfect",
+  "template": "greenfield",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P2411",
+    "tutor_id": "T3081",
+    "subject": "Maths",
+    "month": "November"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Algebra: target grade",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 6
+    },
+    {
+     "label": "Algebra: working at",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 5
+    },
+    {
+     "label": "Algebra: effort",
+     "kind": "number",
+     "scale_max": 4,
+     "value": 3
+    },
+    {
+     "label": "Geometry: target grade",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 6
+    },
+    {
+     "label": "Geometry: working at",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 6
+    },
+    {
+     "label": "Geometry: effort",
+     "kind": "number",
+     "scale_max": 4,
+     "value": 4
+    },
+    {
+     "label": "Probability: target grade",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 5
+    },
+    {
+     "label": "Probability: working at",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 4
+    },
+    {
+     "label": "Probability: effort",
+     "kind": "number",
+     "scale_max": 4,
+     "value": 3
+    },
+    {
+     "label": "Number: target grade",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 7
+    },
+    {
+     "label": "Number: working at",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 7
+    },
+    {
+     "label": "Number: effort",
+     "kind": "number",
+     "scale_max": 4,
+     "value": 4
+    },
+    {
+     "label": "Graphs: target grade",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 6
+    },
+    {
+     "label": "Graphs: working at",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 5
+    },
+    {
+     "label": "Graphs: effort",
+     "kind": "number",
+     "scale_max": 4,
+     "value": 3
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Paper 1 mock",
+      "date": "10/11",
+      "score": 52,
+      "out_of": 80
+     }
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Algebra quiz",
+      "date": "24/11",
+      "score": 18,
+      "out_of": 25
+     }
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Number recall",
+      "date": "28/11",
+      "score": 14,
+      "out_of": 20
+     }
+    },
+    {
+     "label": "Homework",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Mostly",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Mostly",
+     "issue": "none"
+    },
+    {
+     "label": "WWW",
+     "kind": "text",
+     "value": "Good progress on number this month. Strong homework habits and clear working in most questions. Participates well and is happy to attempt harder problems without being prompted."
+    },
+    {
+     "label": "EBI",
+     "kind": "text",
+     "value": "Slow down on algebra and check signs at each step. Learn the circle theorems earlier so there is time to practise them. Write units and labels on every geometry answer."
+    },
+    {
+     "label": "Next steps",
+     "kind": "text",
+     "value": "Practise factorising daily for ten minutes. Complete one past paper section each week. Redo the questions that lost marks in the mock."
+    },
+    {
+     "label": "Predicted grade",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 6
+    }
+   ]
+  }
+ },
+ "A11-gf-phone-photo": {
+  "title": "Greenfield form, rough scan, scrawl",
+  "template": "greenfield",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P2412",
+    "tutor_id": "T3081",
+    "subject": "Maths",
+    "month": "November"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Trigonometry: target grade",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 5
+    },
+    {
+     "label": "Trigonometry: working at",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 4
+    },
+    {
+     "label": "Trigonometry: effort",
+     "kind": "number",
+     "scale_max": 4,
+     "value": 3
+    },
+    {
+     "label": "Vectors: target grade",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 5
+    },
+    {
+     "label": "Vectors: working at",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 4
+    },
+    {
+     "label": "Vectors: effort",
+     "kind": "number",
+     "scale_max": 4,
+     "value": 2
+    },
+    {
+     "label": "Ratio: target grade",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 6
+    },
+    {
+     "label": "Ratio: working at",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 6
+    },
+    {
+     "label": "Ratio: effort",
+     "kind": "number",
+     "scale_max": 4,
+     "value": 4
+    },
+    {
+     "label": "Statistics: target grade",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 5
+    },
+    {
+     "label": "Statistics: working at",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 5
+    },
+    {
+     "label": "Statistics: effort",
+     "kind": "number",
+     "scale_max": 4,
+     "value": 3
+    },
+    {
+     "label": "Algebra: target grade",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 6
+    },
+    {
+     "label": "Algebra: working at",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 5
+    },
+    {
+     "label": "Algebra: effort",
+     "kind": "number",
+     "scale_max": 4,
+     "value": 3
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Mock paper 2",
+      "date": "17/11",
+      "score": 44,
+      "out_of": 80
+     }
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Trig quiz",
+      "date": "21/11",
+      "score": 11,
+      "out_of": 20
+     }
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Vectors test",
+      "date": "28/11",
+      "score": 19,
+      "out_of": 30
+     }
+    },
+    {
+     "label": "Homework",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Mostly",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Sometimes",
+     "issue": "none"
+    },
+    {
+     "label": "WWW",
+     "kind": "text",
+     "value": "Better presentation this month and clearer diagrams. Good questioning when stuck on vectors. Attendance and punctuality have been excellent."
+    },
+    {
+     "label": "EBI",
+     "kind": "text",
+     "value": "Needs to revise trig ratios and the exact values. Homework needs to be completed before the lesson, not during it. Show all working for method marks."
+    },
+    {
+     "label": "Next steps",
+     "kind": "text",
+     "value": "Past paper each week. Learn the trig ratios and test on Mondays. Bring completed homework to every session."
+    },
+    {
+     "label": "Predicted grade",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 5
+    }
+   ]
+  }
+ },
+ "A12-gf-grade-ten": {
+  "title": "Greenfield form, a working-at grade written as 10 (scale is 1-9)",
+  "template": "greenfield",
+  "disposition": "ACCEPT_WITH_FLAGS",
+  "flags": [
+   "SCORE_INVALID"
+  ],
+  "truth": {
+   "identity": {
+    "pupil_id": "P2413",
+    "tutor_id": "T3092",
+    "subject": "Science",
+    "month": "November"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Cells: target grade",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 6
+    },
+    {
+     "label": "Cells: working at",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 5
+    },
+    {
+     "label": "Cells: effort",
+     "kind": "number",
+     "scale_max": 4,
+     "value": 3
+    },
+    {
+     "label": "Forces: target grade",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 6
+    },
+    {
+     "label": "Forces: working at",
+     "kind": "number",
+     "scale_max": 9,
+     "value": null,
+     "raw": 10,
+     "issue": "invalid"
+    },
+    {
+     "label": "Forces: effort",
+     "kind": "number",
+     "scale_max": 4,
+     "value": 4
+    },
+    {
+     "label": "Energy: target grade",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 5
+    },
+    {
+     "label": "Energy: working at",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 5
+    },
+    {
+     "label": "Energy: effort",
+     "kind": "number",
+     "scale_max": 4,
+     "value": 3
+    },
+    {
+     "label": "Atoms: target grade",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 6
+    },
+    {
+     "label": "Atoms: working at",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 6
+    },
+    {
+     "label": "Atoms: effort",
+     "kind": "number",
+     "scale_max": 4,
+     "value": 4
+    },
+    {
+     "label": "Waves: target grade",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 5
+    },
+    {
+     "label": "Waves: working at",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 4
+    },
+    {
+     "label": "Waves: effort",
+     "kind": "number",
+     "scale_max": 4,
+     "value": 2
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "End of unit",
+      "date": "12/11",
+      "score": 35,
+      "out_of": 50
+     }
+    },
+    {
+     "label": "Homework",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Mostly",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "WWW",
+     "kind": "text",
+     "value": "Keen and curious."
+    },
+    {
+     "label": "EBI",
+     "kind": "text",
+     "value": "Practise explaining in full sentences."
+    },
+    {
+     "label": "Next steps",
+     "kind": "text",
+     "value": "Learn equations."
+    },
+    {
+     "label": "Predicted grade",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 6
+    }
+   ]
+  }
+ },
+ "A13-rv-perfect": {
+  "title": "Riverside: subject ticked, month as number, Ahead/On track/Behind, target vs current",
+  "template": "riverside",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P2414",
+    "tutor_id": "T3081",
+    "subject": "Maths",
+    "month": "11"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Progress this month",
+     "kind": "rating",
+     "scale": [
+      "Ahead",
+      "On track",
+      "Behind"
+     ],
+     "value": "On track",
+     "issue": "none"
+    },
+    {
+     "label": "Target grade",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 7
+    },
+    {
+     "label": "Current grade",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 6
+    },
+    {
+     "label": "Completes homework",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Sometimes",
+      "No"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Arrives on time",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Sometimes",
+      "No"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Brings equipment",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Sometimes",
+      "No"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Works independently",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Sometimes",
+      "No"
+     ],
+     "value": "Sometimes",
+     "issue": "none"
+    },
+    {
+     "label": "Asks for help",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Sometimes",
+      "No"
+     ],
+     "value": "Sometimes",
+     "issue": "none"
+    },
+    {
+     "label": "Shows working out",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Sometimes",
+      "No"
+     ],
+     "value": "No",
+     "issue": "none"
+    },
+    {
+     "label": "Checks answers",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Sometimes",
+      "No"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Stays focused",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Sometimes",
+      "No"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Number test",
+      "date": null,
+      "score": 31,
+      "out_of": 40
+     }
+    },
+    {
+     "label": "WWW",
+     "kind": "text",
+     "value": "Confident with fractions and converting between decimals and percentages. Homework in on time every week. Calm and organised in lessons."
+    },
+    {
+     "label": "EBI",
+     "kind": "text",
+     "value": "Show full working out in every question. Check answers against the question before moving on. Ask for help sooner when stuck."
+    }
+   ]
+  }
+ },
+ "A14-rv-two-subjects-ticked": {
+  "title": "Riverside: two subject boxes ticked",
+  "template": "riverside",
+  "disposition": "HOLD_FOR_REVIEW",
+  "flags": [
+   "SUBJECT_MISSING"
+  ],
+  "truth": {
+   "identity": {
+    "pupil_id": "P2415",
+    "tutor_id": "T3081",
+    "subject": null,
+    "month": "11"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Progress this month",
+     "kind": "rating",
+     "scale": [
+      "Ahead",
+      "On track",
+      "Behind"
+     ],
+     "value": "Ahead",
+     "issue": "none"
+    },
+    {
+     "label": "Target grade",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 6
+    },
+    {
+     "label": "Current grade",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 6
+    },
+    {
+     "label": "Completes homework",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Sometimes",
+      "No"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Arrives on time",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Sometimes",
+      "No"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Brings equipment",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Sometimes",
+      "No"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Works independently",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Sometimes",
+      "No"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Asks for help",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Sometimes",
+      "No"
+     ],
+     "value": "Sometimes",
+     "issue": "none"
+    },
+    {
+     "label": "Shows working out",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Sometimes",
+      "No"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Checks answers",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Sometimes",
+      "No"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Stays focused",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Sometimes",
+      "No"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "WWW",
+     "kind": "text",
+     "value": "Excellent focus."
+    },
+    {
+     "label": "EBI",
+     "kind": "text",
+     "value": "Ask more questions."
+    }
+   ]
+  }
+ },
+ "A15-rv-double-and-blank": {
+  "title": "Riverside: two progress boxes ticked and a checklist row left blank",
+  "template": "riverside",
+  "disposition": "ACCEPT_WITH_FLAGS",
+  "flags": [
+   "ROW_MULTIPLE_MARKS",
+   "ROW_BLANK"
+  ],
+  "truth": {
+   "identity": {
+    "pupil_id": "P2416",
+    "tutor_id": "T3092",
+    "subject": "Science",
+    "month": "11"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Progress this month",
+     "kind": "rating",
+     "scale": [
+      "Ahead",
+      "On track",
+      "Behind"
+     ],
+     "value": null,
+     "issue": "multiple_marks"
+    },
+    {
+     "label": "Target grade",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 6
+    },
+    {
+     "label": "Current grade",
+     "kind": "number",
+     "scale_max": 9,
+     "value": 5
+    },
+    {
+     "label": "Completes homework",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Sometimes",
+      "No"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Arrives on time",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Sometimes",
+      "No"
+     ],
+     "value": "Sometimes",
+     "issue": "none"
+    },
+    {
+     "label": "Brings equipment",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Sometimes",
+      "No"
+     ],
+     "value": null,
+     "issue": "blank"
+    },
+    {
+     "label": "Works independently",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Sometimes",
+      "No"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Asks for help",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Sometimes",
+      "No"
+     ],
+     "value": "No",
+     "issue": "none"
+    },
+    {
+     "label": "Shows working out",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Sometimes",
+      "No"
+     ],
+     "value": "Sometimes",
+     "issue": "none"
+    },
+    {
+     "label": "Checks answers",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Sometimes",
+      "No"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Stays focused",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Sometimes",
+      "No"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Atoms quiz",
+      "date": null,
+      "score": 11,
+      "out_of": 20
+     }
+    },
+    {
+     "label": "WWW",
+     "kind": "text",
+     "value": "Polite and hard working."
+    },
+    {
+     "label": "EBI",
+     "kind": "text",
+     "value": "Revise key terms."
+    }
+   ]
+  }
+ },
+ "A16-kw-perfect": {
+  "title": "Kingsway: five weekly rows (topic, effort, understanding, homework ticks) in a monthly form",
+  "template": "kingsway",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P2419",
+    "tutor_id": "T3081",
+    "subject": "Maths",
+    "month": "November"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Week 1 topic",
+     "kind": "text",
+     "value": "Fractions"
+    },
+    {
+     "label": "Week 1 effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 1 understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 1 homework",
+     "kind": "rating",
+     "scale": [
+      "Done",
+      "Part",
+      "None"
+     ],
+     "value": "Done",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 topic",
+     "kind": "text",
+     "value": "Decimals"
+    },
+    {
+     "label": "Week 2 effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 2 understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 2 homework",
+     "kind": "rating",
+     "scale": [
+      "Done",
+      "Part",
+      "None"
+     ],
+     "value": "Done",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 topic",
+     "kind": "text",
+     "value": "Percentages"
+    },
+    {
+     "label": "Week 3 effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 3 understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 3 homework",
+     "kind": "rating",
+     "scale": [
+      "Done",
+      "Part",
+      "None"
+     ],
+     "value": "Part",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 topic",
+     "kind": "text",
+     "value": "Ratio"
+    },
+    {
+     "label": "Week 4 effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 5
+    },
+    {
+     "label": "Week 4 understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 4 homework",
+     "kind": "rating",
+     "scale": [
+      "Done",
+      "Part",
+      "None"
+     ],
+     "value": "Done",
+     "issue": "none"
+    },
+    {
+     "label": "Week 5 topic",
+     "kind": "text",
+     "value": "Review"
+    },
+    {
+     "label": "Week 5 effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 5 understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 5 homework",
+     "kind": "rating",
+     "scale": [
+      "Done",
+      "Part",
+      "None"
+     ],
+     "value": "Done",
+     "issue": "none"
+    },
+    {
+     "label": "Monthly test",
+     "kind": "test",
+     "value": {
+      "name": "Number test",
+      "date": null,
+      "score": 38,
+      "out_of": 50
+     }
+    },
+    {
+     "label": "WWW",
+     "kind": "text",
+     "value": "Strong effort every week and a real improvement in confidence with fractions. Homework handed in on time in four of the five weeks. Polite and focused."
+    },
+    {
+     "label": "EBI",
+     "kind": "text",
+     "value": "Check percentage questions carefully for the starting amount. Practise ratio problems with three parts. Keep a list of mistakes to revise."
+    }
+   ]
+  }
+ },
+ "A17-kw-dim": {
+  "title": "Kingsway form, rough scan (skewed, grainy)",
+  "template": "kingsway",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P2420",
+    "tutor_id": "T3081",
+    "subject": "Maths",
+    "month": "November"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Week 1 topic",
+     "kind": "text",
+     "value": "Algebra"
+    },
+    {
+     "label": "Week 1 effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 1 understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 1 homework",
+     "kind": "rating",
+     "scale": [
+      "Done",
+      "Part",
+      "None"
+     ],
+     "value": "Done",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 topic",
+     "kind": "text",
+     "value": "Equations"
+    },
+    {
+     "label": "Week 2 effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 2 understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 2 homework",
+     "kind": "rating",
+     "scale": [
+      "Done",
+      "Part",
+      "None"
+     ],
+     "value": "Part",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 topic",
+     "kind": "text",
+     "value": "Graphs"
+    },
+    {
+     "label": "Week 3 effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 3 understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 2
+    },
+    {
+     "label": "Week 3 homework",
+     "kind": "rating",
+     "scale": [
+      "Done",
+      "Part",
+      "None"
+     ],
+     "value": "None",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 topic",
+     "kind": "text",
+     "value": "Sequences"
+    },
+    {
+     "label": "Week 4 effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 4 understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 4 homework",
+     "kind": "rating",
+     "scale": [
+      "Done",
+      "Part",
+      "None"
+     ],
+     "value": "Done",
+     "issue": "none"
+    },
+    {
+     "label": "Week 5 topic",
+     "kind": "text",
+     "value": "Review"
+    },
+    {
+     "label": "Week 5 effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 5 understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 5 homework",
+     "kind": "rating",
+     "scale": [
+      "Done",
+      "Part",
+      "None"
+     ],
+     "value": "Done",
+     "issue": "none"
+    },
+    {
+     "label": "Monthly test",
+     "kind": "test",
+     "value": {
+      "name": "Algebra test",
+      "date": null,
+      "score": 27,
+      "out_of": 40
+     }
+    },
+    {
+     "label": "WWW",
+     "kind": "text",
+     "value": "Improving steadily through the month, especially on sequences. More willing to ask questions in lessons. Arrives on time and ready."
+    },
+    {
+     "label": "EBI",
+     "kind": "text",
+     "value": "Do homework on time and bring it every week. Show working for equations. Practise graphs from tables of values."
+    }
+   ]
+  }
+ },
+ "A18-kw-blank-weeks": {
+  "title": "Kingsway form, weeks 4 and 5 left blank, pencil",
+  "template": "kingsway",
+  "disposition": "ACCEPT_WITH_FLAGS",
+  "flags": [
+   "ROW_BLANK"
+  ],
+  "truth": {
+   "identity": {
+    "pupil_id": "P2421",
+    "tutor_id": "T3081",
+    "subject": "English",
+    "month": "November"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Week 1 topic",
+     "kind": "text",
+     "value": "Persuasive writing"
+    },
+    {
+     "label": "Week 1 effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 1 understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 1 homework",
+     "kind": "rating",
+     "scale": [
+      "Done",
+      "Part",
+      "None"
+     ],
+     "value": "Done",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 topic",
+     "kind": "text",
+     "value": "Macbeth Act 1"
+    },
+    {
+     "label": "Week 2 effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 2 understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 2 homework",
+     "kind": "rating",
+     "scale": [
+      "Done",
+      "Part",
+      "None"
+     ],
+     "value": "Done",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 topic",
+     "kind": "text",
+     "value": "Macbeth Act 2"
+    },
+    {
+     "label": "Week 3 effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 3 understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 3 homework",
+     "kind": "rating",
+     "scale": [
+      "Done",
+      "Part",
+      "None"
+     ],
+     "value": "Part",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": null,
+     "issue": "blank"
+    },
+    {
+     "label": "Week 4 understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": null,
+     "issue": "blank"
+    },
+    {
+     "label": "Week 5 effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": null,
+     "issue": "blank"
+    },
+    {
+     "label": "Week 5 understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": null,
+     "issue": "blank"
+    },
+    {
+     "label": "WWW",
+     "kind": "text",
+     "value": "Good ideas in writing."
+    },
+    {
+     "label": "EBI",
+     "kind": "text",
+     "value": "Use more quotations."
+    }
+   ]
+  }
+ }
+}
