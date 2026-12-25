@@ -1,8 +1,30 @@
 """Plain-code checks on a reading. No AI here: the same reading always gives the same result."""
 
+import re
 from collections.abc import Sequence
 
 from .models import CheckResult, Extraction, Flag, Outcome, Register, Severity
+
+MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
+
+
+def month_number(text: str | None) -> int | None:
+    """Turn "November", "Nov" or "11" into 11. Anything that isn't a month gives None."""
+    if not text:
+        return None
+    text = text.strip().lower()
+    if text.isdecimal():
+        return int(text) if 1 <= int(text) <= 12 else None
+    for number, name in enumerate(MONTHS, start=1):
+        if text.startswith(name):
+            return number
+    return None
+
+
+def week_of(label: str) -> str | None:
+    """Get the "5" out of a label like "Week 5 - Behaviour"."""
+    match = re.search(r"week (\d+)", label.lower())
+    return match.group(1) if match else None
 
 
 def check_form(
@@ -11,8 +33,6 @@ def check_form(
     """Flag anything doubtful, blank the values that can't be trusted, and decide the outcome.
 
     Work on a deep copy (extraction.model_copy(deep=True)) and return it as `cleaned`.
-
-    TODO, one rule at a time. tests/test_checks.py covers each of them.
 
     Flags that HOLD the form:
       ID_NOT_FOUND        no pupil or tutor ID, or one that is not in the register
@@ -41,43 +61,123 @@ def check_form(
     cleaned = extraction.model_copy(deep=True)
     flags = []
 
-    # SCORE_INVALID
+    def add(severity: Severity, code: str, detail: str) -> None:
+        flags.append(Flag(code=code, severity=severity, detail=detail))
+
+    # form identification
+
+    pupil_ids = set()
+    tutor_ids = set()
+    for page in cleaned.pages:
+        if page.pupil_id.text:
+            pupil_ids.add(page.pupil_id.text)
+        if page.tutor_id.text:
+            tutor_ids.add(page.tutor_id.text)
+
+    if len(pupil_ids) > 1:
+        add(Severity.HOLD, "ID_MISMATCH_PUPIL", "Different pupil IDs on different pages")
+    if len(tutor_ids) > 1:
+        add(Severity.HOLD, "ID_MISMATCH_TUTOR", "Different tutor IDs on different pages")
+
+    if not pupil_ids:
+        add(Severity.HOLD, "ID_NOT_FOUND", "No pupil ID could be read")
+    if not tutor_ids:
+        add(Severity.HOLD, "ID_NOT_FOUND", "No tutor ID could be read")
+    for pupil_id in sorted(pupil_ids):
+        if pupil_id not in register.pupils:
+            add(Severity.HOLD, "ID_NOT_FOUND", f"Pupil {pupil_id} is not in the register")
+    for tutor_id in sorted(tutor_ids):
+        if tutor_id not in register.tutors:
+            add(Severity.HOLD, "ID_NOT_FOUND", f"Tutor {tutor_id} is not in the register")
+
+    # Only compare the pair when there is exactly one of each and both are real.
+    if len(pupil_ids) == 1 and len(tutor_ids) == 1:
+        pupil_id = min(pupil_ids)
+        tutor_id = min(tutor_ids)
+        if pupil_id in register.pupils and tutor_id in register.tutors:
+            if register.pupils[pupil_id].tutor_id != tutor_id:
+                add(Severity.HOLD, "TUTOR_NOT_ASSIGNED", f"{tutor_id} does not teach {pupil_id}")
+
+    # Subject/month
+
+    if not cleaned.subject:
+        add(Severity.HOLD, "SUBJECT_MISSING", "Subject not written")
+    elif any(joiner in cleaned.subject.lower() for joiner in (" and ", "&", "/", ",", "+")):
+        add(Severity.HOLD, "SUBJECT_MISSING", f"More than one subject: {cleaned.subject}")
+
+    form_month = month_number(cleaned.month)
+    if form_month is None:
+        add(Severity.HOLD, "MONTH_MISSING", f"Month not written or not a month: {cleaned.month}")
+
+    # Ratings/scores
+
+    no_lesson_weeks = set()
     for item in cleaned.items:
+        if "no lesson" in item.label.lower() and week_of(item.label):
+            no_lesson_weeks.add(week_of(item.label))
+
+    for item in cleaned.items:
+        if item.kind not in ("rating", "number"):
+            continue
+
+        not_a_choice = False
+        if item.kind == "rating" and item.value_text and item.scale_labels:
+            choices = [label.strip().lower() for label in item.scale_labels]
+            not_a_choice = item.value_text.strip().lower() not in choices
+
+        too_high = False
+        too_low = False
         if item.value_number is not None:
             too_high = item.scale_max is not None and item.value_number > item.scale_max
             too_low = item.value_number < 0
 
-            if too_high or too_low:
-                flags.append(Flag(code="SCORE_INVALID", severity=Severity.WARN, detail=item.label))
-                item.value_number = None
+        if item.issue == "multiple_marks":
+            add(Severity.WARN, "ROW_MULTIPLE_MARKS", item.label)
+            item.value_text = None
+            item.value_number = None
+        elif item.issue == "ambiguous_between_boxes" or not_a_choice:
+            add(Severity.WARN, "ROW_AMBIGUOUS_MARK", item.label)
+            item.value_text = None
+            item.value_number = None
+        elif too_high or too_low:
+            add(Severity.WARN, "SCORE_INVALID", item.label)
+            item.value_number = None
+        elif not item.value_text and item.value_number is None:
+            if week_of(item.label) not in no_lesson_weeks:
+                add(Severity.WARN, "ROW_BLANK", item.label)
 
-    # NAME_IN_COMMENT
+    # tests
+
+    for item in cleaned.items:
+        test = item.test
+        if item.kind != "test" or test is None:
+            continue
+
+        name = test.name or "Unnamed test"
+        if test.score is not None and test.out_of is not None:
+            if test.score > test.out_of or test.score < 0:
+                add(Severity.WARN, "SCORE_INVALID", f"{name}: {test.score:g}/{test.out_of:g}")
+                test.score = None
+                test.out_of = None
+        elif test.name or test.date:
+            add(Severity.WARN, "TEST_INCOMPLETE", f"{name}: score or maximum missing")
+
+        if test.date and form_month:
+            parts = re.split(r"[/. -]+", test.date.strip())  # "14/11" becomes ["14", "11"]
+            if len(parts) < 2 or month_number(parts[1]) != form_month:
+                add(Severity.WARN, "DATE_OUT_OF_MONTH", f"{name}: {test.date}")
+
+    # Written comments and second reads
+
     if cleaned.names_removed:
-        flags.append(
-            Flag(code="NAME_IN_COMMENT", severity=Severity.WARN, detail="A name was removed")
-        )
-
-    # PROMPT_INJECTION
+        add(Severity.WARN, "NAME_IN_COMMENT", "A name was removed")
     if cleaned.text_contains_instructions:
-        flags.append(
-            Flag(
-                code="PROMPT_INJECTION",
-                severity=Severity.WARN,
-                detail="Some writing on the form tries to give the AI instructions",
-            )
-        )
+        add(Severity.WARN, "PROMPT_INJECTION", "Some writing tries to give the AI instructions")
+    for difference in disagreements:
+        add(Severity.WARN, "READ_DISAGREEMENT", difference)
 
-    # SUBJECT_MISSING
-    if not cleaned.subject:
-        flags.append(
-            Flag(code="SUBJECT_MISSING", severity=Severity.HOLD, detail="Subject not written")
-        )
+    # Outcomes
 
-    # MONTH_MISSING
-    if not cleaned.month:
-        flags.append(Flag(code="MONTH_MISSING", severity=Severity.HOLD, detail="Month not written"))
-
-    # Pick the outcome
     severities = [flag.severity for flag in flags]
     if Severity.HOLD in severities:
         outcome = Outcome.HOLD_FOR_REVIEW

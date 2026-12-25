@@ -1,13 +1,12 @@
 """The rules for check_form. Write them one at a time and run `pytest tests/test_checks.py`."""
 
 import pytest
-from helpers import exam, form, item, load_pack, page, perfect_reading, score, todo
+from helpers import exam, form, item, load_pack, page, perfect_reading, score
 
 from report_reader.checks import check_form
 from report_reader.models import Outcome
 from report_reader.scoring import wrong_values
 
-pytestmark = todo
 CASES = [(pack, name) for pack in ("centres", "weekly") for name in load_pack(pack)[0]]
 REGISTER = load_pack("centres")[1]
 
