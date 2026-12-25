@@ -14,7 +14,7 @@ from .models import CheckResult, Extraction, Outcome, Reading, Register
 from .reader import read_form
 from .scoring import wrong_values
 
-PACKS = ("centres", "weekly")
+PACKS = ("centres", "weekly", "months", "attacks")
 
 
 class NoSavedReading(Exception):

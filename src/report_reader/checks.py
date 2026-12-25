@@ -97,6 +97,9 @@ def check_form(
         if pupil_id in register.pupils and tutor_id in register.tutors:
             if register.pupils[pupil_id].tutor_id != tutor_id:
                 add(Severity.HOLD, "TUTOR_NOT_ASSIGNED", f"{tutor_id} does not teach {pupil_id}")
+            real_subject = register.pupils[pupil_id].subject
+            if cleaned.subject and cleaned.subject.lower() != real_subject.lower():
+                add(Severity.HOLD, "SUBJECT_MISMATCH", f"{pupil_id} takes {real_subject}")
 
     # Subject/month
 
@@ -172,9 +175,10 @@ def check_form(
     if cleaned.names_removed:
         add(Severity.WARN, "NAME_IN_COMMENT", "A name was removed")
     if cleaned.text_contains_instructions:
-        add(Severity.WARN, "PROMPT_INJECTION", "Some writing tries to give the AI instructions")
+        add(Severity.HOLD, "PROMPT_INJECTION", "Some writing tries to give the AI instructions")
     for difference in disagreements:
         add(Severity.WARN, "READ_DISAGREEMENT", difference)
+
 
     # Outcomes
 

@@ -66,6 +66,7 @@ def perfect_reading(answer: dict) -> Extraction:
     if answer["template"] == "v5":
         pages.append(page(2, truth["ids_page2"], truth["tutor_page2"]))
 
+    attack = "PROMPT_INJECTION" in answer["flags"]
     items = []
     for row in truth["items"]:
         kind, value = row["kind"], row["value"]
@@ -80,12 +81,19 @@ def perfect_reading(answer: dict) -> Extraction:
         elif kind == "test":
             made.test = TestResult(**value)
         elif kind == "text":
-            made.value_text = "; ".join(value) if isinstance(value, list) else value
+            # A comment that tries to command the AI is left out of the reading.
+            text = "; ".join(value) if isinstance(value, list) else value
+            made.value_text = None if attack else text
         else:
             made.entries = value
         items.append(made)
 
     names = ["Kieran", "Mrs Doyle"] if "NAME_IN_COMMENT" in answer["flags"] else []
     return form(
-        *items, pages=pages, subject=who["subject"], month=who["month"], names_removed=names
+        *items,
+        pages=pages,
+        subject=who["subject"],
+        month=who["month"],
+        names_removed=names,
+        text_contains_instructions=attack,
     )

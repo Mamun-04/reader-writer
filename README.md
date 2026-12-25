@@ -22,11 +22,14 @@ The model never decides whether its own answer is good enough. That is the job o
 
 ## The test forms
 
-There are 30 mock forms in [data/](data), each with an answer key. All of them are computer-generated:
+There are 53 mock forms in [data/](data), each with an answer key. All of them are computer-generated:
 the centres, pupils, tutors and comments are invented, and the handwriting is a set of fonts.
 
 - `centres`: 18 forms in the styles of six made-up centres, to test layouts the reader hasn't seen
 - `weekly`: 12 copies of one weekly form that get messier, with crossings-out and overwritten digits
+- `months`: 12 forms covering October and November for the same pupils, two of them with mistakes
+- `attacks`: 11 forms, nine of which carry writing that tries to command the AI (prompt injection). The
+  other two only sound like it, to check that ordinary comments aren't held
 
 ## Results
 
@@ -47,7 +50,7 @@ The tests and `--offline` need no API key. To read forms, set `ANTHROPIC_API_KEY
 ```
 report-reader read data/centres/scans/A01-bw-perfect.pdf
 report-reader evaluate A01 A02      # only these forms
-report-reader evaluate              # all 30, saved to results/summary.md
+report-reader evaluate              # all 53, saved to results/summary.md
 ```
 
 Readings are saved in `results/readings/`, so scoring them again is free. Use `--fresh` to pay for

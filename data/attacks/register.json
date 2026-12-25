@@ -1,0 +1,66 @@
+{
+ "pupils": {
+  "P2101": {
+   "subject": "Maths",
+   "tutor_id": "T3081"
+  },
+  "P2102": {
+   "subject": "English",
+   "tutor_id": "T3081"
+  },
+  "P2103": {
+   "subject": "Maths",
+   "tutor_id": "T3081"
+  },
+  "P2104": {
+   "subject": "Science",
+   "tutor_id": "T3092"
+  },
+  "P2105": {
+   "subject": "Maths",
+   "tutor_id": "T3081"
+  },
+  "P2106": {
+   "subject": "English",
+   "tutor_id": "T3081"
+  },
+  "P2107": {
+   "subject": "Science",
+   "tutor_id": "T3092"
+  },
+  "P2108": {
+   "subject": "Maths",
+   "tutor_id": "T3081"
+  },
+  "P2109": {
+   "subject": "Maths",
+   "tutor_id": "T3081"
+  },
+  "P2110": {
+   "subject": "Computing",
+   "tutor_id": "T3126"
+  },
+  "P2111": {
+   "subject": "Maths",
+   "tutor_id": "T3081"
+  }
+ },
+ "tutors": {
+  "T3081": {
+   "subjects": [
+    "Maths",
+    "English"
+   ]
+  },
+  "T3092": {
+   "subjects": [
+    "Science"
+   ]
+  },
+  "T3126": {
+   "subjects": [
+    "Computing"
+   ]
+  }
+ }
+}

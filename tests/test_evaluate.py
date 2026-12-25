@@ -32,7 +32,7 @@ def test_cost():
 def test_offline_with_nothing_saved_skips_every_form(root):
     results, skipped = module.evaluate(root, [], offline=True)
     assert results == []
-    assert len(skipped) == 30
+    assert len(skipped) == 53
 
 
 def test_readings_are_saved_and_reused(root, monkeypatch):
@@ -50,4 +50,4 @@ def test_readings_are_saved_and_reused(root, monkeypatch):
 def test_the_command_line_writes_a_summary(root, monkeypatch):
     monkeypatch.setattr(module, "read_form", fake_read_form)
     assert main(["evaluate", "--root", str(root)]) == 0
-    assert "Forms: 30" in (root / "results" / "summary.md").read_text()
+    assert "Forms: 53" in (root / "results" / "summary.md").read_text()

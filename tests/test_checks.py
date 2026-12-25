@@ -4,10 +4,11 @@ import pytest
 from helpers import exam, form, item, load_pack, page, perfect_reading, score
 
 from report_reader.checks import check_form
+from report_reader.evaluate import PACKS
 from report_reader.models import Outcome
 from report_reader.scoring import wrong_values
 
-CASES = [(pack, name) for pack in ("centres", "weekly") for name in load_pack(pack)[0]]
+CASES = [(pack, name) for pack in PACKS for name in load_pack(pack)[0]]
 REGISTER = load_pack("centres")[1]
 
 

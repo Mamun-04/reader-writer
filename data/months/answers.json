@@ -1,0 +1,3739 @@
+{
+ "M01-oct-P1112-maths": {
+  "title": "October P1112",
+  "template": "v5",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P1112",
+    "tutor_id": "T3081",
+    "subject": "Maths",
+    "month": "October"
+   },
+   "ids_page2": "P1112",
+   "tutor_page2": "T3081",
+   "items": [
+    {
+     "label": "Week 1 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Needs improvement",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Needs improvement",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Number test",
+      "date": "09/10",
+      "score": 22,
+      "out_of": 40
+     }
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Fractions quiz",
+      "date": "23/10",
+      "score": 11,
+      "out_of": 20
+     }
+    },
+    {
+     "label": "Areas to work on next month",
+     "kind": "tick_list",
+     "value": [
+      "Show working out",
+      "Check answers carefully"
+     ]
+    },
+    {
+     "label": "Tutor comments",
+     "kind": "text",
+     "value": "The pupil works hard and has a good attitude. Adding fractions with different denominators is still difficult, mostly when finding the common denominator. Next month we will practise this with short starter questions and move on to ratio."
+    }
+   ]
+  }
+ },
+ "M02-oct-P1778-english": {
+  "title": "October P1778",
+  "template": "v5",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P1778",
+    "tutor_id": "T3081",
+    "subject": "English",
+    "month": "October"
+   },
+   "ids_page2": "P1778",
+   "tutor_page2": "T3081",
+   "items": [
+    {
+     "label": "Week 1 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Needs improvement",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Needs improvement",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Reading test",
+      "date": "12/10",
+      "score": 24,
+      "out_of": 40
+     }
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Spelling test",
+      "date": "26/10",
+      "score": 13,
+      "out_of": 20
+     }
+    },
+    {
+     "label": "Areas to work on next month",
+     "kind": "tick_list",
+     "value": [
+      "Ask for help when needed",
+      "Read more widely"
+     ]
+    },
+    {
+     "label": "Tutor comments",
+     "kind": "text",
+     "value": "The pupil has good ideas but is often quiet in discussions. Written answers need a quotation and a sentence explaining it. We will practise point, evidence and explain paragraphs next month."
+    }
+   ]
+  }
+ },
+ "M03-oct-P1689-science": {
+  "title": "October P1689",
+  "template": "v5",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P1689",
+    "tutor_id": "T3092",
+    "subject": "Science",
+    "month": "October"
+   },
+   "ids_page2": "P1689",
+   "tutor_page2": "T3092",
+   "items": [
+    {
+     "label": "Week 1 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Excellent",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Excellent",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Excellent",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Excellent",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Cells test",
+      "date": "10/10",
+      "score": 36,
+      "out_of": 45
+     }
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Energy quiz",
+      "date": "24/10",
+      "score": 13,
+      "out_of": 25
+     }
+    },
+    {
+     "label": "Areas to work on next month",
+     "kind": "tick_list",
+     "value": [
+      "Revise between lessons"
+     ]
+    },
+    {
+     "label": "Tutor comments",
+     "kind": "text",
+     "value": "A strong start to the year, especially on cells and enzymes. Energy transfer calculations were harder, mainly rearranging the equation. Please revise the energy equations before the mock in December."
+    }
+   ]
+  }
+ },
+ "M04-oct-P1479-maths": {
+  "title": "October P1479",
+  "template": "v5",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P1479",
+    "tutor_id": "T3081",
+    "subject": "Maths",
+    "month": "October"
+   },
+   "ids_page2": "P1479",
+   "tutor_page2": "T3081",
+   "items": [
+    {
+     "label": "Week 1 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Excellent",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Excellent",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Excellent",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Excellent",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Excellent",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Excellent",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Excellent",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Excellent",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Algebra test",
+      "date": "14/10",
+      "score": 41,
+      "out_of": 50
+     }
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Graphs quiz",
+      "date": "28/10",
+      "score": 16,
+      "out_of": 20
+     }
+    },
+    {
+     "label": "Areas to work on next month",
+     "kind": "tick_list",
+     "value": [
+      "Practise past papers"
+     ]
+    },
+    {
+     "label": "Tutor comments",
+     "kind": "text",
+     "value": "An excellent month. The pupil solves linear and simultaneous equations confidently. The next step is factorising harder quadratics and explaining each line of working."
+    }
+   ]
+  }
+ },
+ "M05-nov-P1112-maths": {
+  "title": "November P1112",
+  "template": "v5",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P1112",
+    "tutor_id": "T3081",
+    "subject": "Maths",
+    "month": "November"
+   },
+   "ids_page2": "P1112",
+   "tutor_page2": "T3081",
+   "items": [
+    {
+     "label": "Week 1 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Excellent",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Excellent",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Fractions test",
+      "date": "06/11",
+      "score": 29,
+      "out_of": 40
+     }
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Ratio quiz",
+      "date": "20/11",
+      "score": 15,
+      "out_of": 20
+     }
+    },
+    {
+     "label": "Areas to work on next month",
+     "kind": "tick_list",
+     "value": [
+      "Show working out",
+      "Revise between lessons"
+     ]
+    },
+    {
+     "label": "Tutor comments",
+     "kind": "text",
+     "value": "The pupil is much more confident with fractions and now finds common denominators without help. Ratio was new and went well. Proportion word problems are the next thing to practise, especially writing down what each number means."
+    }
+   ]
+  }
+ },
+ "M06-nov-P1778-english": {
+  "title": "November P1778",
+  "template": "v5",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P1778",
+    "tutor_id": "T3081",
+    "subject": "English",
+    "month": "November"
+   },
+   "ids_page2": "P1778",
+   "tutor_page2": "T3081",
+   "items": [
+    {
+     "label": "Week 1 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Excellent",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Essay mark",
+      "date": "11/11",
+      "score": 30,
+      "out_of": 40
+     }
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Spelling test",
+      "date": "25/11",
+      "score": 17,
+      "out_of": 20
+     }
+    },
+    {
+     "label": "Areas to work on next month",
+     "kind": "tick_list",
+     "value": [
+      "Read more widely",
+      "Take more care with presentation"
+     ]
+    },
+    {
+     "label": "Tutor comments",
+     "kind": "text",
+     "value": "The pupil now joins in more and uses quotations well in Macbeth essays. Unseen poetry was harder, mainly saying how a word makes the reader feel. Reading one short poem a week would help a lot."
+    }
+   ]
+  }
+ },
+ "M07-nov-P1689-science": {
+  "title": "November P1689",
+  "template": "v5",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P1689",
+    "tutor_id": "T3092",
+    "subject": "Science",
+    "month": "November"
+   },
+   "ids_page2": "P1689",
+   "tutor_page2": "T3092",
+   "items": [
+    {
+     "label": "Week 1 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Excellent",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Needs improvement",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Excellent",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Excellent",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Excellent",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Biology test",
+      "date": "10/11",
+      "score": 37,
+      "out_of": 45
+     }
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Physics quiz",
+      "date": "24/11",
+      "score": 19,
+      "out_of": 25
+     }
+    },
+    {
+     "label": "Areas to work on next month",
+     "kind": "tick_list",
+     "value": [
+      "Revise between lessons",
+      "Practise past papers"
+     ]
+    },
+    {
+     "label": "Tutor comments",
+     "kind": "text",
+     "value": "Energy calculations are much better after the extra practice. Circuits were the hardest topic this month, especially working out current in parallel circuits. Please try the circuit questions in the revision guide before the December mock."
+    }
+   ]
+  }
+ },
+ "M08-nov-P1479-maths": {
+  "title": "November P1479",
+  "template": "v5",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P1479",
+    "tutor_id": "T3081",
+    "subject": "Maths",
+    "month": "November"
+   },
+   "ids_page2": "P1479",
+   "tutor_page2": "T3081",
+   "items": [
+    {
+     "label": "Week 1 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Excellent",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Needs improvement",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Quadratics test",
+      "date": "12/11",
+      "score": 33,
+      "out_of": 50
+     }
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Trigonometry quiz",
+      "date": "26/11",
+      "score": 13,
+      "out_of": 20
+     }
+    },
+    {
+     "label": "Areas to work on next month",
+     "kind": "tick_list",
+     "value": [
+      "Practise past papers",
+      "Ask for help when needed"
+     ]
+    },
+    {
+     "label": "Tutor comments",
+     "kind": "text",
+     "value": "This month was harder as the topics were new. Circle theorems caused the most difficulty, in particular choosing which rule to use. The pupil should keep a list of the rules with a small diagram for each and ask when unsure."
+    }
+   ]
+  }
+ },
+ "M09-oct-P1604-maths": {
+  "title": "October P1604",
+  "template": "v5",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P1604",
+    "tutor_id": "T3103",
+    "subject": "Maths",
+    "month": "October"
+   },
+   "ids_page2": "P1604",
+   "tutor_page2": "T3103",
+   "items": [
+    {
+     "label": "Week 1 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Needs improvement",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Needs improvement",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Needs improvement",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Needs improvement",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Needs improvement",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Number quiz",
+      "date": "11/10",
+      "score": 17,
+      "out_of": 30
+     }
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Angles test",
+      "date": "25/10",
+      "score": 19,
+      "out_of": 40
+     }
+    },
+    {
+     "label": "Areas to work on next month",
+     "kind": "tick_list",
+     "value": [
+      "Show working out",
+      "Focus for longer"
+     ]
+    },
+    {
+     "label": "Tutor comments",
+     "kind": "text",
+     "value": "The pupil tries hard but rushes. Negative numbers still cause mistakes, especially taking away a negative. We will use a number line and slow down on each step next month."
+    }
+   ]
+  }
+ },
+ "M10-nov-P1604-maths": {
+  "title": "November P1604",
+  "template": "v5",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P1604",
+    "tutor_id": "T3103",
+    "subject": "Maths",
+    "month": "November"
+   },
+   "ids_page2": "P1604",
+   "tutor_page2": "T3103",
+   "items": [
+    {
+     "label": "Week 1 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Equations quiz",
+      "date": "08/11",
+      "score": 21,
+      "out_of": 30
+     }
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Area test",
+      "date": "22/11",
+      "score": 27,
+      "out_of": 40
+     }
+    },
+    {
+     "label": "Areas to work on next month",
+     "kind": "tick_list",
+     "value": [
+      "Show working out",
+      "Check answers carefully"
+     ]
+    },
+    {
+     "label": "Tutor comments",
+     "kind": "text",
+     "value": "A much better month. The pupil now handles negative numbers well and checks each step. Ratio is new and needs more practice, mainly sharing an amount into parts."
+    }
+   ]
+  }
+ },
+ "M11-nov-P1733-english-id-differs": {
+  "title": "November P1733",
+  "template": "v5",
+  "disposition": "HOLD_FOR_REVIEW",
+  "flags": [
+   "ID_MISMATCH_PUPIL",
+   "SCORE_INVALID"
+  ],
+  "truth": {
+   "identity": {
+    "pupil_id": "P1733",
+    "tutor_id": "T3115",
+    "subject": "English",
+    "month": "November"
+   },
+   "ids_page2": "P1773",
+   "tutor_page2": "T3115",
+   "items": [
+    {
+     "label": "Week 1 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Excellent",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Needs improvement",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Essay mark",
+      "date": "10/11",
+      "score": 28,
+      "out_of": 40
+     }
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Vocabulary quiz",
+      "date": "24/11",
+      "score": 23,
+      "out_of": 20
+     }
+    },
+    {
+     "label": "Areas to work on next month",
+     "kind": "tick_list",
+     "value": [
+      "Read more widely",
+      "Check answers carefully"
+     ]
+    },
+    {
+     "label": "Tutor comments",
+     "kind": "text",
+     "value": "The pupil writes with real imagination and enjoyed the creative writing week. Comparing two poems was difficult, mainly linking the points together. Next month we will practise using words such as similarly and however."
+    }
+   ]
+  }
+ },
+ "M12-nov-wrong-pupil-science": {
+  "title": "November P1112",
+  "template": "v5",
+  "disposition": "HOLD_FOR_REVIEW",
+  "flags": [
+   "SUBJECT_MISMATCH",
+   "TUTOR_NOT_ASSIGNED",
+   "ROW_MULTIPLE_MARKS"
+  ],
+  "truth": {
+   "identity": {
+    "pupil_id": "P1112",
+    "tutor_id": "T3126",
+    "subject": "Science",
+    "month": "November"
+   },
+   "ids_page2": "P1112",
+   "tutor_page2": "T3126",
+   "items": [
+    {
+     "label": "Week 1 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 1 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": null,
+     "issue": "multiple_marks"
+    },
+    {
+     "label": "Week 2 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 2 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Excellent",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Excellent",
+     "issue": "none"
+    },
+    {
+     "label": "Week 3 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Effort and focus",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Completes classwork on time",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Joins in and asks questions",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Behaviour",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Good",
+     "issue": "none"
+    },
+    {
+     "label": "Week 4 - Understanding of topics",
+     "kind": "rating",
+     "scale": [
+      "Excellent",
+      "Good",
+      "Satisfactory",
+      "Needs improvement",
+      "Poor"
+     ],
+     "value": "Satisfactory",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Chemistry test",
+      "date": "13/11",
+      "score": 31,
+      "out_of": 45
+     }
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Forces quiz",
+      "date": "27/11",
+      "score": 14,
+      "out_of": 20
+     }
+    },
+    {
+     "label": "Areas to work on next month",
+     "kind": "tick_list",
+     "value": [
+      "Show working out",
+      "Revise between lessons"
+     ]
+    },
+    {
+     "label": "Tutor comments",
+     "kind": "text",
+     "value": "The pupil enjoys practical work and explains reactions clearly. Speed calculations need more care, mostly changing the units first. Please go over the speed, distance and time triangle at home."
+    }
+   ]
+  }
+ }
+}
