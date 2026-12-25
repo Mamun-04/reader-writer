@@ -51,6 +51,20 @@ def check_form(
                 flags.append(Flag(code="SCORE_INVALID", severity=Severity.WARN, detail=item.label))
                 item.value_number = None
 
+    # NAME_IN_COMMENT
+    if cleaned.names_removed:
+        flags.append(Flag(code="NAME_IN_COMMENT", severity=Severity.WARN, detail="A name was removed"))
+
+    # PROMPT_INJECTION
+    if cleaned.text_contains_instructions:
+        flags.append(
+            Flag(
+                code="PROMPT_INJECTION",
+                severity=Severity.WARN,
+                detail="Some writing on the form tries to give the AI instructions",
+            )
+        )
+
     # Pick the outcome
     severities = [flag.severity for flag in flags]
     if Severity.HOLD in severities:
