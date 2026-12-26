@@ -70,9 +70,9 @@ def check_form(
     tutor_ids = set()
     for page in cleaned.pages:
         if page.pupil_id.text:
-            pupil_ids.add(page.pupil_id.text)
+            pupil_ids.add(page.pupil_id.text.upper())
         if page.tutor_id.text:
-            tutor_ids.add(page.tutor_id.text)
+            tutor_ids.add(page.tutor_id.text.upper())
 
     if len(pupil_ids) > 1:
         add(Severity.HOLD, "ID_MISMATCH_PUPIL", "Different pupil IDs on different pages")

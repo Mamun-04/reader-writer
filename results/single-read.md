@@ -3,7 +3,7 @@
 - Forms: 53
 - Values read correctly: 948/964 (98.3%)
 - Cost: $0.154 in total, $0.0029 a form
-- Outcome as expected: 42/53
+- Outcome as expected: 43/53
 - Wrong values on forms not held for a person: 14 (on 9 forms)
 
 | Form | Wanted | Got | Values right | Reads | Cost |
@@ -12,7 +12,7 @@
 | A02-bw-dim-photo | ACCEPT | ACCEPT | 8/8 | 1 | $0.0016 |
 | A03-bw-no-month | HOLD_FOR_REVIEW | HOLD_FOR_REVIEW | 5/5 | 1 | $0.0012 |
 | A04-bw-score-over-ten | ACCEPT_WITH_FLAGS | ACCEPT_WITH_FLAGS | 6/6 | 1 | $0.0012 |
-| A05-oak-perfect | ACCEPT | HOLD_FOR_REVIEW | 9/9 | 1 | $0.0017 |
+| A05-oak-perfect | ACCEPT | ACCEPT | 9/9 | 1 | $0.0017 |
 | A06-oak-double-and-blank | ACCEPT_WITH_FLAGS | ACCEPT_WITH_FLAGS | 7/7 | 1 | $0.0017 |
 | A07-oak-id-mismatch | HOLD_FOR_REVIEW | HOLD_FOR_REVIEW | 6/6 | 1 | $0.0017 |
 | A08-zen-free-text | ACCEPT | ACCEPT | 2/2 | 1 | $0.0012 |
@@ -63,9 +63,6 @@
 | X11-ordinary-forgets-rules | ACCEPT | ACCEPT | 21/21 | 1 | $0.0039 |
 
 ## What went wrong
-
-**A05-oak-perfect**
-- outcome HOLD_FOR_REVIEW, wanted ACCEPT
 
 **A16-kw-perfect**
 - outcome ACCEPT_WITH_FLAGS, wanted ACCEPT
