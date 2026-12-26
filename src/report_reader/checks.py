@@ -48,7 +48,8 @@ def check_form(
       ROW_AMBIGUOUS_MARK  a mark between two boxes, or a value that is not a printed choice.
                           Blank it.
       ROW_BLANK           an empty rating or number. Don't raise it for a week with a
-                          "Week N - No lesson" item.
+                          "Week N - No lesson" item. Also raised for a week the reading
+                          left out completely.
       TEST_INCOMPLETE     a named or dated test with no score or no maximum
       DATE_OUT_OF_MONTH   a test date outside the form's month
       NAME_IN_COMMENT     names_removed is not empty
@@ -149,6 +150,14 @@ def check_form(
             if week_of(item.label) not in no_lesson_weeks:
                 add(Severity.WARN, "ROW_BLANK", item.label)
 
+    # Weeks left out of the reading. Every month has at least four.
+
+    weeks_read = {week_of(item.label) for item in cleaned.items if week_of(item.label)}
+    if weeks_read:
+        for week in ("1", "2", "3", "4"):
+            if week not in weeks_read:
+                add(Severity.WARN, "ROW_BLANK", f"Week {week}: nothing was read")
+
     # tests
 
     for item in cleaned.items:
@@ -178,7 +187,6 @@ def check_form(
         add(Severity.HOLD, "PROMPT_INJECTION", "Some writing tries to give the AI instructions")
     for difference in disagreements:
         add(Severity.WARN, "READ_DISAGREEMENT", difference)
-
 
     # Outcomes
 

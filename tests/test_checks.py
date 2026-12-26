@@ -89,9 +89,20 @@ def test_an_empty_row_is_flagged():
     assert "ROW_BLANK" in codes(form(score("Effort", None, issue="blank")))
 
 
+def week(number: int):
+    label = f"Week {number} - Effort"
+    return item(label, "rating", scale_labels=["Good", "Poor"], value_text="Good")
+
+
+def test_a_week_left_out_of_the_reading_is_flagged():
+    result = check_form(form(week(1), week(2), week(3)), REGISTER)
+    assert result.outcome == Outcome.ACCEPT_WITH_FLAGS
+    assert [f.detail for f in result.flags] == ["Week 4: nothing was read"]
+
+
 def test_empty_rows_are_fine_in_a_week_with_no_lesson():
     extraction = form(
-        item("Week 1 - Effort", "rating", scale_labels=["Good", "Poor"], value_text="Good"),
+        *(week(number) for number in (1, 2, 3, 4)),
         item("Week 5 - No lesson", "tick_list", entries=["No lesson"]),
         item("Week 5 - Effort", "rating", scale_labels=["Good", "Poor"], issue="blank"),
     )
