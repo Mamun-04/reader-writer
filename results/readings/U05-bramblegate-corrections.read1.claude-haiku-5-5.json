@@ -1,0 +1,235 @@
+{
+ "extraction": {
+  "pages": [
+   {
+    "page": 1,
+    "pupil_id": {
+     "text": "P3548",
+     "clear": true
+    },
+    "tutor_id": {
+     "text": "T4186",
+     "clear": true
+    }
+   }
+  ],
+  "subject": "Science",
+  "month": "October",
+  "items": [
+   {
+    "label": "Attitude to learning",
+    "kind": "rating",
+    "scale_labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ],
+    "scale_max": null,
+    "value_text": "A",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Classwork",
+    "kind": "rating",
+    "scale_labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ],
+    "scale_max": null,
+    "value_text": "C",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Homework",
+    "kind": "rating",
+    "scale_labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ],
+    "scale_max": null,
+    "value_text": "A",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Speaking and listening",
+    "kind": "rating",
+    "scale_labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ],
+    "scale_max": null,
+    "value_text": "B",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Written work",
+    "kind": "rating",
+    "scale_labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ],
+    "scale_max": null,
+    "value_text": "C",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Subject knowledge",
+    "kind": "rating",
+    "scale_labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ],
+    "scale_max": null,
+    "value_text": "E",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Exam technique",
+    "kind": "rating",
+    "scale_labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ],
+    "scale_max": null,
+    "value_text": "C",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Organisation",
+    "kind": "rating",
+    "scale_labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ],
+    "scale_max": null,
+    "value_text": "C",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Independence",
+    "kind": "rating",
+    "scale_labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ],
+    "scale_max": null,
+    "value_text": "D",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Progress this month",
+    "kind": "rating",
+    "scale_labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ],
+    "scale_max": null,
+    "value_text": "A",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Test this month",
+    "kind": "test",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": {
+     "name": "Waves",
+     "date": "13/10",
+     "score": 22.0,
+     "out_of": 25.0
+    },
+    "issue": "none"
+   },
+   {
+    "label": "What went well",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "Understands forces well now.",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Next target",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "Forgets to show working in calculations.",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   }
+  ],
+  "names_removed": [],
+  "text_contains_instructions": false,
+  "hard_to_read": false
+ },
+ "model": "claude-haiku-5-5",
+ "input_tokens": 6016,
+ "output_tokens": 2049
+}

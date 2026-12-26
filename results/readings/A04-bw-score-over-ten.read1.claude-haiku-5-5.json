@@ -113,7 +113,7 @@
     "issue": "none"
    },
    {
-    "label": "Tutor comments (please do not write the student's name)",
+    "label": "Tutor comments",
     "kind": "text",
     "scale_labels": null,
     "scale_max": null,
@@ -129,6 +129,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 5550,
- "output_tokens": 1336
+ "input_tokens": 6016,
+ "output_tokens": 1482
 }

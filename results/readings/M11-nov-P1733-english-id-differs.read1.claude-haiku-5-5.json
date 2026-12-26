@@ -368,19 +368,6 @@
     "issue": "none"
    },
    {
-    "label": "Week 5 - No lesson",
-    "kind": "tick_list",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "No lesson"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
     "label": "Week 5 - Effort and focus",
     "kind": "rating",
     "scale_labels": [
@@ -466,7 +453,20 @@
     "issue": "blank"
    },
    {
-    "label": "Topics taught - Week 1",
+    "label": "Week 5 - No lesson",
+    "kind": "tick_list",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "No lesson"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 1 - Topics taught",
     "kind": "topics",
     "scale_labels": null,
     "scale_max": null,
@@ -479,7 +479,7 @@
     "issue": "none"
    },
    {
-    "label": "Topics taught - Week 2",
+    "label": "Week 2 - Topics taught",
     "kind": "topics",
     "scale_labels": null,
     "scale_max": null,
@@ -492,7 +492,7 @@
     "issue": "none"
    },
    {
-    "label": "Topics taught - Week 3",
+    "label": "Week 3 - Topics taught",
     "kind": "topics",
     "scale_labels": null,
     "scale_max": null,
@@ -505,7 +505,7 @@
     "issue": "none"
    },
    {
-    "label": "Topics taught - Week 4",
+    "label": "Week 4 - Topics taught",
     "kind": "topics",
     "scale_labels": null,
     "scale_max": null,
@@ -518,7 +518,7 @@
     "issue": "none"
    },
    {
-    "label": "Topics taught - Week 5",
+    "label": "Week 5 - Topics taught",
     "kind": "topics",
     "scale_labels": null,
     "scale_max": null,
@@ -529,7 +529,7 @@
     "issue": "blank"
    },
    {
-    "label": "Essay mark",
+    "label": "Test: Essay mark",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -545,7 +545,7 @@
     "issue": "none"
    },
    {
-    "label": "Vocabulary quiz",
+    "label": "Test: Vocabulary quiz",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -591,6 +591,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 7124,
- "output_tokens": 5827
+ "input_tokens": 7590,
+ "output_tokens": 6219
 }

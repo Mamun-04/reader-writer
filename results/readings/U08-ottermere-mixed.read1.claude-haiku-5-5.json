@@ -1,0 +1,204 @@
+{
+ "extraction": {
+  "pages": [
+   {
+    "page": 1,
+    "pupil_id": {
+     "text": "P3332",
+     "clear": true
+    },
+    "tutor_id": {
+     "text": "TH186",
+     "clear": false
+    }
+   }
+  ],
+  "subject": "Science",
+  "month": "November",
+  "items": [
+   {
+    "label": "Work without reminders",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Partly",
+     "Not yet"
+    ],
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "blank_after_crossing_out"
+   },
+   {
+    "label": "Set out their work clearly",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Partly",
+     "Not yet"
+    ],
+    "scale_max": null,
+    "value_text": "Partly",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Spot their own mistakes",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Partly",
+     "Not yet"
+    ],
+    "scale_max": null,
+    "value_text": "Yes",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Use the correct vocabulary",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Partly",
+     "Not yet"
+    ],
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "multiple_marks"
+   },
+   {
+    "label": "Answer exam style questions",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Partly",
+     "Not yet"
+    ],
+    "scale_max": null,
+    "value_text": "Partly",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Manage their time in a test",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Partly",
+     "Not yet"
+    ],
+    "scale_max": null,
+    "value_text": "Yes",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Explain a method to someone else",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Partly",
+     "Not yet"
+    ],
+    "scale_max": null,
+    "value_text": "Partly",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Link new topics to old ones",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Partly",
+     "Not yet"
+    ],
+    "scale_max": null,
+    "value_text": "Partly",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Keep going when it is hard",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Partly",
+     "Not yet"
+    ],
+    "scale_max": null,
+    "value_text": "Partly",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Say what to practise next",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Partly",
+     "Not yet"
+    ],
+    "scale_max": null,
+    "value_text": "Not yet",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Test result",
+    "kind": "test",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": {
+     "name": "Forces",
+     "date": "20/11",
+     "score": 13.0,
+     "out_of": 45.0
+    },
+    "issue": "none"
+   },
+   {
+    "label": "Comment for the centre",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "clear practical write ups. Must learn the units for each formula.",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   }
+  ],
+  "names_removed": [],
+  "text_contains_instructions": false,
+  "hard_to_read": false
+ },
+ "model": "claude-haiku-5-5",
+ "input_tokens": 6016,
+ "output_tokens": 2618
+}

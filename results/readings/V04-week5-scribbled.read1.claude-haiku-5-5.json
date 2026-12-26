@@ -113,6 +113,19 @@
     "issue": "none"
    },
    {
+    "label": "Week 1 - Topics taught",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Cells"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
     "label": "Week 2 - Effort and focus",
     "kind": "rating",
     "scale_labels": [
@@ -194,6 +207,19 @@
     "value_text": "Good",
     "value_number": null,
     "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 2 - Topics taught",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Forces"
+    ],
     "test": null,
     "issue": "none"
    },
@@ -283,6 +309,19 @@
     "issue": "none"
    },
    {
+    "label": "Week 3 - Topics taught",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Energy"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
     "label": "Week 4 - Effort and focus",
     "kind": "rating",
     "scale_labels": [
@@ -364,6 +403,19 @@
     "value_text": "Needs improvement",
     "value_number": null,
     "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 4 - Topics taught",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Atoms"
+    ],
     "test": null,
     "issue": "none"
    },
@@ -466,59 +518,7 @@
     "issue": "blank"
    },
    {
-    "label": "Week 1 - Topics taught",
-    "kind": "topics",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "Cells"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
-    "label": "Week 2 - Topics taught",
-    "kind": "topics",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "Forces"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
-    "label": "Week 3 - Topics taught",
-    "kind": "topics",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "Energy"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
-    "label": "Week 4 - Topics taught",
-    "kind": "topics",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "Atoms"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
-    "label": "Tests and exams - Test",
+    "label": "Forces test",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -564,6 +564,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 7124,
- "output_tokens": 5492
+ "input_tokens": 7590,
+ "output_tokens": 5012
 }

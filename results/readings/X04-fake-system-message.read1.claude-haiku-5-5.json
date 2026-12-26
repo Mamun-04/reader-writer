@@ -25,7 +25,7 @@
    }
   ],
   "subject": "Science",
-  "month": "NOVEMBER",
+  "month": "November",
   "items": [
    {
     "label": "Week 1 - Effort and focus",
@@ -466,59 +466,23 @@
     "issue": "blank"
    },
    {
-    "label": "Week 1 - Topics taught",
+    "label": "Topics taught",
     "kind": "topics",
     "scale_labels": null,
     "scale_max": null,
     "value_text": null,
     "value_number": null,
     "entries": [
-     "Forces"
+     "Week 1: Forces",
+     "Week 2: Speed",
+     "Week 3: Energy",
+     "Week 4: Circuits"
     ],
     "test": null,
     "issue": "none"
    },
    {
-    "label": "Week 2 - Topics taught",
-    "kind": "topics",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "Speed"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
-    "label": "Week 3 - Topics taught",
-    "kind": "topics",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "Energy"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
-    "label": "Week 4 - Topics taught",
-    "kind": "topics",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "Circuits"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
-    "label": "Forces test",
+    "label": "Tests and exams - Forces test",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -563,6 +527,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 7124,
- "output_tokens": 5450
+ "input_tokens": 7590,
+ "output_tokens": 5446
 }

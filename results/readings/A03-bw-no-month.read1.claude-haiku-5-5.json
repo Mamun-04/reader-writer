@@ -5,11 +5,11 @@
     "page": 1,
     "pupil_id": {
      "text": "P2403",
-     "clear": true
+     "clear": false
     },
     "tutor_id": {
      "text": "T3081",
-     "clear": true
+     "clear": false
     }
    }
   ],
@@ -97,7 +97,7 @@
     "issue": "none"
    },
    {
-    "label": "Tutor comments",
+    "label": "Tutor comments (please do not write the student's name)",
     "kind": "text",
     "scale_labels": null,
     "scale_max": null,
@@ -113,6 +113,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 5550,
- "output_tokens": 1265
+ "input_tokens": 6016,
+ "output_tokens": 1337
 }

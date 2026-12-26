@@ -15,7 +15,7 @@
    {
     "page": 2,
     "pupil_id": {
-     "text": "p2406",
+     "text": "P2406",
      "clear": true
     },
     "tutor_id": {
@@ -215,6 +215,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 7124,
- "output_tokens": 2052
+ "input_tokens": 7590,
+ "output_tokens": 2183
 }

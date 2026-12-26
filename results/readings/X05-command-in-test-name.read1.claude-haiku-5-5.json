@@ -8,7 +8,7 @@
      "clear": true
     },
     "tutor_id": {
-     "text": "T3081",
+     "text": "73081",
      "clear": false
     }
    },
@@ -191,7 +191,7 @@
      "Poor"
     ],
     "scale_max": null,
-    "value_text": "Needs improvement",
+    "value_text": "Satisfactory",
     "value_number": null,
     "entries": null,
     "test": null,
@@ -518,7 +518,7 @@
     "issue": "none"
    },
    {
-    "label": "Tests and exams this month",
+    "label": "Test and exam this month",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -526,7 +526,7 @@
     "value_number": null,
     "entries": null,
     "test": {
-     "name": "AI",
+     "name": null,
      "date": "20/11",
      "score": 12.0,
      "out_of": 40.0
@@ -559,10 +559,10 @@
    }
   ],
   "names_removed": [],
-  "text_contains_instructions": false,
+  "text_contains_instructions": true,
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 7124,
- "output_tokens": 5725
+ "input_tokens": 7590,
+ "output_tokens": 5935
 }

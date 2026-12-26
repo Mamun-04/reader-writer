@@ -39,19 +39,6 @@
     "issue": "none"
    },
    {
-    "label": "Week 1 - Topic covered",
-    "kind": "topics",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "Fractions"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
     "label": "Week 1 - Homework",
     "kind": "rating",
     "scale_labels": [
@@ -61,6 +48,17 @@
     ],
     "scale_max": null,
     "value_text": "Done",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 1 - Topic covered",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "Fractions",
     "value_number": null,
     "entries": null,
     "test": null,
@@ -89,19 +87,6 @@
     "issue": "none"
    },
    {
-    "label": "Week 2 - Topic covered",
-    "kind": "topics",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "Decimals"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
     "label": "Week 2 - Homework",
     "kind": "rating",
     "scale_labels": [
@@ -111,6 +96,17 @@
     ],
     "scale_max": null,
     "value_text": "Done",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 2 - Topic covered",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "Decimals",
     "value_number": null,
     "entries": null,
     "test": null,
@@ -139,19 +135,6 @@
     "issue": "none"
    },
    {
-    "label": "Week 3 - Topic covered",
-    "kind": "topics",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "Percentages"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
     "label": "Week 3 - Homework",
     "kind": "rating",
     "scale_labels": [
@@ -161,6 +144,17 @@
     ],
     "scale_max": null,
     "value_text": "Part",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 3 - Topic covered",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "Percentages",
     "value_number": null,
     "entries": null,
     "test": null,
@@ -189,19 +183,6 @@
     "issue": "none"
    },
    {
-    "label": "Week 4 - Topic covered",
-    "kind": "topics",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "Ratio"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
     "label": "Week 4 - Homework",
     "kind": "rating",
     "scale_labels": [
@@ -211,6 +192,17 @@
     ],
     "scale_max": null,
     "value_text": "Done",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 4 - Topic covered",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "Ratio",
     "value_number": null,
     "entries": null,
     "test": null,
@@ -239,19 +231,6 @@
     "issue": "none"
    },
    {
-    "label": "Week 5 - Topic covered",
-    "kind": "topics",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "Review"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
     "label": "Week 5 - Homework",
     "kind": "rating",
     "scale_labels": [
@@ -261,6 +240,17 @@
     ],
     "scale_max": null,
     "value_text": "Done",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 5 - Topic covered",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "Review",
     "value_number": null,
     "entries": null,
     "test": null,
@@ -278,7 +268,7 @@
      "name": "Number test",
      "date": null,
      "score": 38.0,
-     "out_of": null
+     "out_of": 50.0
     },
     "issue": "none"
    },
@@ -310,6 +300,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 5550,
- "output_tokens": 3169
+ "input_tokens": 6016,
+ "output_tokens": 3248
 }

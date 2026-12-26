@@ -5,7 +5,7 @@
     "page": 1,
     "pupil_id": {
      "text": "P1479",
-     "clear": true
+     "clear": false
     },
     "tutor_id": {
      "text": "T3081",
@@ -453,72 +453,24 @@
     "issue": "none"
    },
    {
-    "label": "Week 1 - Topics taught",
+    "label": "Topics taught",
     "kind": "topics",
     "scale_labels": null,
     "scale_max": null,
     "value_text": null,
     "value_number": null,
     "entries": [
-     "Probability"
+     "Week 1: Probability",
+     "Week 2: Sets",
+     "Week 3: Venn diagrams",
+     "Week 4: Statistics",
+     "Week 5: Review"
     ],
     "test": null,
     "issue": "none"
    },
    {
-    "label": "Week 2 - Topics taught",
-    "kind": "topics",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "Sets"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
-    "label": "Week 3 - Topics taught",
-    "kind": "topics",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "Venn diagrams"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
-    "label": "Week 4 - Topics taught",
-    "kind": "topics",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "Statistics"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
-    "label": "Week 5 - Topics taught",
-    "kind": "topics",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "Review"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
-    "label": "Tests and exams - Probability test",
+    "label": "Probability test",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -534,7 +486,7 @@
     "issue": "none"
    },
    {
-    "label": "Tests and exams - Sets quiz",
+    "label": "Sets quiz",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -580,6 +532,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 7124,
- "output_tokens": 6272
+ "input_tokens": 7590,
+ "output_tokens": 6341
 }

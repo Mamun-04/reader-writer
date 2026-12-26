@@ -123,11 +123,11 @@
      "Poor"
     ],
     "scale_max": null,
-    "value_text": null,
+    "value_text": "Satisfactory",
     "value_number": null,
     "entries": null,
     "test": null,
-    "issue": "multiple_marks"
+    "issue": "none"
    },
    {
     "label": "Week 2 - Completes classwork on time",
@@ -225,11 +225,11 @@
      "Poor"
     ],
     "scale_max": null,
-    "value_text": null,
+    "value_text": "Good",
     "value_number": null,
     "entries": null,
     "test": null,
-    "issue": "multiple_marks"
+    "issue": "none"
    },
    {
     "label": "Week 3 - Joins in and asks questions",
@@ -518,7 +518,7 @@
     "issue": "none"
    },
    {
-    "label": "Tests and exams - Equations quiz",
+    "label": "Tests and exams - row 1",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -534,7 +534,7 @@
     "issue": "none"
    },
    {
-    "label": "Tests and exams - Area test",
+    "label": "Tests and exams - row 2",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -580,6 +580,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 7124,
- "output_tokens": 6189
+ "input_tokens": 7590,
+ "output_tokens": 6284
 }

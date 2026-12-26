@@ -518,7 +518,7 @@
     "issue": "blank"
    },
    {
-    "label": "Test",
+    "label": "Number test",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -563,6 +563,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 7124,
- "output_tokens": 4777
+ "input_tokens": 7590,
+ "output_tokens": 4862
 }

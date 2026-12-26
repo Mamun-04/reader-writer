@@ -193,7 +193,7 @@
     "issue": "none"
    },
    {
-    "label": "Test - Mock paper 2",
+    "label": "Mock paper 2",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -209,7 +209,7 @@
     "issue": "none"
    },
    {
-    "label": "Test - Trig quiz",
+    "label": "Trig quiz",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -225,7 +225,7 @@
     "issue": "none"
    },
    {
-    "label": "Test - Vectors test",
+    "label": "Vectors test",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -306,6 +306,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 7124,
- "output_tokens": 3267
+ "input_tokens": 7590,
+ "output_tokens": 3304
 }

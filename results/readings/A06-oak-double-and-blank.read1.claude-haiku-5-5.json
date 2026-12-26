@@ -5,7 +5,7 @@
     "page": 1,
     "pupil_id": {
      "text": "P2407",
-     "clear": true
+     "clear": false
     },
     "tutor_id": {
      "text": "T3081",
@@ -16,7 +16,7 @@
     "page": 2,
     "pupil_id": {
      "text": "P2407",
-     "clear": true
+     "clear": false
     },
     "tutor_id": {
      "text": null,
@@ -181,6 +181,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 7124,
- "output_tokens": 2001
+ "input_tokens": 7590,
+ "output_tokens": 1888
 }

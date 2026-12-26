@@ -518,7 +518,7 @@
     "issue": "none"
    },
    {
-    "label": "Tests and exams - Indices test",
+    "label": "Test 1",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -534,7 +534,7 @@
     "issue": "none"
    },
    {
-    "label": "Tests and exams - Sequences quiz",
+    "label": "Test 2",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -580,6 +580,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 7124,
- "output_tokens": 5588
+ "input_tokens": 7590,
+ "output_tokens": 5289
 }

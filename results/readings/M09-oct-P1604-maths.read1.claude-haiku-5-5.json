@@ -5,7 +5,7 @@
     "page": 1,
     "pupil_id": {
      "text": "P1604",
-     "clear": true
+     "clear": false
     },
     "tutor_id": {
      "text": "T3103",
@@ -15,7 +15,7 @@
    {
     "page": 2,
     "pupil_id": {
-     "text": "P1604",
+     "text": "P1609",
      "clear": false
     },
     "tutor_id": {
@@ -466,53 +466,17 @@
     "issue": "blank"
    },
    {
-    "label": "Week 1 - Topics taught",
+    "label": "Topics taught",
     "kind": "topics",
     "scale_labels": null,
     "scale_max": null,
     "value_text": null,
     "value_number": null,
     "entries": [
-     "Negative numbers"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
-    "label": "Week 2 - Topics taught",
-    "kind": "topics",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "Expanding brackets"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
-    "label": "Week 3 - Topics taught",
-    "kind": "topics",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "Angles"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
-    "label": "Week 4 - Topics taught",
-    "kind": "topics",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "Area"
+     "Week 1: Negative numbers",
+     "Week 2: Expanding brackets",
+     "Week 3: Angles",
+     "Week 4: Area"
     ],
     "test": null,
     "issue": "none"
@@ -568,7 +532,7 @@
     "kind": "text",
     "scale_labels": null,
     "scale_max": null,
-    "value_text": "The pupil [unclear] hard but rushes. Negative numbers still cause mistakes, especially taking away a negative. We will use a number line and slow down on each step next month.",
+    "value_text": "The pupil tries hard but rushes. Negative numbers still cause mistakes, especially taking away a negative. We will use a number line and slow down on each step next month.",
     "value_number": null,
     "entries": null,
     "test": null,
@@ -580,6 +544,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 7124,
- "output_tokens": 5990
+ "input_tokens": 7590,
+ "output_tokens": 5833
 }

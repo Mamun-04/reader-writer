@@ -395,7 +395,7 @@
     "value_number": null,
     "entries": null,
     "test": null,
-    "issue": "blank_after_crossing_out"
+    "issue": "blank"
    },
    {
     "label": "Week 5 - Completes classwork on time",
@@ -412,7 +412,7 @@
     "value_number": null,
     "entries": null,
     "test": null,
-    "issue": "blank_after_crossing_out"
+    "issue": "blank"
    },
    {
     "label": "Week 5 - Joins in and asks questions",
@@ -429,7 +429,7 @@
     "value_number": null,
     "entries": null,
     "test": null,
-    "issue": "blank_after_crossing_out"
+    "issue": "blank"
    },
    {
     "label": "Week 5 - Behaviour",
@@ -446,7 +446,7 @@
     "value_number": null,
     "entries": null,
     "test": null,
-    "issue": "blank_after_crossing_out"
+    "issue": "blank"
    },
    {
     "label": "Week 5 - Understanding of topics",
@@ -463,49 +463,21 @@
     "value_number": null,
     "entries": null,
     "test": null,
-    "issue": "blank_after_crossing_out"
+    "issue": "blank"
    },
    {
-    "label": "Week 1 - Topics taught",
-    "kind": "text",
+    "label": "Topics taught",
+    "kind": "topics",
     "scale_labels": null,
     "scale_max": null,
-    "value_text": "Cells",
+    "value_text": null,
     "value_number": null,
-    "entries": null,
-    "test": null,
-    "issue": "none"
-   },
-   {
-    "label": "Week 2 - Topics taught",
-    "kind": "text",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": "Forces",
-    "value_number": null,
-    "entries": null,
-    "test": null,
-    "issue": "none"
-   },
-   {
-    "label": "Week 3 - Topics taught",
-    "kind": "text",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": "Energy",
-    "value_number": null,
-    "entries": null,
-    "test": null,
-    "issue": "none"
-   },
-   {
-    "label": "Week 4 - Topics taught",
-    "kind": "text",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": "Atoms",
-    "value_number": null,
-    "entries": null,
+    "entries": [
+     "Week 1: Cells",
+     "Week 2: Forces",
+     "Week 3: Energy",
+     "Week 4: Atoms"
+    ],
     "test": null,
     "issue": "none"
    },
@@ -520,7 +492,7 @@
     "test": {
      "name": "Forces test",
      "date": "13/11",
-     "score": null,
+     "score": 36.0,
      "out_of": 50.0
     },
     "issue": "none"
@@ -535,7 +507,7 @@
     "entries": null,
     "test": {
      "name": "Atoms quiz",
-     "date": null,
+     "date": "27/11",
      "score": null,
      "out_of": 20.0
     },
@@ -552,7 +524,7 @@
     "test": {
      "name": "Energy mock",
      "date": "06/11",
-     "score": null,
+     "score": 28.0,
      "out_of": 40.0
     },
     "issue": "none"
@@ -589,6 +561,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 7124,
- "output_tokens": 7132
+ "input_tokens": 7590,
+ "output_tokens": 7757
 }

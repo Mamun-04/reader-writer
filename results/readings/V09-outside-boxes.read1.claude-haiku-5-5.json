@@ -9,7 +9,7 @@
     },
     "tutor_id": {
      "text": "T3081",
-     "clear": false
+     "clear": true
     }
    },
    {
@@ -518,7 +518,7 @@
     "issue": "blank"
    },
    {
-    "label": "Test",
+    "label": "Test - Bearings test",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -534,7 +534,7 @@
     "issue": "none"
    },
    {
-    "label": "Test",
+    "label": "Test - Trig quiz",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -543,7 +543,7 @@
     "entries": null,
     "test": {
      "name": "Trig quiz",
-     "date": null,
+     "date": "21/11",
      "score": null,
      "out_of": 20.0
     },
@@ -579,6 +579,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 7124,
- "output_tokens": 5934
+ "input_tokens": 7590,
+ "output_tokens": 6801
 }

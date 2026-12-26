@@ -97,7 +97,7 @@
     "entries": null,
     "test": {
      "name": "Forces quiz",
-     "date": "19/11",
+     "date": null,
      "score": 14.0,
      "out_of": 20.0
     },
@@ -136,12 +136,16 @@
    },
    {
     "label": "Targets for next month",
-    "kind": "text",
+    "kind": "topics",
     "scale_labels": null,
     "scale_max": null,
-    "value_text": "Learn key words\nRevise cells\nComplete homework",
+    "value_text": null,
     "value_number": null,
-    "entries": null,
+    "entries": [
+     "Learn key words",
+     "Revise cells",
+     "Complete homework"
+    ],
     "test": null,
     "issue": "none"
    },
@@ -162,6 +166,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 5550,
- "output_tokens": 2058
+ "input_tokens": 6016,
+ "output_tokens": 2205
 }

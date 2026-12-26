@@ -113,6 +113,19 @@
     "issue": "none"
    },
    {
+    "label": "Week 1 - Topics taught",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "circle theorems"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
     "label": "Week 2 - Effort and focus",
     "kind": "rating",
     "scale_labels": [
@@ -194,6 +207,19 @@
     "value_text": "Good",
     "value_number": null,
     "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 2 - Topics taught",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Loci"
+    ],
     "test": null,
     "issue": "none"
    },
@@ -283,6 +309,19 @@
     "issue": "none"
    },
    {
+    "label": "Week 3 - Topics taught",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Constructions"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
     "label": "Week 4 - Effort and focus",
     "kind": "rating",
     "scale_labels": [
@@ -368,143 +407,6 @@
     "issue": "none"
    },
    {
-    "label": "Week 5 - No lesson",
-    "kind": "tick_list",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "No lesson"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
-    "label": "Week 5 - Effort and focus",
-    "kind": "rating",
-    "scale_labels": [
-     "Excellent",
-     "Good",
-     "Satisfactory",
-     "Needs improvement",
-     "Poor"
-    ],
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": null,
-    "test": null,
-    "issue": "blank"
-   },
-   {
-    "label": "Week 5 - Completes classwork on time",
-    "kind": "rating",
-    "scale_labels": [
-     "Excellent",
-     "Good",
-     "Satisfactory",
-     "Needs improvement",
-     "Poor"
-    ],
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": null,
-    "test": null,
-    "issue": "blank"
-   },
-   {
-    "label": "Week 5 - Joins in and asks questions",
-    "kind": "rating",
-    "scale_labels": [
-     "Excellent",
-     "Good",
-     "Satisfactory",
-     "Needs improvement",
-     "Poor"
-    ],
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": null,
-    "test": null,
-    "issue": "blank"
-   },
-   {
-    "label": "Week 5 - Behaviour",
-    "kind": "rating",
-    "scale_labels": [
-     "Excellent",
-     "Good",
-     "Satisfactory",
-     "Needs improvement",
-     "Poor"
-    ],
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": null,
-    "test": null,
-    "issue": "blank"
-   },
-   {
-    "label": "Week 5 - Understanding of topics",
-    "kind": "rating",
-    "scale_labels": [
-     "Excellent",
-     "Good",
-     "Satisfactory",
-     "Needs improvement",
-     "Poor"
-    ],
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": null,
-    "test": null,
-    "issue": "blank"
-   },
-   {
-    "label": "Week 1 - Topics taught",
-    "kind": "topics",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "circle theorems"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
-    "label": "Week 2 - Topics taught",
-    "kind": "topics",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "Loci"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
-    "label": "Week 3 - Topics taught",
-    "kind": "topics",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "Constructions"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
     "label": "Week 4 - Topics taught",
     "kind": "topics",
     "scale_labels": null,
@@ -518,18 +420,20 @@
     "issue": "none"
    },
    {
-    "label": "Week 5 - Topics taught",
-    "kind": "topics",
+    "label": "Week 5 - No lesson",
+    "kind": "tick_list",
     "scale_labels": null,
     "scale_max": null,
     "value_text": null,
     "value_number": null,
-    "entries": null,
+    "entries": [
+     "No lesson"
+    ],
     "test": null,
-    "issue": "blank"
+    "issue": "none"
    },
    {
-    "label": "Test - circle theorems",
+    "label": "Test 1",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -545,7 +449,7 @@
     "issue": "none"
    },
    {
-    "label": "Test - Loci quiz",
+    "label": "Test 2",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -590,6 +494,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 7124,
- "output_tokens": 5320
+ "input_tokens": 7590,
+ "output_tokens": 4547
 }

@@ -9,7 +9,7 @@
     },
     "tutor_id": {
      "text": "T3081",
-     "clear": true
+     "clear": false
     }
    },
    {
@@ -453,24 +453,72 @@
     "issue": "none"
    },
    {
-    "label": "Topics taught",
+    "label": "Week 1 - Topics taught",
     "kind": "topics",
     "scale_labels": null,
     "scale_max": null,
     "value_text": null,
     "value_number": null,
     "entries": [
-     "Trigonometry",
-     "Vectors",
-     "Probability",
-     "Statistics",
+     "Trigonometry"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 2 - Topics taught",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Vectors"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 3 - Topics taught",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Probability"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 4 - Topics taught",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Statistics"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 5 - Topics taught",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
      "Revision"
     ],
     "test": null,
     "issue": "none"
    },
    {
-    "label": "Trig test",
+    "label": "Test - Trig test",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -486,7 +534,7 @@
     "issue": "none"
    },
    {
-    "label": "Mock paper 1",
+    "label": "Test - Mock paper 1",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -502,7 +550,7 @@
     "issue": "none"
    },
    {
-    "label": "Vectors quiz",
+    "label": "Test - Vectors quiz",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -548,6 +596,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 7124,
- "output_tokens": 5066
+ "input_tokens": 7590,
+ "output_tokens": 5704
 }

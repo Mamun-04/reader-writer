@@ -72,11 +72,11 @@
      "Poor"
     ],
     "scale_max": null,
-    "value_text": null,
+    "value_text": "Needs improvement",
     "value_number": null,
     "entries": null,
     "test": null,
-    "issue": "multiple_marks"
+    "issue": "none"
    },
    {
     "label": "Week 1 - Behaviour",
@@ -225,11 +225,11 @@
      "Poor"
     ],
     "scale_max": null,
-    "value_text": null,
+    "value_text": "Satisfactory",
     "value_number": null,
     "entries": null,
     "test": null,
-    "issue": "multiple_marks"
+    "issue": "none"
    },
    {
     "label": "Week 3 - Joins in and asks questions",
@@ -466,17 +466,66 @@
     "issue": "blank"
    },
    {
-    "label": "Topics taught",
+    "label": "Week 1 - Topics taught",
     "kind": "topics",
     "scale_labels": null,
     "scale_max": null,
     "value_text": null,
     "value_number": null,
     "entries": [
-     "Week 1: Reading inference",
-     "Week 2: Macbeth Act 1",
-     "Week 3: Paragraph structure",
-     "Week 4: Punctuation"
+     "Reading inference"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 2 - Topics taught",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Macbeth Act 1"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 3 - Topics taught",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Paragraph structure"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 4 - Topics taught",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Punctuation"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 5 - No lesson",
+    "kind": "tick_list",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "No lesson"
     ],
     "test": null,
     "issue": "none"
@@ -544,6 +593,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 7124,
- "output_tokens": 6041
+ "input_tokens": 7590,
+ "output_tokens": 5516
 }

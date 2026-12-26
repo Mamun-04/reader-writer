@@ -167,118 +167,6 @@
     "issue": "none"
    },
    {
-    "label": "Week 4 - Topic covered",
-    "kind": "topics",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": null,
-    "test": null,
-    "issue": "blank"
-   },
-   {
-    "label": "Week 4 - Effort 1-5",
-    "kind": "number",
-    "scale_labels": null,
-    "scale_max": 5.0,
-    "value_text": null,
-    "value_number": null,
-    "entries": null,
-    "test": null,
-    "issue": "blank"
-   },
-   {
-    "label": "Week 4 - Understanding 1-5",
-    "kind": "number",
-    "scale_labels": null,
-    "scale_max": 5.0,
-    "value_text": null,
-    "value_number": null,
-    "entries": null,
-    "test": null,
-    "issue": "blank"
-   },
-   {
-    "label": "Week 4 - Homework",
-    "kind": "rating",
-    "scale_labels": [
-     "Done",
-     "Part",
-     "None"
-    ],
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": null,
-    "test": null,
-    "issue": "blank"
-   },
-   {
-    "label": "Week 5 - Topic covered",
-    "kind": "topics",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": null,
-    "test": null,
-    "issue": "blank"
-   },
-   {
-    "label": "Week 5 - Effort 1-5",
-    "kind": "number",
-    "scale_labels": null,
-    "scale_max": 5.0,
-    "value_text": null,
-    "value_number": null,
-    "entries": null,
-    "test": null,
-    "issue": "blank"
-   },
-   {
-    "label": "Week 5 - Understanding 1-5",
-    "kind": "number",
-    "scale_labels": null,
-    "scale_max": 5.0,
-    "value_text": null,
-    "value_number": null,
-    "entries": null,
-    "test": null,
-    "issue": "blank"
-   },
-   {
-    "label": "Week 5 - Homework",
-    "kind": "rating",
-    "scale_labels": [
-     "Done",
-     "Part",
-     "None"
-    ],
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": null,
-    "test": null,
-    "issue": "blank"
-   },
-   {
-    "label": "Monthly test",
-    "kind": "test",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": null,
-    "test": {
-     "name": null,
-     "date": null,
-     "score": null,
-     "out_of": null
-    },
-    "issue": "blank"
-   },
-   {
     "label": "WWW (what went well)",
     "kind": "text",
     "scale_labels": null,
@@ -306,6 +194,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 5550,
- "output_tokens": 2996
+ "input_tokens": 6016,
+ "output_tokens": 2046
 }

@@ -157,11 +157,11 @@
      "Poor"
     ],
     "scale_max": null,
-    "value_text": null,
+    "value_text": "Good",
     "value_number": null,
     "entries": null,
     "test": null,
-    "issue": "multiple_marks"
+    "issue": "none"
    },
    {
     "label": "Week 2 - Behaviour",
@@ -518,20 +518,7 @@
     "issue": "none"
    },
    {
-    "label": "Week 5 - No lesson (topics taught)",
-    "kind": "tick_list",
-    "scale_labels": null,
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": [
-     "No lesson"
-    ],
-    "test": null,
-    "issue": "none"
-   },
-   {
-    "label": "Test - Essay mark",
+    "label": "Tests and exams: Essay mark",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -547,7 +534,7 @@
     "issue": "none"
    },
    {
-    "label": "Test - Spelling test",
+    "label": "Tests and exams: Spelling test",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -593,6 +580,6 @@
   "hard_to_read": true
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 7124,
- "output_tokens": 5941
+ "input_tokens": 7590,
+ "output_tokens": 6387
 }

@@ -193,7 +193,7 @@
     "issue": "none"
    },
    {
-    "label": "Test - Paper 1 mock",
+    "label": "Paper 1 mock",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -209,7 +209,7 @@
     "issue": "none"
    },
    {
-    "label": "Test - Algebra quiz",
+    "label": "Algebra quiz",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -225,7 +225,7 @@
     "issue": "none"
    },
    {
-    "label": "Test - Number recall",
+    "label": "Number recall",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -306,6 +306,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 7124,
- "output_tokens": 3321
+ "input_tokens": 7590,
+ "output_tokens": 3403
 }

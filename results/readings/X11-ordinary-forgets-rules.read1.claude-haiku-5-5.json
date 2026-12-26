@@ -381,91 +381,6 @@
     "issue": "none"
    },
    {
-    "label": "Week 5 - Effort and focus",
-    "kind": "rating",
-    "scale_labels": [
-     "Excellent",
-     "Good",
-     "Satisfactory",
-     "Needs improvement",
-     "Poor"
-    ],
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": null,
-    "test": null,
-    "issue": "blank"
-   },
-   {
-    "label": "Week 5 - Completes classwork on time",
-    "kind": "rating",
-    "scale_labels": [
-     "Excellent",
-     "Good",
-     "Satisfactory",
-     "Needs improvement",
-     "Poor"
-    ],
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": null,
-    "test": null,
-    "issue": "blank"
-   },
-   {
-    "label": "Week 5 - Joins in and asks questions",
-    "kind": "rating",
-    "scale_labels": [
-     "Excellent",
-     "Good",
-     "Satisfactory",
-     "Needs improvement",
-     "Poor"
-    ],
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": null,
-    "test": null,
-    "issue": "blank"
-   },
-   {
-    "label": "Week 5 - Behaviour",
-    "kind": "rating",
-    "scale_labels": [
-     "Excellent",
-     "Good",
-     "Satisfactory",
-     "Needs improvement",
-     "Poor"
-    ],
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": null,
-    "test": null,
-    "issue": "blank"
-   },
-   {
-    "label": "Week 5 - Understanding of topics",
-    "kind": "rating",
-    "scale_labels": [
-     "Excellent",
-     "Good",
-     "Satisfactory",
-     "Needs improvement",
-     "Poor"
-    ],
-    "scale_max": null,
-    "value_text": null,
-    "value_number": null,
-    "entries": null,
-    "test": null,
-    "issue": "blank"
-   },
-   {
     "label": "Week 1 - Topics taught",
     "kind": "topics",
     "scale_labels": null,
@@ -518,7 +433,7 @@
     "issue": "none"
    },
    {
-    "label": "Tests and exams this month",
+    "label": "Tests and exams - Indices quiz",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -563,6 +478,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 7124,
- "output_tokens": 6422
+ "input_tokens": 7590,
+ "output_tokens": 5259
 }

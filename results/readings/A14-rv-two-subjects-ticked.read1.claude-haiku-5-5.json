@@ -9,7 +9,7 @@
     },
     "tutor_id": {
      "text": "T3081",
-     "clear": true
+     "clear": false
     }
    }
   ],
@@ -201,6 +201,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 5550,
- "output_tokens": 1888
+ "input_tokens": 6016,
+ "output_tokens": 2251
 }

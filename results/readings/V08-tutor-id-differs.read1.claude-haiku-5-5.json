@@ -518,7 +518,20 @@
     "issue": "none"
    },
    {
-    "label": "Poetry test",
+    "label": "Week 5 - No lesson",
+    "kind": "tick_list",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "No lesson"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Tests and exams - Poetry test",
     "kind": "test",
     "scale_labels": null,
     "scale_max": null,
@@ -563,6 +576,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 7124,
- "output_tokens": 5509
+ "input_tokens": 7590,
+ "output_tokens": 5747
 }

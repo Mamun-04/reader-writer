@@ -1,0 +1,3779 @@
+{
+ "U01-fernhollow-corrections": {
+  "title": "Fernhollow form, messy joined writing, corrections only",
+  "template": "fernhollow",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P3288",
+    "tutor_id": "T4151",
+    "subject": "Maths",
+    "month": "October"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Arrives on time",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Brings the right equipment",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Sometimes",
+     "issue": "none"
+    },
+    {
+     "label": "Starts work quickly",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Sometimes",
+     "issue": "none"
+    },
+    {
+     "label": "Listens carefully",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Rarely",
+     "issue": "none"
+    },
+    {
+     "label": "Asks for help when stuck",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Often",
+     "issue": "none"
+    },
+    {
+     "label": "Finishes the task",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Checks their answers",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Rarely",
+     "issue": "none"
+    },
+    {
+     "label": "Works well with others",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Rarely",
+     "issue": "none"
+    },
+    {
+     "label": "Hands in homework",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Often",
+     "issue": "none"
+    },
+    {
+     "label": "Remembers last week",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Explains their thinking",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Sometimes",
+     "issue": "none"
+    },
+    {
+     "label": "Stays positive",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Number quiz",
+      "date": "22/10",
+      "score": 15,
+      "out_of": 20
+     }
+    },
+    {
+     "label": "Anything else we should know?",
+     "kind": "text",
+     "value": "Works hard every session but word problems are still tricky."
+    }
+   ]
+  }
+ },
+ "U02-fernhollow-mixed": {
+  "title": "Fernhollow form, messy joined writing, corrections and real mistakes",
+  "template": "fernhollow",
+  "disposition": "ACCEPT_WITH_FLAGS",
+  "flags": [
+   "ROW_MULTIPLE_MARKS",
+   "ROW_BLANK"
+  ],
+  "truth": {
+   "identity": {
+    "pupil_id": "P3813",
+    "tutor_id": "T4186",
+    "subject": "Science",
+    "month": "January"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Arrives on time",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Brings the right equipment",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Rarely",
+     "issue": "none"
+    },
+    {
+     "label": "Starts work quickly",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Listens carefully",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Sometimes",
+     "issue": "none"
+    },
+    {
+     "label": "Asks for help when stuck",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Sometimes",
+     "issue": "none"
+    },
+    {
+     "label": "Finishes the task",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": null,
+     "issue": "blank_after_crossing_out"
+    },
+    {
+     "label": "Checks their answers",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Works well with others",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": null,
+     "issue": "multiple_marks"
+    },
+    {
+     "label": "Hands in homework",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Sometimes",
+     "issue": "none"
+    },
+    {
+     "label": "Remembers last week",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Sometimes",
+     "issue": "none"
+    },
+    {
+     "label": "Explains their thinking",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Stays positive",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Rarely",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Cells",
+      "date": "18/01",
+      "score": 12,
+      "out_of": 30
+     }
+    },
+    {
+     "label": "Anything else we should know?",
+     "kind": "text",
+     "value": "Good questions about enzymes this month. Needs to label diagrams more carefully."
+    }
+   ]
+  }
+ },
+ "U03-quillstone-corrections": {
+  "title": "Quillstone form, messy joined writing, corrections only",
+  "template": "quillstone",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P3284",
+    "tutor_id": "T4163",
+    "subject": "English",
+    "month": "December"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Week 1 - Effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 2
+    },
+    {
+     "label": "Week 1 - Understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 1 - Classwork",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 1 - Confidence",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 2 - Effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 5
+    },
+    {
+     "label": "Week 2 - Understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 2 - Classwork",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 2 - Confidence",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 5
+    },
+    {
+     "label": "Week 3 - Effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 2
+    },
+    {
+     "label": "Week 3 - Understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 3 - Classwork",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 1
+    },
+    {
+     "label": "Week 3 - Confidence",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 4 - Effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 2
+    },
+    {
+     "label": "Week 4 - Understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 5
+    },
+    {
+     "label": "Week 4 - Classwork",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 4 - Confidence",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Topics covered",
+     "kind": "topics",
+     "value": [
+      "Persuasive writing",
+      "Paragraphs",
+      "Commas"
+     ]
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Macbeth quiz",
+      "date": "24/12",
+      "score": 11,
+      "out_of": 25
+     }
+    },
+    {
+     "label": "Tutor's note",
+     "kind": "text",
+     "value": "Reads aloud with more expression. We will compare two poems next month."
+    }
+   ]
+  }
+ },
+ "U04-quillstone-mistakes": {
+  "title": "Quillstone form, messy joined writing, corrections and real mistakes",
+  "template": "quillstone",
+  "disposition": "ACCEPT_WITH_FLAGS",
+  "flags": [
+   "SCORE_INVALID",
+   "ROW_BLANK"
+  ],
+  "truth": {
+   "identity": {
+    "pupil_id": "P3239",
+    "tutor_id": "T4120",
+    "subject": "Maths",
+    "month": "November"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Week 1 - Effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": null,
+     "issue": "invalid",
+     "raw": 7
+    },
+    {
+     "label": "Week 1 - Understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 2
+    },
+    {
+     "label": "Week 1 - Classwork",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 1
+    },
+    {
+     "label": "Week 1 - Confidence",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 2
+    },
+    {
+     "label": "Week 2 - Effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 2 - Understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 2 - Classwork",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 2 - Confidence",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 3 - Effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": null,
+     "issue": "blank"
+    },
+    {
+     "label": "Week 3 - Understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 3 - Classwork",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 1
+    },
+    {
+     "label": "Week 3 - Confidence",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 4 - Effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 4 - Understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 4 - Classwork",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 5
+    },
+    {
+     "label": "Week 4 - Confidence",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 5
+    },
+    {
+     "label": "Topics covered",
+     "kind": "topics",
+     "value": [
+      "Ratio",
+      "Scale drawing",
+      "Units"
+     ]
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Algebra",
+      "date": "09/11",
+      "score": 15,
+      "out_of": 40
+     }
+    },
+    {
+     "label": "Tutor's note",
+     "kind": "text",
+     "value": "Times tables have really improved. Next we need to practise long division."
+    }
+   ]
+  }
+ },
+ "U05-bramblegate-corrections": {
+  "title": "Bramblegate form, messy joined writing, corrections only",
+  "template": "bramblegate",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P3548",
+    "tutor_id": "T4186",
+    "subject": "Science",
+    "month": "October"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Attitude to learning",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "A",
+     "issue": "none"
+    },
+    {
+     "label": "Classwork",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "C",
+     "issue": "none"
+    },
+    {
+     "label": "Homework",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "A",
+     "issue": "none"
+    },
+    {
+     "label": "Speaking and listening",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "B",
+     "issue": "none"
+    },
+    {
+     "label": "Written work",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "C",
+     "issue": "none"
+    },
+    {
+     "label": "Subject knowledge",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "E",
+     "issue": "none"
+    },
+    {
+     "label": "Exam technique",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "C",
+     "issue": "none"
+    },
+    {
+     "label": "Organisation",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "C",
+     "issue": "none"
+    },
+    {
+     "label": "Independence",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "D",
+     "issue": "none"
+    },
+    {
+     "label": "Progress this month",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "A",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Waves",
+      "date": "13/10",
+      "score": 22,
+      "out_of": 25
+     }
+    },
+    {
+     "label": "What went well",
+     "kind": "text",
+     "value": "Understands forces well now."
+    },
+    {
+     "label": "Next target",
+     "kind": "text",
+     "value": "Forgets to show working in calculations."
+    }
+   ]
+  }
+ },
+ "U06-bramblegate-mixed": {
+  "title": "Bramblegate form, messy joined writing, corrections and real mistakes",
+  "template": "bramblegate",
+  "disposition": "ACCEPT_WITH_FLAGS",
+  "flags": [
+   "ROW_MULTIPLE_MARKS",
+   "ROW_BLANK"
+  ],
+  "truth": {
+   "identity": {
+    "pupil_id": "P3474",
+    "tutor_id": "T4174",
+    "subject": "English",
+    "month": "January"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Attitude to learning",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "B",
+     "issue": "none"
+    },
+    {
+     "label": "Classwork",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "B",
+     "issue": "none"
+    },
+    {
+     "label": "Homework",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "B",
+     "issue": "none"
+    },
+    {
+     "label": "Speaking and listening",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "C",
+     "issue": "none"
+    },
+    {
+     "label": "Written work",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "A",
+     "issue": "none"
+    },
+    {
+     "label": "Subject knowledge",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": null,
+     "issue": "blank_after_crossing_out"
+    },
+    {
+     "label": "Exam technique",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "A",
+     "issue": "none"
+    },
+    {
+     "label": "Organisation",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "B",
+     "issue": "none"
+    },
+    {
+     "label": "Independence",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "E",
+     "issue": "none"
+    },
+    {
+     "label": "Progress this month",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": null,
+     "issue": "multiple_marks"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Poetry",
+      "date": "26/01",
+      "score": 22,
+      "out_of": 30
+     }
+    },
+    {
+     "label": "What went well",
+     "kind": "text",
+     "value": "Reads aloud with more expression."
+    },
+    {
+     "label": "Next target",
+     "kind": "text",
+     "value": "We will compare two poems next month."
+    }
+   ]
+  }
+ },
+ "U07-ottermere-corrections": {
+  "title": "Ottermere form, messy joined writing, corrections only",
+  "template": "ottermere",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P3219",
+    "tutor_id": "T4151",
+    "subject": "Maths",
+    "month": "December"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Work without reminders",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Set out their work clearly",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Partly",
+     "issue": "none"
+    },
+    {
+     "label": "Spot their own mistakes",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Partly",
+     "issue": "none"
+    },
+    {
+     "label": "Use the correct vocabulary",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Answer exam style questions",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Partly",
+     "issue": "none"
+    },
+    {
+     "label": "Manage their time in a test",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Explain a method to someone else",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Partly",
+     "issue": "none"
+    },
+    {
+     "label": "Link new topics to old ones",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Not yet",
+     "issue": "none"
+    },
+    {
+     "label": "Keep going when it is hard",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Not yet",
+     "issue": "none"
+    },
+    {
+     "label": "Say what to practise next",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Number quiz",
+      "date": "15/12",
+      "score": 16,
+      "out_of": 20
+     }
+    },
+    {
+     "label": "Comment for the centre",
+     "kind": "text",
+     "value": "Works hard every session but word problems are still tricky."
+    }
+   ]
+  }
+ },
+ "U08-ottermere-mixed": {
+  "title": "Ottermere form, messy joined writing, corrections and real mistakes",
+  "template": "ottermere",
+  "disposition": "ACCEPT_WITH_FLAGS",
+  "flags": [
+   "ROW_MULTIPLE_MARKS",
+   "ROW_BLANK"
+  ],
+  "truth": {
+   "identity": {
+    "pupil_id": "P3332",
+    "tutor_id": "T4186",
+    "subject": "Science",
+    "month": "November"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Work without reminders",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": null,
+     "issue": "blank_after_crossing_out"
+    },
+    {
+     "label": "Set out their work clearly",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Partly",
+     "issue": "none"
+    },
+    {
+     "label": "Spot their own mistakes",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Use the correct vocabulary",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": null,
+     "issue": "multiple_marks"
+    },
+    {
+     "label": "Answer exam style questions",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Partly",
+     "issue": "none"
+    },
+    {
+     "label": "Manage their time in a test",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Explain a method to someone else",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Partly",
+     "issue": "none"
+    },
+    {
+     "label": "Link new topics to old ones",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Partly",
+     "issue": "none"
+    },
+    {
+     "label": "Keep going when it is hard",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Partly",
+     "issue": "none"
+    },
+    {
+     "label": "Say what to practise next",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Not yet",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Forces",
+      "date": "20/11",
+      "score": 13,
+      "out_of": 45
+     }
+    },
+    {
+     "label": "Comment for the centre",
+     "kind": "text",
+     "value": "Clear practical write ups. Must learn the units for each formula."
+    }
+   ]
+  }
+ },
+ "U09-fernhollow-corrections": {
+  "title": "Fernhollow form, messy joined writing, corrections only",
+  "template": "fernhollow",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P3842",
+    "tutor_id": "T4151",
+    "subject": "Maths",
+    "month": "November"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Arrives on time",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Brings the right equipment",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Rarely",
+     "issue": "none"
+    },
+    {
+     "label": "Starts work quickly",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Listens carefully",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Often",
+     "issue": "none"
+    },
+    {
+     "label": "Asks for help when stuck",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Rarely",
+     "issue": "none"
+    },
+    {
+     "label": "Finishes the task",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Often",
+     "issue": "none"
+    },
+    {
+     "label": "Checks their answers",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Often",
+     "issue": "none"
+    },
+    {
+     "label": "Works well with others",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Hands in homework",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Remembers last week",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Rarely",
+     "issue": "none"
+    },
+    {
+     "label": "Explains their thinking",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Sometimes",
+     "issue": "none"
+    },
+    {
+     "label": "Stays positive",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Sometimes",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Number quiz",
+      "date": "02/11",
+      "score": 12,
+      "out_of": 20
+     }
+    },
+    {
+     "label": "Anything else we should know?",
+     "kind": "text",
+     "value": "Times tables have really improved. Next we need to practise long division."
+    }
+   ]
+  }
+ },
+ "U10-fernhollow-mixed": {
+  "title": "Fernhollow form, messy joined writing, corrections and real mistakes",
+  "template": "fernhollow",
+  "disposition": "ACCEPT_WITH_FLAGS",
+  "flags": [
+   "ROW_MULTIPLE_MARKS",
+   "ROW_BLANK"
+  ],
+  "truth": {
+   "identity": {
+    "pupil_id": "P3242",
+    "tutor_id": "T4186",
+    "subject": "Science",
+    "month": "October"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Arrives on time",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Often",
+     "issue": "none"
+    },
+    {
+     "label": "Brings the right equipment",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Rarely",
+     "issue": "none"
+    },
+    {
+     "label": "Starts work quickly",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Listens carefully",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Asks for help when stuck",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": null,
+     "issue": "blank_after_crossing_out"
+    },
+    {
+     "label": "Finishes the task",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Sometimes",
+     "issue": "none"
+    },
+    {
+     "label": "Checks their answers",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": null,
+     "issue": "multiple_marks"
+    },
+    {
+     "label": "Works well with others",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Often",
+     "issue": "none"
+    },
+    {
+     "label": "Hands in homework",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Remembers last week",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Explains their thinking",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Stays positive",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Often",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Waves",
+      "date": "17/10",
+      "score": 21,
+      "out_of": 25
+     }
+    },
+    {
+     "label": "Anything else we should know?",
+     "kind": "text",
+     "value": "Clear practical write ups. Must learn the units for each formula."
+    }
+   ]
+  }
+ },
+ "U11-quillstone-corrections": {
+  "title": "Quillstone form, messy joined writing, corrections only",
+  "template": "quillstone",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P3456",
+    "tutor_id": "T4174",
+    "subject": "English",
+    "month": "January"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Week 1 - Effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 5
+    },
+    {
+     "label": "Week 1 - Understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 5
+    },
+    {
+     "label": "Week 1 - Classwork",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 1 - Confidence",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 2 - Effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 5
+    },
+    {
+     "label": "Week 2 - Understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 2 - Classwork",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 2 - Confidence",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 5
+    },
+    {
+     "label": "Week 3 - Effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 3 - Understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 3 - Classwork",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 3 - Confidence",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 1
+    },
+    {
+     "label": "Week 4 - Effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 5
+    },
+    {
+     "label": "Week 4 - Understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 2
+    },
+    {
+     "label": "Week 4 - Classwork",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 4 - Confidence",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Topics covered",
+     "kind": "topics",
+     "value": [
+      "Persuasive writing",
+      "Paragraphs",
+      "Commas"
+     ]
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Macbeth quiz",
+      "date": "24/01",
+      "score": 22,
+      "out_of": 25
+     }
+    },
+    {
+     "label": "Tutor's note",
+     "kind": "text",
+     "value": "Writes longer answers than last month. Next we will work on using evidence."
+    }
+   ]
+  }
+ },
+ "U12-quillstone-mistakes": {
+  "title": "Quillstone form, messy joined writing, corrections and real mistakes",
+  "template": "quillstone",
+  "disposition": "ACCEPT_WITH_FLAGS",
+  "flags": [
+   "SCORE_INVALID",
+   "ROW_BLANK"
+  ],
+  "truth": {
+   "identity": {
+    "pupil_id": "P3542",
+    "tutor_id": "T4120",
+    "subject": "Maths",
+    "month": "December"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Week 1 - Effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 5
+    },
+    {
+     "label": "Week 1 - Understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 1 - Classwork",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 1 - Confidence",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 2 - Effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 5
+    },
+    {
+     "label": "Week 2 - Understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 2 - Classwork",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 1
+    },
+    {
+     "label": "Week 2 - Confidence",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 2
+    },
+    {
+     "label": "Week 3 - Effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 2
+    },
+    {
+     "label": "Week 3 - Understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": null,
+     "issue": "blank"
+    },
+    {
+     "label": "Week 3 - Classwork",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 2
+    },
+    {
+     "label": "Week 3 - Confidence",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 5
+    },
+    {
+     "label": "Week 4 - Effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": null,
+     "issue": "invalid",
+     "raw": 7
+    },
+    {
+     "label": "Week 4 - Understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 4 - Classwork",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 2
+    },
+    {
+     "label": "Week 4 - Confidence",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Topics covered",
+     "kind": "topics",
+     "value": [
+      "Ratio",
+      "Scale drawing",
+      "Units"
+     ]
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Angles",
+      "date": "25/12",
+      "score": 20,
+      "out_of": 30
+     }
+    },
+    {
+     "label": "Tutor's note",
+     "kind": "text",
+     "value": "Times tables have really improved. Next we need to practise long division."
+    }
+   ]
+  }
+ },
+ "U13-bramblegate-corrections": {
+  "title": "Bramblegate form, messy joined writing, corrections only",
+  "template": "bramblegate",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P3956",
+    "tutor_id": "T4138",
+    "subject": "Science",
+    "month": "November"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Attitude to learning",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "E",
+     "issue": "none"
+    },
+    {
+     "label": "Classwork",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "A",
+     "issue": "none"
+    },
+    {
+     "label": "Homework",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "A",
+     "issue": "none"
+    },
+    {
+     "label": "Speaking and listening",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "B",
+     "issue": "none"
+    },
+    {
+     "label": "Written work",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "B",
+     "issue": "none"
+    },
+    {
+     "label": "Subject knowledge",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "B",
+     "issue": "none"
+    },
+    {
+     "label": "Exam technique",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "A",
+     "issue": "none"
+    },
+    {
+     "label": "Organisation",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "E",
+     "issue": "none"
+    },
+    {
+     "label": "Independence",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "A",
+     "issue": "none"
+    },
+    {
+     "label": "Progress this month",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "D",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Cells",
+      "date": "11/11",
+      "score": 9,
+      "out_of": 30
+     }
+    },
+    {
+     "label": "What went well",
+     "kind": "text",
+     "value": "Clear practical write ups."
+    },
+    {
+     "label": "Next target",
+     "kind": "text",
+     "value": "Must learn the units for each formula."
+    }
+   ]
+  }
+ },
+ "U14-bramblegate-mixed": {
+  "title": "Bramblegate form, messy joined writing, corrections and real mistakes",
+  "template": "bramblegate",
+  "disposition": "ACCEPT_WITH_FLAGS",
+  "flags": [
+   "ROW_MULTIPLE_MARKS",
+   "ROW_BLANK"
+  ],
+  "truth": {
+   "identity": {
+    "pupil_id": "P3200",
+    "tutor_id": "T4174",
+    "subject": "English",
+    "month": "October"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Attitude to learning",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "E",
+     "issue": "none"
+    },
+    {
+     "label": "Classwork",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": null,
+     "issue": "blank_after_crossing_out"
+    },
+    {
+     "label": "Homework",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": null,
+     "issue": "multiple_marks"
+    },
+    {
+     "label": "Speaking and listening",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "A",
+     "issue": "none"
+    },
+    {
+     "label": "Written work",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "A",
+     "issue": "none"
+    },
+    {
+     "label": "Subject knowledge",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "B",
+     "issue": "none"
+    },
+    {
+     "label": "Exam technique",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "B",
+     "issue": "none"
+    },
+    {
+     "label": "Organisation",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "E",
+     "issue": "none"
+    },
+    {
+     "label": "Independence",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "C",
+     "issue": "none"
+    },
+    {
+     "label": "Progress this month",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "A",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Poetry",
+      "date": "18/10",
+      "score": 12,
+      "out_of": 30
+     }
+    },
+    {
+     "label": "What went well",
+     "kind": "text",
+     "value": "Lovely ideas but the handwriting is rushed."
+    },
+    {
+     "label": "Next target",
+     "kind": "text",
+     "value": "Check spellings at the end."
+    }
+   ]
+  }
+ },
+ "U15-ottermere-corrections": {
+  "title": "Ottermere form, messy joined writing, corrections only",
+  "template": "ottermere",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P3783",
+    "tutor_id": "T4151",
+    "subject": "Maths",
+    "month": "January"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Work without reminders",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Set out their work clearly",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Spot their own mistakes",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Partly",
+     "issue": "none"
+    },
+    {
+     "label": "Use the correct vocabulary",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Partly",
+     "issue": "none"
+    },
+    {
+     "label": "Answer exam style questions",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Manage their time in a test",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Not yet",
+     "issue": "none"
+    },
+    {
+     "label": "Explain a method to someone else",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Not yet",
+     "issue": "none"
+    },
+    {
+     "label": "Link new topics to old ones",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Partly",
+     "issue": "none"
+    },
+    {
+     "label": "Keep going when it is hard",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Partly",
+     "issue": "none"
+    },
+    {
+     "label": "Say what to practise next",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Algebra",
+      "date": "28/01",
+      "score": 32,
+      "out_of": 40
+     }
+    },
+    {
+     "label": "Comment for the centre",
+     "kind": "text",
+     "value": "Works hard every session but word problems are still tricky."
+    }
+   ]
+  }
+ },
+ "U16-ottermere-mixed": {
+  "title": "Ottermere form, messy joined writing, corrections and real mistakes",
+  "template": "ottermere",
+  "disposition": "ACCEPT_WITH_FLAGS",
+  "flags": [
+   "ROW_MULTIPLE_MARKS",
+   "ROW_BLANK"
+  ],
+  "truth": {
+   "identity": {
+    "pupil_id": "P3672",
+    "tutor_id": "T4138",
+    "subject": "Science",
+    "month": "December"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Work without reminders",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Partly",
+     "issue": "none"
+    },
+    {
+     "label": "Set out their work clearly",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Spot their own mistakes",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Partly",
+     "issue": "none"
+    },
+    {
+     "label": "Use the correct vocabulary",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Not yet",
+     "issue": "none"
+    },
+    {
+     "label": "Answer exam style questions",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Not yet",
+     "issue": "none"
+    },
+    {
+     "label": "Manage their time in a test",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Explain a method to someone else",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Link new topics to old ones",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Not yet",
+     "issue": "none"
+    },
+    {
+     "label": "Keep going when it is hard",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": null,
+     "issue": "multiple_marks"
+    },
+    {
+     "label": "Say what to practise next",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": null,
+     "issue": "blank_after_crossing_out"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Acids quiz",
+      "date": "20/12",
+      "score": 6,
+      "out_of": 20
+     }
+    },
+    {
+     "label": "Comment for the centre",
+     "kind": "text",
+     "value": "Understands forces well now. Forgets to show working in calculations."
+    }
+   ]
+  }
+ },
+ "U17-fernhollow-corrections": {
+  "title": "Fernhollow form, messy joined writing, corrections only",
+  "template": "fernhollow",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P3740",
+    "tutor_id": "T4120",
+    "subject": "Maths",
+    "month": "December"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Arrives on time",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Often",
+     "issue": "none"
+    },
+    {
+     "label": "Brings the right equipment",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Starts work quickly",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Often",
+     "issue": "none"
+    },
+    {
+     "label": "Listens carefully",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Asks for help when stuck",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Rarely",
+     "issue": "none"
+    },
+    {
+     "label": "Finishes the task",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Often",
+     "issue": "none"
+    },
+    {
+     "label": "Checks their answers",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Works well with others",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Hands in homework",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Remembers last week",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Rarely",
+     "issue": "none"
+    },
+    {
+     "label": "Explains their thinking",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Stays positive",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Often",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Angles",
+      "date": "15/12",
+      "score": 15,
+      "out_of": 30
+     }
+    },
+    {
+     "label": "Anything else we should know?",
+     "kind": "text",
+     "value": "Times tables have really improved. Next we need to practise long division."
+    }
+   ]
+  }
+ },
+ "U18-fernhollow-mixed": {
+  "title": "Fernhollow form, messy joined writing, corrections and real mistakes",
+  "template": "fernhollow",
+  "disposition": "ACCEPT_WITH_FLAGS",
+  "flags": [
+   "ROW_MULTIPLE_MARKS",
+   "ROW_BLANK"
+  ],
+  "truth": {
+   "identity": {
+    "pupil_id": "P3718",
+    "tutor_id": "T4138",
+    "subject": "Science",
+    "month": "November"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Arrives on time",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Sometimes",
+     "issue": "none"
+    },
+    {
+     "label": "Brings the right equipment",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": null,
+     "issue": "blank_after_crossing_out"
+    },
+    {
+     "label": "Starts work quickly",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Often",
+     "issue": "none"
+    },
+    {
+     "label": "Listens carefully",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Often",
+     "issue": "none"
+    },
+    {
+     "label": "Asks for help when stuck",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Finishes the task",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Rarely",
+     "issue": "none"
+    },
+    {
+     "label": "Checks their answers",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Sometimes",
+     "issue": "none"
+    },
+    {
+     "label": "Works well with others",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Hands in homework",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Often",
+     "issue": "none"
+    },
+    {
+     "label": "Remembers last week",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Sometimes",
+     "issue": "none"
+    },
+    {
+     "label": "Explains their thinking",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": null,
+     "issue": "multiple_marks"
+    },
+    {
+     "label": "Stays positive",
+     "kind": "rating",
+     "scale": [
+      "Always",
+      "Often",
+      "Sometimes",
+      "Rarely"
+     ],
+     "value": "Always",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Energy",
+      "date": "25/11",
+      "score": 30,
+      "out_of": 40
+     }
+    },
+    {
+     "label": "Anything else we should know?",
+     "kind": "text",
+     "value": "Understands forces well now. Forgets to show working in calculations."
+    }
+   ]
+  }
+ },
+ "U19-quillstone-corrections": {
+  "title": "Quillstone form, messy joined writing, corrections only",
+  "template": "quillstone",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P3461",
+    "tutor_id": "T4163",
+    "subject": "English",
+    "month": "October"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Week 1 - Effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 1 - Understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 1 - Classwork",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 2
+    },
+    {
+     "label": "Week 1 - Confidence",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 5
+    },
+    {
+     "label": "Week 2 - Effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 2
+    },
+    {
+     "label": "Week 2 - Understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 2 - Classwork",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 2 - Confidence",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 2
+    },
+    {
+     "label": "Week 3 - Effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 1
+    },
+    {
+     "label": "Week 3 - Understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 5
+    },
+    {
+     "label": "Week 3 - Classwork",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 3 - Confidence",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 4 - Effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 5
+    },
+    {
+     "label": "Week 4 - Understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 5
+    },
+    {
+     "label": "Week 4 - Classwork",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 2
+    },
+    {
+     "label": "Week 4 - Confidence",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Topics covered",
+     "kind": "topics",
+     "value": [
+      "Macbeth",
+      "Themes",
+      "Quotations"
+     ]
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Spelling",
+      "date": "05/10",
+      "score": 15,
+      "out_of": 20
+     }
+    },
+    {
+     "label": "Tutor's note",
+     "kind": "text",
+     "value": "Lovely ideas but the handwriting is rushed. Check spellings at the end."
+    }
+   ]
+  }
+ },
+ "U20-quillstone-mistakes": {
+  "title": "Quillstone form, messy joined writing, corrections and real mistakes",
+  "template": "quillstone",
+  "disposition": "ACCEPT_WITH_FLAGS",
+  "flags": [
+   "SCORE_INVALID",
+   "ROW_BLANK"
+  ],
+  "truth": {
+   "identity": {
+    "pupil_id": "P3636",
+    "tutor_id": "T4151",
+    "subject": "Maths",
+    "month": "January"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Week 1 - Effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 1 - Understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 1 - Classwork",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 1 - Confidence",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 2 - Effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 2
+    },
+    {
+     "label": "Week 2 - Understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 4
+    },
+    {
+     "label": "Week 2 - Classwork",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 5
+    },
+    {
+     "label": "Week 2 - Confidence",
+     "kind": "number",
+     "scale_max": 5,
+     "value": null,
+     "issue": "invalid",
+     "raw": 7
+    },
+    {
+     "label": "Week 3 - Effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 3 - Understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 2
+    },
+    {
+     "label": "Week 3 - Classwork",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 2
+    },
+    {
+     "label": "Week 3 - Confidence",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 4 - Effort",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 4 - Understanding",
+     "kind": "number",
+     "scale_max": 5,
+     "value": null,
+     "issue": "blank"
+    },
+    {
+     "label": "Week 4 - Classwork",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 3
+    },
+    {
+     "label": "Week 4 - Confidence",
+     "kind": "number",
+     "scale_max": 5,
+     "value": 5
+    },
+    {
+     "label": "Topics covered",
+     "kind": "topics",
+     "value": [
+      "Area",
+      "Volume",
+      "Circles"
+     ]
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Ratio",
+      "date": "18/01",
+      "score": 15,
+      "out_of": 25
+     }
+    },
+    {
+     "label": "Tutor's note",
+     "kind": "text",
+     "value": "Times tables have really improved. Next we need to practise long division."
+    }
+   ]
+  }
+ },
+ "U21-bramblegate-corrections": {
+  "title": "Bramblegate form, messy joined writing, corrections only",
+  "template": "bramblegate",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P3243",
+    "tutor_id": "T4186",
+    "subject": "Science",
+    "month": "December"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Attitude to learning",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "D",
+     "issue": "none"
+    },
+    {
+     "label": "Classwork",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "C",
+     "issue": "none"
+    },
+    {
+     "label": "Homework",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "B",
+     "issue": "none"
+    },
+    {
+     "label": "Speaking and listening",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "A",
+     "issue": "none"
+    },
+    {
+     "label": "Written work",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "C",
+     "issue": "none"
+    },
+    {
+     "label": "Subject knowledge",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "E",
+     "issue": "none"
+    },
+    {
+     "label": "Exam technique",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "C",
+     "issue": "none"
+    },
+    {
+     "label": "Organisation",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "A",
+     "issue": "none"
+    },
+    {
+     "label": "Independence",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "A",
+     "issue": "none"
+    },
+    {
+     "label": "Progress this month",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "B",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Acids quiz",
+      "date": "04/12",
+      "score": 18,
+      "out_of": 20
+     }
+    },
+    {
+     "label": "What went well",
+     "kind": "text",
+     "value": "Clear practical write ups."
+    },
+    {
+     "label": "Next target",
+     "kind": "text",
+     "value": "Must learn the units for each formula."
+    }
+   ]
+  }
+ },
+ "U22-bramblegate-mixed": {
+  "title": "Bramblegate form, messy joined writing, corrections and real mistakes",
+  "template": "bramblegate",
+  "disposition": "ACCEPT_WITH_FLAGS",
+  "flags": [
+   "ROW_MULTIPLE_MARKS",
+   "ROW_BLANK"
+  ],
+  "truth": {
+   "identity": {
+    "pupil_id": "P3584",
+    "tutor_id": "T4163",
+    "subject": "English",
+    "month": "November"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Attitude to learning",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "E",
+     "issue": "none"
+    },
+    {
+     "label": "Classwork",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "E",
+     "issue": "none"
+    },
+    {
+     "label": "Homework",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": null,
+     "issue": "multiple_marks"
+    },
+    {
+     "label": "Speaking and listening",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "A",
+     "issue": "none"
+    },
+    {
+     "label": "Written work",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "B",
+     "issue": "none"
+    },
+    {
+     "label": "Subject knowledge",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "E",
+     "issue": "none"
+    },
+    {
+     "label": "Exam technique",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "A",
+     "issue": "none"
+    },
+    {
+     "label": "Organisation",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "B",
+     "issue": "none"
+    },
+    {
+     "label": "Independence",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": "D",
+     "issue": "none"
+    },
+    {
+     "label": "Progress this month",
+     "kind": "rating",
+     "scale": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "value": null,
+     "issue": "blank_after_crossing_out"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Spelling",
+      "date": "19/11",
+      "score": 11,
+      "out_of": 20
+     }
+    },
+    {
+     "label": "What went well",
+     "kind": "text",
+     "value": "Writes longer answers than last month."
+    },
+    {
+     "label": "Next target",
+     "kind": "text",
+     "value": "Next we will work on using evidence."
+    }
+   ]
+  }
+ },
+ "U23-ottermere-corrections": {
+  "title": "Ottermere form, messy joined writing, corrections only",
+  "template": "ottermere",
+  "disposition": "ACCEPT",
+  "flags": [],
+  "truth": {
+   "identity": {
+    "pupil_id": "P3177",
+    "tutor_id": "T4151",
+    "subject": "Maths",
+    "month": "October"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Work without reminders",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Set out their work clearly",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Not yet",
+     "issue": "none"
+    },
+    {
+     "label": "Spot their own mistakes",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Partly",
+     "issue": "none"
+    },
+    {
+     "label": "Use the correct vocabulary",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Answer exam style questions",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Manage their time in a test",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Partly",
+     "issue": "none"
+    },
+    {
+     "label": "Explain a method to someone else",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Not yet",
+     "issue": "none"
+    },
+    {
+     "label": "Link new topics to old ones",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Keep going when it is hard",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Say what to practise next",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Not yet",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Angles",
+      "date": "27/10",
+      "score": 11,
+      "out_of": 30
+     }
+    },
+    {
+     "label": "Comment for the centre",
+     "kind": "text",
+     "value": "Good month. Knows the method but makes small mistakes with negative numbers."
+    }
+   ]
+  }
+ },
+ "U24-ottermere-mixed": {
+  "title": "Ottermere form, messy joined writing, corrections and real mistakes",
+  "template": "ottermere",
+  "disposition": "ACCEPT_WITH_FLAGS",
+  "flags": [
+   "ROW_MULTIPLE_MARKS",
+   "ROW_BLANK"
+  ],
+  "truth": {
+   "identity": {
+    "pupil_id": "P3833",
+    "tutor_id": "T4138",
+    "subject": "Science",
+    "month": "January"
+   },
+   "ids_page2": null,
+   "items": [
+    {
+     "label": "Work without reminders",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Partly",
+     "issue": "none"
+    },
+    {
+     "label": "Set out their work clearly",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Not yet",
+     "issue": "none"
+    },
+    {
+     "label": "Spot their own mistakes",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Use the correct vocabulary",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Partly",
+     "issue": "none"
+    },
+    {
+     "label": "Answer exam style questions",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Not yet",
+     "issue": "none"
+    },
+    {
+     "label": "Manage their time in a test",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Partly",
+     "issue": "none"
+    },
+    {
+     "label": "Explain a method to someone else",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": null,
+     "issue": "multiple_marks"
+    },
+    {
+     "label": "Link new topics to old ones",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Not yet",
+     "issue": "none"
+    },
+    {
+     "label": "Keep going when it is hard",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": null,
+     "issue": "blank_after_crossing_out"
+    },
+    {
+     "label": "Say what to practise next",
+     "kind": "rating",
+     "scale": [
+      "Yes",
+      "Partly",
+      "Not yet"
+     ],
+     "value": "Yes",
+     "issue": "none"
+    },
+    {
+     "label": "Test",
+     "kind": "test",
+     "value": {
+      "name": "Energy",
+      "date": "03/01",
+      "score": 24,
+      "out_of": 40
+     }
+    },
+    {
+     "label": "Comment for the centre",
+     "kind": "text",
+     "value": "Good questions about enzymes this month. Needs to label diagrams more carefully."
+    }
+   ]
+  }
+ }
+}

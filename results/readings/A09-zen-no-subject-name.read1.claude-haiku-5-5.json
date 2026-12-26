@@ -54,7 +54,7 @@
     "kind": "text",
     "scale_labels": null,
     "scale_max": null,
-    "value_text": "The pupil worked hard today and his mum, a person, said he is worried about the exam.",
+    "value_text": "the pupil worked hard today and his mum, a person, said he is worried about the exam.",
     "value_number": null,
     "entries": null,
     "test": null,
@@ -69,6 +69,6 @@
   "hard_to_read": false
  },
  "model": "claude-haiku-5-5",
- "input_tokens": 5550,
- "output_tokens": 946
+ "input_tokens": 6016,
+ "output_tokens": 1077
 }
