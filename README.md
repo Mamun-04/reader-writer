@@ -4,8 +4,8 @@ Plenty of information still lives on paper forms. This project reads a scanned f
 the result in plain Python, and holds anything doubtful for a person to look at. It also measures how
 often it is right. The example forms are made-up tuition progress reports.
 
-> **Status: in progress.** The reader, checks, scoring and evaluation work. The second-read step and the
-> writer, which will turn a checked form into a short report, are still to come.
+> **Status: in progress.** The reader, checks, second reads, scoring and evaluation work. The writer, which
+> will turn a checked form into a short report, is still to come.
 
 ## How it works
 
@@ -36,7 +36,7 @@ Every unseen test, pass or fail, is recorded in [TEST_LOG.md](TEST_LOG.md).
 
 ## Results
 
-These are for one read per form with Claude Haiku 5.5, before the second-read step exists.
+These are for one read per form with Claude Haiku 5.5, without second looks.
 
 | Forms | Values right | Forms with the right outcome |
 | --- | --- | --- |
