@@ -1,0 +1,246 @@
+{
+ "extraction": {
+  "pages": [
+   {
+    "page": 1,
+    "pupil_id": {
+     "text": "P3718",
+     "clear": true
+    },
+    "tutor_id": {
+     "text": "T4188",
+     "clear": true
+    }
+   }
+  ],
+  "subject": "Science",
+  "month": "November",
+  "items": [
+   {
+    "label": "Arrives on time",
+    "kind": "rating",
+    "scale_labels": [
+     "Always",
+     "Often",
+     "Sometimes",
+     "Rarely"
+    ],
+    "scale_max": null,
+    "value_text": "Sometimes",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Brings the right equipment",
+    "kind": "rating",
+    "scale_labels": [
+     "Always",
+     "Often",
+     "Sometimes",
+     "Rarely"
+    ],
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "blank_after_crossing_out"
+   },
+   {
+    "label": "Starts work quickly",
+    "kind": "rating",
+    "scale_labels": [
+     "Always",
+     "Often",
+     "Sometimes",
+     "Rarely"
+    ],
+    "scale_max": null,
+    "value_text": "Often",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Listens carefully",
+    "kind": "rating",
+    "scale_labels": [
+     "Always",
+     "Often",
+     "Sometimes",
+     "Rarely"
+    ],
+    "scale_max": null,
+    "value_text": "Often",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Asks for help when stuck",
+    "kind": "rating",
+    "scale_labels": [
+     "Always",
+     "Often",
+     "Sometimes",
+     "Rarely"
+    ],
+    "scale_max": null,
+    "value_text": "Always",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Finishes the task",
+    "kind": "rating",
+    "scale_labels": [
+     "Always",
+     "Often",
+     "Sometimes",
+     "Rarely"
+    ],
+    "scale_max": null,
+    "value_text": "Rarely",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Checks their answers",
+    "kind": "rating",
+    "scale_labels": [
+     "Always",
+     "Often",
+     "Sometimes",
+     "Rarely"
+    ],
+    "scale_max": null,
+    "value_text": "Sometimes",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Works well with others",
+    "kind": "rating",
+    "scale_labels": [
+     "Always",
+     "Often",
+     "Sometimes",
+     "Rarely"
+    ],
+    "scale_max": null,
+    "value_text": "Always",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Hands in homework",
+    "kind": "rating",
+    "scale_labels": [
+     "Always",
+     "Often",
+     "Sometimes",
+     "Rarely"
+    ],
+    "scale_max": null,
+    "value_text": "Often",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Remembers last week",
+    "kind": "rating",
+    "scale_labels": [
+     "Always",
+     "Often",
+     "Sometimes",
+     "Rarely"
+    ],
+    "scale_max": null,
+    "value_text": "Sometimes",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Explains their thinking",
+    "kind": "rating",
+    "scale_labels": [
+     "Always",
+     "Often",
+     "Sometimes",
+     "Rarely"
+    ],
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "multiple_marks"
+   },
+   {
+    "label": "Stays positive",
+    "kind": "rating",
+    "scale_labels": [
+     "Always",
+     "Often",
+     "Sometimes",
+     "Rarely"
+    ],
+    "scale_max": null,
+    "value_text": "Always",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Latest quiz",
+    "kind": "test",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": {
+     "name": "Energy",
+     "date": "25/11",
+     "score": 30.0,
+     "out_of": 40.0
+    },
+    "issue": "none"
+   },
+   {
+    "label": "Anything else we should know?",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "Understands forces well now. Forgets to show working in calculations.",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   }
+  ],
+  "names_removed": [],
+  "text_contains_instructions": false,
+  "hard_to_read": false
+ },
+ "model": "claude-haiku-5-5",
+ "input_tokens": 6016,
+ "output_tokens": 2670
+}

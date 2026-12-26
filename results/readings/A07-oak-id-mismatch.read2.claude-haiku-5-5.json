@@ -1,0 +1,170 @@
+{
+ "extraction": {
+  "pages": [
+   {
+    "page": 1,
+    "pupil_id": {
+     "text": "P2408",
+     "clear": true
+    },
+    "tutor_id": {
+     "text": "T3092",
+     "clear": true
+    }
+   },
+   {
+    "page": 2,
+    "pupil_id": {
+     "text": "P2418",
+     "clear": true
+    },
+    "tutor_id": {
+     "text": null,
+     "clear": true
+    }
+   }
+  ],
+  "subject": "Science",
+  "month": "November",
+  "items": [
+   {
+    "label": "Attitude to learning",
+    "kind": "rating",
+    "scale_labels": [
+     "Outstanding",
+     "Good",
+     "Developing",
+     "Concern"
+    ],
+    "scale_max": null,
+    "value_text": "Good",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Quality of classwork",
+    "kind": "rating",
+    "scale_labels": [
+     "Outstanding",
+     "Good",
+     "Developing",
+     "Concern"
+    ],
+    "scale_max": null,
+    "value_text": "Good",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Homework",
+    "kind": "rating",
+    "scale_labels": [
+     "Outstanding",
+     "Good",
+     "Developing",
+     "Concern"
+    ],
+    "scale_max": null,
+    "value_text": "Good",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Contribution in lessons",
+    "kind": "rating",
+    "scale_labels": [
+     "Outstanding",
+     "Good",
+     "Developing",
+     "Concern"
+    ],
+    "scale_max": null,
+    "value_text": "Good",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Behaviour",
+    "kind": "rating",
+    "scale_labels": [
+     "Outstanding",
+     "Good",
+     "Developing",
+     "Concern"
+    ],
+    "scale_max": null,
+    "value_text": "Good",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Progress this month",
+    "kind": "rating",
+    "scale_labels": [
+     "Outstanding",
+     "Good",
+     "Developing",
+     "Concern"
+    ],
+    "scale_max": null,
+    "value_text": "Good",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Topics studied this month",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Forces",
+     "Energy"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "What went well",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "Solid month.",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Focus for next month",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "Revise.",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   }
+  ],
+  "names_removed": [],
+  "text_contains_instructions": false,
+  "hard_to_read": false
+ },
+ "model": "claude-haiku-5-5",
+ "input_tokens": 7590,
+ "output_tokens": 1794
+}

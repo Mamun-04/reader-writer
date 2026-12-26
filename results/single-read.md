@@ -3,7 +3,7 @@
 - Forms: 77
 - Values read correctly: 1261/1276 (98.8%)
 - Cost: $0.201 in total, $0.0026 a form
-- Outcome as expected: 67/77
+- Outcome as expected: 68/77
 - Wrong values on forms not held for a person: 13 (on 8 forms)
 
 | Form | Wanted | Got | Values right | Reads | Cost |
@@ -25,7 +25,7 @@
 | A15-rv-double-and-blank | ACCEPT_WITH_FLAGS | ACCEPT_WITH_FLAGS | 12/12 | 1 | $0.0016 |
 | A16-kw-perfect | ACCEPT | ACCEPT | 16/16 | 1 | $0.0022 |
 | A17-kw-dim | ACCEPT | ACCEPT | 16/16 | 1 | $0.0020 |
-| A18-kw-blank-weeks | ACCEPT_WITH_FLAGS | ACCEPT | 9/13 | 1 | $0.0016 |
+| A18-kw-blank-weeks | ACCEPT_WITH_FLAGS | ACCEPT_WITH_FLAGS | 9/13 | 1 | $0.0016 |
 | V01-neat-baseline | ACCEPT | ACCEPT | 22/22 | 1 | $0.0035 |
 | V02-awkward-digits | ACCEPT | HOLD_FOR_REVIEW | 28/28 | 1 | $0.0036 |
 | V03-digits-big-and-loose | ACCEPT | ACCEPT | 22/22 | 1 | $0.0034 |
@@ -93,8 +93,6 @@
 - Overall grade: wanted b, got blank
 
 **A18-kw-blank-weeks**
-- outcome ACCEPT, wanted ACCEPT_WITH_FLAGS
-- missing flag ROW_BLANK
 - Week 4 effort: wanted blank, got missing
 - Week 4 understanding: wanted blank, got missing
 - Week 5 effort: wanted blank, got missing

@@ -2,7 +2,10 @@
 
 FAST_MODEL = "claude-haiku-5-5"
 STRONG_MODEL = "claude-sonnet-5-6"
-MAX_TOKENS = 8000
+
+# The most Claude may write for one form, including any thinking before its answer.
+# A messy two-page form can use over 8,000. You only pay for what is used.
+MAX_TOKENS = 16_000
 
 # US dollars per million tokens (input, output), checked 25 December 2026.
 # Haiku's price is for prompts up to 100,000 tokens, far more than one form needs.

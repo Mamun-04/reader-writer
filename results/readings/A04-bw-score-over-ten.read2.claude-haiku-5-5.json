@@ -1,0 +1,134 @@
+{
+ "extraction": {
+  "pages": [
+   {
+    "page": 1,
+    "pupil_id": {
+     "text": "P2405",
+     "clear": true
+    },
+    "tutor_id": {
+     "text": "T3081",
+     "clear": true
+    }
+   }
+  ],
+  "subject": "English",
+  "month": "November",
+  "items": [
+   {
+    "label": "Effort",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 10.0,
+    "value_text": null,
+    "value_number": 7.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Homework",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 10.0,
+    "value_text": null,
+    "value_number": 11.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Class participation",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 10.0,
+    "value_text": null,
+    "value_number": 6.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Behaviour",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 10.0,
+    "value_text": null,
+    "value_number": 8.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Understanding",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 10.0,
+    "value_text": null,
+    "value_number": 7.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Test taken",
+    "kind": "test",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": {
+     "name": "Poetry essay",
+     "date": "14/11",
+     "score": 45.0,
+     "out_of": 40.0
+    },
+    "issue": "none"
+   },
+   {
+    "label": "Topics covered this month",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Poetry",
+     "Essay Planning"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Targets for next month",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "use quotations",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Tutor comments",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "Enthusiastic reader.",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   }
+  ],
+  "names_removed": [],
+  "text_contains_instructions": false,
+  "hard_to_read": false
+ },
+ "model": "claude-haiku-5-5",
+ "input_tokens": 6016,
+ "output_tokens": 1500
+}

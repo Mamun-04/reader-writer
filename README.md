@@ -36,23 +36,28 @@ Every unseen test, pass or fail, is recorded in [TEST_LOG.md](TEST_LOG.md).
 
 ## Results
 
-These are for one read per form with Claude Haiku 5.5, without second looks.
+| Forms | How | Values right | Forms with the right outcome |
+| --- | --- | --- | --- |
+| **First test on 24 unseen forms** (prompt 3) | One read | **293/312 (93.9%)** | **12/24** |
+| All 77 practice forms (prompt 5) | One read | 1261/1276 (98.8%) | 68/77 |
+| All 77 practice forms (prompt 5) | Second looks | 1243/1276 (97.4%) | 71/77 |
 
-| Forms | Values right | Forms with the right outcome |
-| --- | --- | --- |
-| **First test on 24 unseen forms** (prompt 3) | **293/312 (93.9%)** | **12/24** |
-| All 77 practice forms (prompt 5) | 1261/1276 (98.8%) | 67/77 |
+The first row is the fairest one. The others are on forms the prompt was improved with, so they show what works
+now, not how it would do on a new form. The version with second looks has not had an unseen test yet.
 
-The first row is the fairer one. The second is on forms the prompt was improved with, so it shows what works
-now, not how it would do on a new form. All 77 cost $0.20 to read, about a quarter of a cent each.
+**What second looks change.** The first read uses Claude Haiku 5.5. 53 of the 77 forms got a second look, and 8 of
+those also went to Claude Sonnet 5.6.
 
-What one read still gets wrong ([full list](results/single-read.md)):
+- All 16 forms that should be held are still held. Four that were held only because of a misread ID no longer are
+- Fewer values count as right, because a value the two reads disagree on is left blank for a person. Almost all of
+  the drop is one form (X03), where the second read called every tick crossed out. That form was held anyway
+- Reading all 77 costs $0.68 instead of $0.20, or about 0.9 cents a form
 
-- Two wrong test scores got through with no warning: an "out of 40" read as 46 (V10), and a guess at a
-  score whose digits were written on top of each other (V12)
-- Two empty weeks were left out instead of being reported as blank, so nobody was told (A18)
-- Four forms were held only because one digit of an ID was misread (V02, M09, U08, U09)
-- Most other mistakes were blanks with a warning, which a person would check
+**What still goes wrong** ([with second looks](results/summary.md), [one read](results/single-read.md)):
+
+- One guessed test score still gets through with no warning. Both reads made the same guess at digits written on
+  top of each other (V12). Reading twice with the same model doesn't catch a mistake it makes twice
+- Six forms that should pass cleanly still ask for a quick look from a person
 
 ## Run it
 
