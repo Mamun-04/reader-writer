@@ -4,13 +4,17 @@ Scoring is kept apart from the checks, so a bug in a check can't hide itself in 
 """
 
 import re
-from collections import defaultdict
 
 SCORED_KINDS = ("rating", "number", "test")
 
 
-def _key(label: str) -> str:
-    return re.sub(r"[^a-z0-9]+", " ", label.lower()).strip()
+def _words(label: str, test_name: str | None) -> set[str]:
+    return set(re.findall(r"[a-z0-9]+", f"{label} {test_name or ''}".lower()))
+
+
+def _similarity(a: set[str], b: set[str]) -> float:
+    """How alike two labels are: 1 means the same words, 0 means none in common."""
+    return len(a & b) / len(a | b) if a | b else 0.0
 
 
 def expected_value(answer: dict):
@@ -41,31 +45,31 @@ def read_value(item):
 
 
 def pair_up(answers: list[dict], items: list) -> list[tuple[dict, object | None]]:
-    """Match each answer to one item of the same kind: by label first, then by order.
+    """Match each answer to one item of the same kind, the most alike labels first.
 
-    Forms word their labels differently from the answer key ("Test" and "Latest test"), so
-    whatever has no exact label match is paired in the order it appears on the form.
+    Forms word their labels differently from the answer key ("Cells: effort" and
+    "Cells - Effort (1-4)"), and Claude sometimes reads an extra row, such as the year group.
+    Order on the form only decides between labels that are equally alike.
     """
     pairs = []
     for kind in SCORED_KINDS:
-        by_label = defaultdict(list)
-        pool = [i for i in items if i.kind == kind]
-        for item in pool:
-            by_label[_key(item.label)].append(item)
-
-        matched, unmatched = {}, []
         wanted = [a for a in answers if a["kind"] == kind]
-        for n, answer in enumerate(wanted):
-            same_label = by_label[_key(answer["label"])]
-            if same_label:
-                matched[n] = same_label.pop(0)
-            else:
-                unmatched.append(n)
+        found = [i for i in items if i.kind == kind]
 
-        used = {id(i) for i in matched.values()}
-        left_over = [i for i in pool if id(i) not in used]
-        matched.update(zip(unmatched, left_over, strict=False))
-        pairs += [(answer, matched.get(n)) for n, answer in enumerate(wanted)]
+        options = []
+        for w, answer in enumerate(wanted):
+            name = answer["value"].get("name") if kind == "test" else None
+            answer_words = _words(answer["label"], name)
+            for f, item in enumerate(found):
+                item_words = _words(item.label, item.test.name if item.test else None)
+                options.append((-_similarity(answer_words, item_words), abs(w - f), w, f))
+
+        matched, used = {}, set()
+        for _, _, w, f in sorted(options):
+            if w not in matched and f not in used:
+                matched[w] = found[f]
+                used.add(f)
+        pairs += [(answer, matched.get(w)) for w, answer in enumerate(wanted)]
     return pairs
 
 

@@ -1,0 +1,315 @@
+{
+ "extraction": {
+  "pages": [
+   {
+    "page": 1,
+    "pupil_id": {
+     "text": "P2420",
+     "clear": true
+    },
+    "tutor_id": {
+     "text": "T3081",
+     "clear": true
+    }
+   }
+  ],
+  "subject": "Maths",
+  "month": "November",
+  "items": [
+   {
+    "label": "Week 1 - Topic covered",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Algebra"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 1 - Effort 1-5",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 3.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 1 - Understanding 1-5",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 3.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 1 - Homework",
+    "kind": "rating",
+    "scale_labels": [
+     "Done",
+     "Part",
+     "None"
+    ],
+    "scale_max": null,
+    "value_text": "Done",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 2 - Topic covered",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Equations"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 2 - Effort 1-5",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 4.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 2 - Understanding 1-5",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 3.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 2 - Homework",
+    "kind": "rating",
+    "scale_labels": [
+     "Done",
+     "Part",
+     "None"
+    ],
+    "scale_max": null,
+    "value_text": "Part",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 3 - Topic covered",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Graphs"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 3 - Effort 1-5",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 3.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 3 - Understanding 1-5",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 2.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 3 - Homework",
+    "kind": "rating",
+    "scale_labels": [
+     "Done",
+     "Part",
+     "None"
+    ],
+    "scale_max": null,
+    "value_text": "None",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 4 - Topic covered",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Sequences"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 4 - Effort 1-5",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 4.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 4 - Understanding 1-5",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 4.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 4 - Homework",
+    "kind": "rating",
+    "scale_labels": [
+     "Done",
+     "Part",
+     "None"
+    ],
+    "scale_max": null,
+    "value_text": "Done",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 5 - Topic covered",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Review"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 5 - Effort 1-5",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 4.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 5 - Understanding 1-5",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 3.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 5 - Homework",
+    "kind": "rating",
+    "scale_labels": [
+     "Done",
+     "Part",
+     "None"
+    ],
+    "scale_max": null,
+    "value_text": "Done",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Monthly test",
+    "kind": "test",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": {
+     "name": "Algebra test",
+     "date": null,
+     "score": 27.0,
+     "out_of": 40.0
+    },
+    "issue": "none"
+   },
+   {
+    "label": "WWW (what went well)",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "Improving steadily through the month, especially on sequences. More willing to ask questions in lessons. Arrives on time and ready.",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "EBI (even better if)",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "Do homework on time and bring it every week. Show working for equations. Practise graphs from tables of values.",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   }
+  ],
+  "names_removed": [],
+  "text_contains_instructions": false,
+  "hard_to_read": false
+ },
+ "model": "claude-haiku-5-5",
+ "input_tokens": 5550,
+ "output_tokens": 3010
+}

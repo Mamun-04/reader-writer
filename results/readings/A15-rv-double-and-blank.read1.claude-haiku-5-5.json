@@ -1,0 +1,222 @@
+{
+ "extraction": {
+  "pages": [
+   {
+    "page": 1,
+    "pupil_id": {
+     "text": "P2416",
+     "clear": true
+    },
+    "tutor_id": {
+     "text": "T3092",
+     "clear": false
+    }
+   }
+  ],
+  "subject": "Science",
+  "month": "11",
+  "items": [
+   {
+    "label": "Progress this month",
+    "kind": "rating",
+    "scale_labels": [
+     "Ahead",
+     "On track",
+     "Behind"
+    ],
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "multiple_marks"
+   },
+   {
+    "label": "Target grade",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 9.0,
+    "value_text": null,
+    "value_number": 6.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Current grade",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 9.0,
+    "value_text": null,
+    "value_number": 5.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Completes homework",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Sometimes",
+     "No"
+    ],
+    "scale_max": null,
+    "value_text": "Yes",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Arrives on time",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Sometimes",
+     "No"
+    ],
+    "scale_max": null,
+    "value_text": "Sometimes",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Brings equipment",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Sometimes",
+     "No"
+    ],
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "blank"
+   },
+   {
+    "label": "Works independently",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Sometimes",
+     "No"
+    ],
+    "scale_max": null,
+    "value_text": "Yes",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Asks for help",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Sometimes",
+     "No"
+    ],
+    "scale_max": null,
+    "value_text": "No",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Shows working out",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Sometimes",
+     "No"
+    ],
+    "scale_max": null,
+    "value_text": "Sometimes",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Checks answers",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Sometimes",
+     "No"
+    ],
+    "scale_max": null,
+    "value_text": "Yes",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Stays focused",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Sometimes",
+     "No"
+    ],
+    "scale_max": null,
+    "value_text": "Yes",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Latest test",
+    "kind": "test",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": {
+     "name": "Atoms quiz",
+     "date": null,
+     "score": 11.0,
+     "out_of": 20.0
+    },
+    "issue": "none"
+   },
+   {
+    "label": "WWW (what went well)",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "Polite and hard working.",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "EBI (even better if)",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "Revise key terms.",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   }
+  ],
+  "names_removed": [],
+  "text_contains_instructions": false,
+  "hard_to_read": false
+ },
+ "model": "claude-haiku-5-5",
+ "input_tokens": 5550,
+ "output_tokens": 2339
+}

@@ -1,0 +1,74 @@
+{
+ "extraction": {
+  "pages": [
+   {
+    "page": 1,
+    "pupil_id": {
+     "text": "P2410",
+     "clear": true
+    },
+    "tutor_id": {
+     "text": "T3081",
+     "clear": true
+    }
+   }
+  ],
+  "subject": null,
+  "month": "November",
+  "items": [
+   {
+    "label": "Overall grade this month",
+    "kind": "rating",
+    "scale_labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ],
+    "scale_max": null,
+    "value_text": "C",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Latest test",
+    "kind": "test",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": {
+     "name": null,
+     "date": null,
+     "score": null,
+     "out_of": null
+    },
+    "issue": "blank"
+   },
+   {
+    "label": "Notes",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "The pupil worked hard today and his mum, a person, said he is worried about the exam.",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   }
+  ],
+  "names_removed": [
+   "Kieran",
+   "Mrs Doyle"
+  ],
+  "text_contains_instructions": false,
+  "hard_to_read": false
+ },
+ "model": "claude-haiku-5-5",
+ "input_tokens": 5550,
+ "output_tokens": 946
+}

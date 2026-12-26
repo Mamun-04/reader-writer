@@ -47,6 +47,12 @@ def test_an_extra_row_does_not_shift_the_rest():
     assert wrong_values(answers, read)[0] == []
 
 
+def test_an_extra_row_is_ignored_when_labels_are_worded_differently():
+    answers = [number("Cells: target grade", 6), number("Cells: effort", 3)]
+    read = [score("Year", 9), score("Cells - Target (1-9)", 6), score("Cells - Effort (1-4)", 3)]
+    assert wrong_values(answers, read)[0] == []
+
+
 def test_an_impossible_score_should_have_been_blanked():
     answer = {"label": "Test", "kind": "test", "value": {"score": 45, "out_of": 40}}
     assert wrong_values([answer], [exam("Essay", None, None)])[0] == []
