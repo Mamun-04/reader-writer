@@ -123,7 +123,8 @@ docker run --rm report-reader
 
 ## Limits
 
-- Font handwriting is easier to read than real handwriting, so expect lower scores on real forms.
+- Computer-generated handwriting, even when messy, is easier to read than real handwriting, so expect lower
+  scores on real forms.
 - The prompt was developed against forms like these. They work as a regression test, not as proof
   of accuracy on forms it has never seen.
 - The writer has not been measured the way the reader has. It can leave out a low rating, and nothing checks for
