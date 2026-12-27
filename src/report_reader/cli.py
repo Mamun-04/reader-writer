@@ -39,6 +39,13 @@ def write(root: Path, name: str) -> int:
     return 0
 
 
+def report_name(single: bool, first: str, second: str) -> str:
+    """The usual models write the main reports. Any others go in results/compare/."""
+    if first == second == FAST_MODEL:
+        return "single-read.md" if single else "summary.md"
+    return f"compare/{first}-alone.md" if single else f"compare/{first}-then-{second}.md"
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="report-reader")
     commands = parser.add_subparsers(dest="command", required=True)
@@ -57,6 +64,8 @@ def main(argv: list[str] | None = None) -> int:
     score.add_argument("--offline", action="store_true", help="saved readings only, no API calls")
     score.add_argument("--fresh", action="store_true", help="ignore saved readings and pay again")
     score.add_argument("--single", action="store_true", help="one read per form, no second looks")
+    score.add_argument("--first", default=FAST_MODEL, help="model for the first read")
+    score.add_argument("--second", default=FAST_MODEL, help="model for the second read")
 
     args = parser.parse_args(argv)
     try:
@@ -70,7 +79,15 @@ def main(argv: list[str] | None = None) -> int:
             return write(args.root, args.form)
         if args.offline and args.fresh:
             parser.error("--offline and --fresh can't be used together")
-        results, skipped = evaluate(args.root, args.only, args.offline, args.fresh, args.single)
+        results, skipped = evaluate(
+            args.root,
+            args.only,
+            args.offline,
+            args.fresh,
+            args.single,
+            args.first,
+            args.second,
+        )
     except (ReadError, anthropic.AnthropicError) as error:
         print(f"Could not read the form: {error}", file=sys.stderr)
         return 1
@@ -89,7 +106,8 @@ def main(argv: list[str] | None = None) -> int:
     report = summary(results)
     print(report)
     if not args.only and not skipped:
-        path = args.root / "results" / ("single-read.md" if args.single else "summary.md")
+        path = args.root / "results" / report_name(args.single, args.first, args.second)
+        path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(report, encoding="utf-8")
         print(f"Saved to {path}")
     return 0

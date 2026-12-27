@@ -61,6 +61,10 @@ class Extraction(BaseModel):
     hard_to_read: bool
 
 
+class ReadError(Exception):
+    """The model did not return a usable reading (for example, a refusal or a cut-off answer)."""
+
+
 class Reading(BaseModel):
     """One call to the model: what it read and what it used."""
 
@@ -94,9 +98,17 @@ class Draft(BaseModel):
 # ---- What the centre already knows ----
 
 
-class Pupil(BaseModel):
+class Lesson(BaseModel):
     subject: str
     tutor_id: str
+
+
+class Pupil(Lesson):
+    other_lessons: list[Lesson] = []  # for a pupil who takes more than one subject
+
+    @property
+    def lessons(self) -> list[Lesson]:
+        return [self, *self.other_lessons]
 
 
 class Tutor(BaseModel):

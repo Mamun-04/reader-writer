@@ -1,0 +1,58 @@
+{
+ "extraction": {
+  "pages": [
+   {
+    "page": 1,
+    "pupil_id": {
+     "text": "P2410",
+     "clear": true
+    },
+    "tutor_id": {
+     "text": "T3081",
+     "clear": true
+    }
+   }
+  ],
+  "subject": null,
+  "month": "November",
+  "items": [
+   {
+    "label": "Overall grade this month",
+    "kind": "rating",
+    "scale_labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ],
+    "scale_max": null,
+    "value_text": "C",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Notes",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "the pupil worked hard today and his mum, the parent, said he is worried about the exam.",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   }
+  ],
+  "names_removed": [
+   "Kieran",
+   "Mrs Doyle"
+  ],
+  "text_contains_instructions": false,
+  "hard_to_read": false
+ },
+ "model": "gpt-6-luna",
+ "input_tokens": 5306,
+ "output_tokens": 626
+}

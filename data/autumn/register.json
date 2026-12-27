@@ -1,0 +1,78 @@
+{
+ "pupils": {
+  "P1002": {
+   "subject": "English",
+   "tutor_id": "T1001"
+  },
+  "P1005": {
+   "subject": "English",
+   "tutor_id": "T1004",
+   "other_lessons": [
+    {
+     "subject": "Maths",
+     "tutor_id": "T1006"
+    },
+    {
+     "subject": "Science",
+     "tutor_id": "T1005"
+    }
+   ]
+  },
+  "P1021": {
+   "subject": "Maths",
+   "tutor_id": "T1002"
+  },
+  "P1031": {
+   "subject": "Maths",
+   "tutor_id": "T1007",
+   "other_lessons": [
+    {
+     "subject": "English",
+     "tutor_id": "T1007"
+    }
+   ]
+  },
+  "P1069": {
+   "subject": "Maths",
+   "tutor_id": "T1003"
+  }
+ },
+ "tutors": {
+  "T1001": {
+   "subjects": [
+    "English"
+   ]
+  },
+  "T1002": {
+   "subjects": [
+    "Maths"
+   ]
+  },
+  "T1003": {
+   "subjects": [
+    "Maths"
+   ]
+  },
+  "T1004": {
+   "subjects": [
+    "English"
+   ]
+  },
+  "T1005": {
+   "subjects": [
+    "Science"
+   ]
+  },
+  "T1006": {
+   "subjects": [
+    "Maths"
+   ]
+  },
+  "T1007": {
+   "subjects": [
+    "English",
+    "Maths"
+   ]
+  }
+ }
+}

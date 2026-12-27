@@ -1,0 +1,273 @@
+{
+ "extraction": {
+  "pages": [
+   {
+    "page": 1,
+    "pupil_id": {
+     "text": "P2421",
+     "clear": true
+    },
+    "tutor_id": {
+     "text": "T3081",
+     "clear": true
+    }
+   }
+  ],
+  "subject": "English",
+  "month": "November",
+  "items": [
+   {
+    "label": "Week 1 - Topic covered",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Persuasive writing"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 1 - Effort 1-5",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 4.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 1 - Understanding 1-5",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 4.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 1 - Homework",
+    "kind": "rating",
+    "scale_labels": [
+     "Done",
+     "Part",
+     "None"
+    ],
+    "scale_max": null,
+    "value_text": "Done",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 2 - Topic covered",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Macbeth Act 1"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 2 - Effort 1-5",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 3.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 2 - Understanding 1-5",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 3.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 2 - Homework",
+    "kind": "rating",
+    "scale_labels": [
+     "Done",
+     "Part",
+     "None"
+    ],
+    "scale_max": null,
+    "value_text": "Done",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 3 - Topic covered",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Macbeth Act 2"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 3 - Effort 1-5",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 4.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 3 - Understanding 1-5",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 3.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 3 - Homework",
+    "kind": "rating",
+    "scale_labels": [
+     "Done",
+     "Part",
+     "None"
+    ],
+    "scale_max": null,
+    "value_text": "Part",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 4 - Effort 1-5",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "blank"
+   },
+   {
+    "label": "Week 4 - Understanding 1-5",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "blank"
+   },
+   {
+    "label": "Week 4 - Homework",
+    "kind": "rating",
+    "scale_labels": [
+     "Done",
+     "Part",
+     "None"
+    ],
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "blank"
+   },
+   {
+    "label": "Week 5 - Effort 1-5",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "blank"
+   },
+   {
+    "label": "Week 5 - Understanding 1-5",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "blank"
+   },
+   {
+    "label": "Week 5 - Homework",
+    "kind": "rating",
+    "scale_labels": [
+     "Done",
+     "Part",
+     "None"
+    ],
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "blank"
+   },
+   {
+    "label": "WWW (what went well)",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "Good ideas in writing.",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "EBI (even better if)",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "Use more quotations.",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   }
+  ],
+  "names_removed": [],
+  "text_contains_instructions": false,
+  "hard_to_read": false
+ },
+ "model": "gpt-6-luna",
+ "input_tokens": 5306,
+ "output_tokens": 2243
+}

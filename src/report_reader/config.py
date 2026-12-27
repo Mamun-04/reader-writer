@@ -7,12 +7,13 @@ STRONG_MODEL = "claude-sonnet-5-6"
 # A messy two-page form can use over 8,000. You only pay for what is used.
 MAX_TOKENS = 16_000
 
-# US dollars per million tokens (input, output), checked 25 December 2026.
+# US dollars per million tokens (input, output), checked 25 to 27 December 2026.
 # Haiku's price is for prompts up to 100,000 tokens, far more than one form needs.
 # https://platform.claude.com/docs/en/about-claude/pricing
 PRICES = {
     "claude-haiku-5-5": (0.10, 0.50),
     "claude-sonnet-5-6": (2.00, 10.00),
+    "gpt-6-luna": (0.10, 0.50),  # https://developers.openai.com/docs/models/gpt-6-luna
 }
 
 

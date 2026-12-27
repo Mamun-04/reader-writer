@@ -1,0 +1,245 @@
+{
+ "extraction": {
+  "pages": [
+   {
+    "page": 1,
+    "pupil_id": {
+     "text": "P3636",
+     "clear": true
+    },
+    "tutor_id": {
+     "text": "T4151",
+     "clear": true
+    }
+   }
+  ],
+  "subject": "Maths",
+  "month": "January",
+  "items": [
+   {
+    "label": "Week 1 - Effort",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 4.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 1 - Understanding",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 4.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 1 - Classwork",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 3.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 1 - Confidence",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 3.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 2 - Effort",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 2.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 2 - Understanding",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 4.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 2 - Classwork",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 5.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 2 - Confidence",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 7.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 3 - Effort",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 3.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 3 - Understanding",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 2.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 3 - Classwork",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 2.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 3 - Confidence",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 3.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 4 - Effort",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 3.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 4 - Understanding",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "blank"
+   },
+   {
+    "label": "Week 4 - Classwork",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 3.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 4 - Confidence",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 5.0,
+    "value_text": null,
+    "value_number": 5.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Topics covered",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Area",
+     "Volume",
+     "Circles"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Assessment",
+    "kind": "test",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": {
+     "name": "Ratio",
+     "date": "18/01",
+     "score": 15.0,
+     "out_of": 25.0
+    },
+    "issue": "none"
+   },
+   {
+    "label": "Tutor's note",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "Times tables have really improved.\nNext we need to practise long division.",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   }
+  ],
+  "names_removed": [],
+  "text_contains_instructions": false,
+  "hard_to_read": false
+ },
+ "model": "gpt-6-luna",
+ "input_tokens": 5306,
+ "output_tokens": 2285
+}

@@ -138,3 +138,19 @@ def test_a_perfect_reading_gets_the_outcome_in_the_answer_key(pack, name):
     assert result.outcome == answer["disposition"], raised
     assert set(answer["flags"]) <= raised
     assert wrong_values(answer["truth"]["items"], result.cleaned.items)[0] == []
+
+
+@pytest.mark.parametrize(
+    ("subject", "tutor", "code"),
+    [
+        ("Maths", "T1006", None),
+        ("English", "T1004", None),
+        ("English", "T1006", "SUBJECT_MISMATCH"),  # a real tutor, but for the pupil's Maths
+        ("History", "T1006", "SUBJECT_MISMATCH"),
+        ("Maths", "T1003", "TUTOR_NOT_ASSIGNED"),
+    ],
+)
+def test_a_pupil_can_take_several_subjects(subject, tutor, code):
+    register = load_pack("autumn")[1]
+    result = check_form(form(pages=[page(1, "P1005", tutor)], subject=subject), register)
+    assert [flag.code for flag in result.flags] == ([code] if code else [])

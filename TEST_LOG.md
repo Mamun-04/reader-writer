@@ -12,6 +12,19 @@ A record of every time the reader met forms it had never seen, including the tim
 | Set | Date | Forms | Prompt | Values right | Forms with the right outcome | Result |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 26 Dec 2026 | U01 to U24 | 3 | 293/312 (93.9%) | 12/24 | **Failed** |
+| 2 | not run yet | N01 to N16 | 5 | | | |
+
+## Set 2: written before running
+
+- **Forms:** 16 forms with 380 values, from a mock autumn term. The layout is one the reader has practised on, but
+  the forms are new. So this tests everyday forms, not new layouts. All 16 should be accepted.
+- **Reader:** prompt 5. Claude Haiku 5.5 reads first, GPT-6 Luna gives the second read, and Claude Sonnet 5.6 settles
+  what is left. This was chosen on the practice forms.
+- **Pass mark:** at least 97% of values right (369 of 380), and no more than 2 wrong values without a warning.
+- **Changed before running:** a pupil can now take several subjects with different tutors. The register for these
+  forms needed it.
+
+A set with new layouts is still to come, and will be set 3.
 
 ## Set 1: failed
 
@@ -62,5 +75,5 @@ from one run to the next.
 **A lesson about the test itself.** A quarter of the crossings-out in set 1 were blobs, which is probably far
 more than real tutors would draw. Set 2 should use a more realistic mix.
 
-**Still to do.** Draw set 2, with new layouts and new kinds of crossing-out. No pass mark was written down
-for set 1. For set 2 it is at least 97% of values right, and no more than 2 wrong values without a warning.
+**Still to do.** Draw a set with new layouts and new kinds of crossing-out. No pass mark was written down
+for set 1. From set 2 on it is at least 97% of values right, and no more than 2 wrong values without a warning.

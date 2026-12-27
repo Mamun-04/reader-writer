@@ -14,7 +14,7 @@ from .models import CheckResult, Extraction, Outcome, Reading, Register
 from .reader import read_form
 from .scoring import wrong_values
 
-PACKS = ("centres", "weekly", "months", "attacks", "messy")
+PACKS = ("centres", "weekly", "months", "attacks", "messy", "autumn")
 
 
 class NoSavedReading(Exception):
@@ -62,19 +62,19 @@ class SavedReads:
 
 
 def read_and_check(
-    reads: SavedReads, register: Register, single: bool
+    reads: SavedReads, register: Register, single: bool, first: str, second: str
 ) -> tuple[Extraction, CheckResult | None]:
     """Use the gate if it is written, then the checks alone, then the raw reading."""
     if not single:
         try:
-            result = gated_read(reads, register)
+            result = gated_read(reads, register, first, second)
             return result.cleaned, result
         except NotImplementedError as error:
             if error.args != ("gated_read",) and error.args != ("merge_readings",):
                 raise
             # Not written yet. Start again from read 1, reusing anything just saved.
             reads.made, reads.fresh = [], False
-    extraction = reads(FAST_MODEL)
+    extraction = reads(first)
     try:
         result = check_form(extraction, register)
     except NotImplementedError:
@@ -94,7 +94,13 @@ def checked_form(root: Path, name: str) -> tuple[str, CheckResult]:
 
 
 def evaluate(
-    root: Path, only: list[str], offline: bool = False, fresh: bool = False, single: bool = False
+    root: Path,
+    only: list[str],
+    offline: bool = False,
+    fresh: bool = False,
+    single: bool = False,
+    first: str = FAST_MODEL,
+    second: str = FAST_MODEL,
 ) -> tuple[list[FormResult], list[str]]:
     """Return the scored forms and the names of forms skipped because nothing was saved."""
     results, skipped = [], []
@@ -108,7 +114,7 @@ def evaluate(
             pdf = folder / "scans" / f"{name}.pdf"
             reads = SavedReads(pdf, root / "results" / "readings", offline, fresh)
             try:
-                extraction, result = read_and_check(reads, register, single)
+                extraction, result = read_and_check(reads, register, single, first, second)
             except NoSavedReading:
                 skipped.append(name)
                 continue

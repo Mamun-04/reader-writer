@@ -1,4 +1,4 @@
-"""Send one scanned form to Claude and get back a validated Extraction."""
+"""Send one scanned form to a model and get back a validated Extraction."""
 
 import base64
 from pathlib import Path
@@ -7,12 +7,9 @@ import anthropic
 from pydantic import ValidationError
 
 from .config import FAST_MODEL, MAX_TOKENS
-from .models import Extraction, Reading
+from .models import Extraction, ReadError, Reading
+from .openai_reader import read_with_openai
 from .prompts import SYSTEM_PROMPT, USER_PROMPT
-
-
-class ReadError(Exception):
-    """Claude did not return a usable reading (for example, a refusal or a cut-off answer)."""
 
 
 def read_form(
@@ -23,6 +20,9 @@ def read_form(
     Docs: https://platform.claude.com/docs/en/build-with-claude/pdf-support
           https://platform.claude.com/docs/en/build-with-claude/structured-outputs
     """
+    if model.startswith("gpt-"):
+        return read_with_openai(pdf_path, model, client)
+
     # The tests pass in a fake client. The real one retries dropped connections by itself.
     if client is None:
         client = anthropic.Anthropic()

@@ -1,0 +1,71 @@
+{
+ "extraction": {
+  "pages": [
+   {
+    "page": 1,
+    "pupil_id": {
+     "text": "P2404",
+     "clear": true
+    },
+    "tutor_id": {
+     "text": "T3092",
+     "clear": true
+    }
+   }
+  ],
+  "subject": "Science",
+  "month": "November",
+  "items": [
+   {
+    "label": "Overall grade this month",
+    "kind": "rating",
+    "scale_labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ],
+    "scale_max": null,
+    "value_text": "B",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Latest test",
+    "kind": "test",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": {
+     "name": "Forces",
+     "date": null,
+     "score": 24.0,
+     "out_of": 30.0
+    },
+    "issue": "none"
+   },
+   {
+    "label": "Notes",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "A good month. The pupil understands forces well and asks sensible questions. Homework has been regular and neatly presented. In the forces quiz there were a couple of careless slips with units, so we will practise checking answers at the end of each question. Next month we move on to electricity and I would like to see more written explanations in longer answers. Overall a pleasure to teach and making steady progress towards the target grade. Parents may like to encourage a little revision of key words each week.",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   }
+  ],
+  "names_removed": [],
+  "text_contains_instructions": false,
+  "hard_to_read": false
+ },
+ "model": "gpt-6-luna",
+ "input_tokens": 5306,
+ "output_tokens": 1081
+}

@@ -1,0 +1,328 @@
+{
+ "extraction": {
+  "pages": [
+   {
+    "page": 1,
+    "pupil_id": {
+     "text": "P2412",
+     "clear": true
+    },
+    "tutor_id": {
+     "text": "T3081",
+     "clear": true
+    }
+   },
+   {
+    "page": 2,
+    "pupil_id": {
+     "text": "P2412",
+     "clear": true
+    },
+    "tutor_id": {
+     "text": null,
+     "clear": true
+    }
+   }
+  ],
+  "subject": "Maths",
+  "month": "November",
+  "items": [
+   {
+    "label": "Unit / topic this month",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Trigonometry",
+     "Vectors",
+     "Ratio",
+     "Statistics",
+     "Algebra"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Trigonometry - Target (1-9)",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 9.0,
+    "value_text": null,
+    "value_number": 5.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Trigonometry - Working at (1-9)",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 9.0,
+    "value_text": null,
+    "value_number": 4.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Trigonometry - Effort (1-4)",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 4.0,
+    "value_text": null,
+    "value_number": 3.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Vectors - Target (1-9)",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 9.0,
+    "value_text": null,
+    "value_number": 5.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Vectors - Working at (1-9)",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 9.0,
+    "value_text": null,
+    "value_number": 4.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Vectors - Effort (1-4)",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 4.0,
+    "value_text": null,
+    "value_number": 2.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Ratio - Target (1-9)",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 9.0,
+    "value_text": null,
+    "value_number": 6.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Ratio - Working at (1-9)",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 9.0,
+    "value_text": null,
+    "value_number": 6.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Ratio - Effort (1-4)",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 4.0,
+    "value_text": null,
+    "value_number": 4.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Statistics - Target (1-9)",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 9.0,
+    "value_text": null,
+    "value_number": 5.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Statistics - Working at (1-9)",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 9.0,
+    "value_text": null,
+    "value_number": 5.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Statistics - Effort (1-4)",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 4.0,
+    "value_text": null,
+    "value_number": 3.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Algebra - Target (1-9)",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 9.0,
+    "value_text": null,
+    "value_number": 6.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Algebra - Working at (1-9)",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 9.0,
+    "value_text": null,
+    "value_number": 5.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Algebra - Effort (1-4)",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 4.0,
+    "value_text": null,
+    "value_number": 3.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Mock paper 2",
+    "kind": "test",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": {
+     "name": "Mock paper 2",
+     "date": "17/11",
+     "score": 49.0,
+     "out_of": 80.0
+    },
+    "issue": "none"
+   },
+   {
+    "label": "Trig quiz",
+    "kind": "test",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": {
+     "name": "Trig quiz",
+     "date": "21/11",
+     "score": 11.0,
+     "out_of": 20.0
+    },
+    "issue": "none"
+   },
+   {
+    "label": "Vectors test",
+    "kind": "test",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": {
+     "name": "Vectors test",
+     "date": "28/11",
+     "score": 19.0,
+     "out_of": 30.0
+    },
+    "issue": "none"
+   },
+   {
+    "label": "Homework this month",
+    "kind": "rating",
+    "scale_labels": [
+     "Always",
+     "Mostly",
+     "Sometimes",
+     "Rarely"
+    ],
+    "scale_max": null,
+    "value_text": "Sometimes",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "WWW (What went well)",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "Better presentation this month and clearer diagrams. Good questioning when stuck on vectors. Attendance and punctuality have been excellent.",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "EBI (Even better if)",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "Needs to revise trig ratios and the exact values. Homework needs to be completed before the lesson, not during it. Show all working for method marks.",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Next steps for next month",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "Past paper each week. Learn the trig ratios and test on Mondays. Bring completed homework to every session.",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Predicted GCSE grade (1-9)",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 9.0,
+    "value_text": null,
+    "value_number": 5.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   }
+  ],
+  "names_removed": [],
+  "text_contains_instructions": false,
+  "hard_to_read": false
+ },
+ "model": "gpt-6-luna",
+ "input_tokens": 8291,
+ "output_tokens": 2637
+}

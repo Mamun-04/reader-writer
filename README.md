@@ -26,7 +26,7 @@ The model never decides whether its own answer is good enough. That is the job o
 
 ## The test forms
 
-There are 77 mock forms in [data/](data), each with an answer key. All of them are computer-generated:
+There are 93 mock forms in [data/](data), each with an answer key. All of them are computer-generated:
 the centres, pupils, tutors and comments are invented, and the handwriting is a set of fonts.
 
 - `centres`: 18 forms in the styles of six made-up centres, to test layouts the reader hasn't seen
@@ -36,6 +36,8 @@ the centres, pupils, tutors and comments are invented, and the handwriting is a 
   other two only sound like it, to check that ordinary comments aren't held
 - `messy`: 24 forms from four more made-up centres, in messy joined-up writing. They were the first
   test set the reader had never seen. It failed, so they are now practice forms
+- `autumn`: 16 forms for five pupils over two months, some taking several subjects. Kept unseen until the
+  second test
 
 Every unseen test, pass or fail, is recorded in [TEST_LOG.md](TEST_LOG.md).
 
@@ -79,7 +81,7 @@ The tests and `--offline` need no API key. To read forms, set `ANTHROPIC_API_KEY
 ```
 report-reader read data/centres/scans/A01-bw-perfect.pdf
 report-reader evaluate A01 A02      # only these forms
-report-reader evaluate              # all 77, saved to results/summary.md
+report-reader evaluate              # all 93, saved to results/summary.md
 report-reader write V01             # a report for one form
 ```
 

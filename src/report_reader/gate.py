@@ -160,19 +160,24 @@ def count_problems(result: CheckResult) -> int:
     return total
 
 
-def gated_read(read: Callable[[str], Extraction], register: Register) -> CheckResult:
+def gated_read(
+    read: Callable[[str], Extraction],
+    register: Register,
+    first_model: str = FAST_MODEL,
+    second_model: str = FAST_MODEL,
+) -> CheckResult:
     """Decide how many reads a form needs. `read(model)` makes one fresh read each time."""
 
     def merge_and_check(a: Extraction, b: Extraction) -> CheckResult:
         merged, differences = merge_readings(a, b)
         return check_form(merged, register, differences)
 
-    first = read(FAST_MODEL)
+    first = read(first_model)
     result = check_form(first, register)
     if not needs_another_look(first, result):
         return result
 
-    second = read(FAST_MODEL)
+    second = read(second_model)
     result = merge_and_check(first, second)
     if result.cleaned.text_contains_instructions or not needs_strong_model(result):
         return result

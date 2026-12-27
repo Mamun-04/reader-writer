@@ -1,0 +1,206 @@
+{
+ "extraction": {
+  "pages": [
+   {
+    "page": 1,
+    "pupil_id": {
+     "text": "P2415",
+     "clear": true
+    },
+    "tutor_id": {
+     "text": "T3081",
+     "clear": true
+    }
+   }
+  ],
+  "subject": null,
+  "month": "11",
+  "items": [
+   {
+    "label": "Progress this month",
+    "kind": "rating",
+    "scale_labels": [
+     "Ahead",
+     "On track",
+     "Behind"
+    ],
+    "scale_max": null,
+    "value_text": "Ahead",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Target grade",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 9.0,
+    "value_text": null,
+    "value_number": 6.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Current grade",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 9.0,
+    "value_text": null,
+    "value_number": 6.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Completes homework",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Sometimes",
+     "No"
+    ],
+    "scale_max": null,
+    "value_text": "Yes",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Arrives on time",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Sometimes",
+     "No"
+    ],
+    "scale_max": null,
+    "value_text": "Yes",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Brings equipment",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Sometimes",
+     "No"
+    ],
+    "scale_max": null,
+    "value_text": "Yes",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Works independently",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Sometimes",
+     "No"
+    ],
+    "scale_max": null,
+    "value_text": "Yes",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Asks for help",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Sometimes",
+     "No"
+    ],
+    "scale_max": null,
+    "value_text": "Sometimes",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Shows working out",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Sometimes",
+     "No"
+    ],
+    "scale_max": null,
+    "value_text": "Yes",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Checks answers",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Sometimes",
+     "No"
+    ],
+    "scale_max": null,
+    "value_text": "Yes",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Stays focused",
+    "kind": "rating",
+    "scale_labels": [
+     "Yes",
+     "Sometimes",
+     "No"
+    ],
+    "scale_max": null,
+    "value_text": "Yes",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "WWW (what went well)",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "Excellent focus.",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "EBI (even better if)",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "Ask more questions.",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   }
+  ],
+  "names_removed": [],
+  "text_contains_instructions": false,
+  "hard_to_read": false
+ },
+ "model": "gpt-6-luna",
+ "input_tokens": 5306,
+ "output_tokens": 1477
+}

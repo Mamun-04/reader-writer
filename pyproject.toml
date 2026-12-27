@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Reads scanned forms with Claude, checks the result in code and measures how often it is right."
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = ["anthropic>=2.25,<3", "pydantic>=2.7,<3"]
+dependencies = ["anthropic>=2.25,<3", "openai>=3.76,<4", "pydantic>=2.7,<3"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "ruff>=0.6"]

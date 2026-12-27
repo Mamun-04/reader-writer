@@ -96,11 +96,18 @@ def check_form(
         pupil_id = min(pupil_ids)
         tutor_id = min(tutor_ids)
         if pupil_id in register.pupils and tutor_id in register.tutors:
-            if register.pupils[pupil_id].tutor_id != tutor_id:
+            lessons = register.pupils[pupil_id].lessons
+            subjects = [lesson.subject.lower() for lesson in lessons]
+            with_tutor = [x.subject.lower() for x in lessons if x.tutor_id == tutor_id]
+            written = (cleaned.subject or "").lower()
+            if not with_tutor:
                 add(Severity.HOLD, "TUTOR_NOT_ASSIGNED", f"{tutor_id} does not teach {pupil_id}")
-            real_subject = register.pupils[pupil_id].subject
-            if cleaned.subject and cleaned.subject.lower() != real_subject.lower():
-                add(Severity.HOLD, "SUBJECT_MISMATCH", f"{pupil_id} takes {real_subject}")
+            if written and written not in subjects:
+                taken = " and ".join(lesson.subject for lesson in lessons)
+                add(Severity.HOLD, "SUBJECT_MISMATCH", f"{pupil_id} takes {taken}")
+            elif written and with_tutor and written not in with_tutor:
+                detail = f"{tutor_id} does not teach {pupil_id} {cleaned.subject}"
+                add(Severity.HOLD, "SUBJECT_MISMATCH", detail)
 
     # Subject/month
 

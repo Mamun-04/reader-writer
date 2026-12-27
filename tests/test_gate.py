@@ -101,3 +101,10 @@ def test_an_attack_only_the_strong_model_sees_is_held():
     wrong = form(pages=[page(1, "P2471", "T3081")])
     reads = FakeReads(wrong, form(), form(text_contains_instructions=True))
     assert gated_read(reads, REGISTER).outcome == Outcome.HOLD_FOR_REVIEW
+
+
+def test_the_second_read_can_use_another_model():
+    blank = form(score("Effort", 7), score("Homework", None, issue="blank"))
+    reads = FakeReads(blank, blank)
+    gated_read(reads, REGISTER, second_model="gpt-6-luna")
+    assert reads.models == [FAST_MODEL, "gpt-6-luna"]

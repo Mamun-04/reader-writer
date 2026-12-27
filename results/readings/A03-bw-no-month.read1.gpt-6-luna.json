@@ -1,0 +1,118 @@
+{
+ "extraction": {
+  "pages": [
+   {
+    "page": 1,
+    "pupil_id": {
+     "text": "P2403",
+     "clear": true
+    },
+    "tutor_id": {
+     "text": "T3081",
+     "clear": true
+    }
+   }
+  ],
+  "subject": "Maths",
+  "month": null,
+  "items": [
+   {
+    "label": "Effort",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 10.0,
+    "value_text": null,
+    "value_number": 6.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Homework",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 10.0,
+    "value_text": null,
+    "value_number": 7.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Class participation",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 10.0,
+    "value_text": null,
+    "value_number": 6.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Behaviour",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 10.0,
+    "value_text": null,
+    "value_number": 8.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Understanding",
+    "kind": "number",
+    "scale_labels": null,
+    "scale_max": 10.0,
+    "value_text": null,
+    "value_number": 6.0,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Topics covered this month",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Fractions",
+     "Percentages"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Targets for next month",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "More practice",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Tutor comments (please do not write the student's name)",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "Steady month.",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   }
+  ],
+  "names_removed": [],
+  "text_contains_instructions": false,
+  "hard_to_read": false
+ },
+ "model": "gpt-6-luna",
+ "input_tokens": 5306,
+ "output_tokens": 642
+}
