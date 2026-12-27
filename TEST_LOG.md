@@ -12,9 +12,22 @@ A record of every time the reader met forms it had never seen, including the tim
 | Set | Date | Forms | Prompt | Values right | Forms with the right outcome | Result |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 26 Dec 2026 | U01 to U24 | 3 | 293/312 (93.9%) | 12/24 | **Failed** |
-| 2 | not run yet | N01 to N16 | 5 | | | |
+| 2 | 27 Dec 2026 | N01 to N16 | 5 | 380/380 (100%) | 16/16 | **Passed** |
 
-## Set 2: written before running
+## Set 2: passed
+
+Every value was right and nothing was held by mistake. Full results: [set-2-prompt-5.md](results/history/set-2-prompt-5.md).
+
+**What it shows.** The reader handles everyday forms in a layout it knows, including real-looking crossings-out.
+
+**What it does not show.** It says nothing about new layouts, and none of these forms had a mistake that should be
+held. Haiku's first read alone also got 380/380, so this set was too easy to tell whether the second read helps. Only
+4 of the 16 forms needed one, all because an ID was marked unclear.
+
+**Afterwards.** GPT-6 Luna read the same 16 forms alone, to compare the two models on forms neither had seen. It also
+got 380/380, for 18% less. This does not change the result above.
+
+**The plan, written and committed before it was run:**
 
 - **Forms:** 16 forms with 380 values, from a mock autumn term. The layout is one the reader has practised on, but
   the forms are new. So this tests everyday forms, not new layouts. All 16 should be accepted.

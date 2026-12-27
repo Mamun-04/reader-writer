@@ -1,0 +1,598 @@
+{
+ "extraction": {
+  "pages": [
+   {
+    "page": 1,
+    "pupil_id": {
+     "text": "P1005",
+     "clear": true
+    },
+    "tutor_id": {
+     "text": "T1004",
+     "clear": true
+    }
+   },
+   {
+    "page": 2,
+    "pupil_id": {
+     "text": "P1005",
+     "clear": true
+    },
+    "tutor_id": {
+     "text": "T1004",
+     "clear": true
+    }
+   }
+  ],
+  "subject": "English",
+  "month": "October",
+  "items": [
+   {
+    "label": "Week 1 - Effort and focus",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": "Satisfactory",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 1 - Completes classwork on time",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": "Good",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 1 - Joins in and asks questions",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": "Needs improvement",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 1 - Behaviour",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": "Good",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 1 - Understanding of topics",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": "Satisfactory",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 2 - Effort and focus",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": "Good",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 2 - Completes classwork on time",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": "Satisfactory",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 2 - Joins in and asks questions",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": "Needs improvement",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 2 - Behaviour",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": "Good",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 2 - Understanding of topics",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": "Satisfactory",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 3 - Effort and focus",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": "Satisfactory",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 3 - Completes classwork on time",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": "Satisfactory",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 3 - Joins in and asks questions",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": "Satisfactory",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 3 - Behaviour",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": "Good",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 3 - Understanding of topics",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": "Needs improvement",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 4 - Effort and focus",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": "Good",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 4 - Completes classwork on time",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": "Good",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 4 - Joins in and asks questions",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": "Satisfactory",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 4 - Behaviour",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": "Good",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 4 - Understanding of topics",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": "Satisfactory",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 5 - No lesson",
+    "kind": "tick_list",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "No lesson"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 5 - Effort and focus",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "blank"
+   },
+   {
+    "label": "Week 5 - Completes classwork on time",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "blank"
+   },
+   {
+    "label": "Week 5 - Joins in and asks questions",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "blank"
+   },
+   {
+    "label": "Week 5 - Behaviour",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "blank"
+   },
+   {
+    "label": "Week 5 - Understanding of topics",
+    "kind": "rating",
+    "scale_labels": [
+     "Excellent",
+     "Good",
+     "Satisfactory",
+     "Needs improvement",
+     "Poor"
+    ],
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "blank"
+   },
+   {
+    "label": "Week 1 - Topics taught",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "A Christmas Carol: Scrooge at the start"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 2 - Topics taught",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Finding evidence in a text"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 3 - Topics taught",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Inference: what the writer suggests"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 4 - Topics taught",
+    "kind": "topics",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Using commas and speech marks"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Week 5 - No lesson",
+    "kind": "tick_list",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "No lesson"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Reading test",
+    "kind": "test",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": {
+     "name": "Reading test",
+     "date": "13/10",
+     "score": 19.0,
+     "out_of": 40.0
+    },
+    "issue": "none"
+   },
+   {
+    "label": "Spelling test",
+    "kind": "test",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": null,
+    "test": {
+     "name": "Spelling test",
+     "date": "27/10",
+     "score": 12.0,
+     "out_of": 20.0
+    },
+    "issue": "none"
+   },
+   {
+    "label": "Areas to work on next month",
+    "kind": "tick_list",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": null,
+    "value_number": null,
+    "entries": [
+     "Ask for help when needed",
+     "Read more widely"
+    ],
+    "test": null,
+    "issue": "none"
+   },
+   {
+    "label": "Tutor comments",
+    "kind": "text",
+    "scale_labels": null,
+    "scale_max": null,
+    "value_text": "The pupil has settled in well and behaves politely in every lesson. They can find a quotation quickly but often stop there and do not explain what it shows about the character. In the reading test most marks were lost on the inference questions. They are quiet in discussions although their ideas are good when asked directly.",
+    "value_number": null,
+    "entries": null,
+    "test": null,
+    "issue": "none"
+   }
+  ],
+  "names_removed": [],
+  "text_contains_instructions": false,
+  "hard_to_read": false
+ },
+ "model": "gpt-6-luna",
+ "input_tokens": 8291,
+ "output_tokens": 4509
+}

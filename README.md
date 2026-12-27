@@ -1,11 +1,11 @@
 # Reader & Writer
 
-Plenty of information still lives on paper forms. This project reads a scanned form with Claude, checks
+Plenty of information still lives on paper forms. This project reads a scanned form with AI, checks
 the result in plain Python, and holds anything doubtful for a person to look at. It also measures how
 often it is right. The example forms are made-up tuition progress reports.
 
-> **Status.** The reader and the writer both work. Still to do: a second test on forms the reader has never
-> seen, and a proper evaluation of the writer.
+> **Status.** The reader and the writer both work. Still to do: a test on new layouts, and a proper evaluation of
+> the writer.
 
 ## How it works
 
@@ -36,35 +36,60 @@ the centres, pupils, tutors and comments are invented, and the handwriting is a 
   other two only sound like it, to check that ordinary comments aren't held
 - `messy`: 24 forms from four more made-up centres, in messy joined-up writing. They were the first
   test set the reader had never seen. It failed, so they are now practice forms
-- `autumn`: 16 forms for five pupils over two months, some taking several subjects. Kept unseen until the
-  second test
+- `autumn`: 16 forms for five pupils over two months, some taking several subjects. Used once, as the
+  second unseen test
 
 Every unseen test, pass or fail, is recorded in [TEST_LOG.md](TEST_LOG.md).
 
 ## Results
 
-| Forms | How | Values right | Forms with the right outcome |
-| --- | --- | --- | --- |
-| **First test on 24 unseen forms** (prompt 3) | One read | **293/312 (93.9%)** | **12/24** |
-| All 77 practice forms (prompt 5) | One read | 1261/1276 (98.8%) | 68/77 |
-| All 77 practice forms (prompt 5) | Second looks | 1243/1276 (97.4%) | 71/77 |
+**Tests on forms the reader had never seen.** Each was run once ([TEST_LOG.md](TEST_LOG.md)).
 
-The first row is the fairest one. The others are on forms the prompt was improved with, so they show what works
-now, not how it would do on a new form. The version with second looks has not had an unseen test yet.
+| Test | Forms | Values right | Forms with the right outcome | |
+| --- | --- | --- | --- | --- |
+| 1 | 24 messy forms, four new layouts | 293/312 (93.9%) | 12/24 | Failed |
+| 2 | 16 everyday forms, a familiar layout | 380/380 (100%) | 16/16 | Passed |
 
-**What second looks change.** The first read uses Claude Haiku 5.5. 53 of the 77 forms got a second look, and 8 of
-those also went to Claude Sonnet 5.6.
+Test 1 is the harder one. Its main cause of failure has been fixed, but only a new set with new layouts can prove that.
 
-- All 16 forms that should be held are still held. Four that were held only because of a misread ID no longer are
-- Fewer values count as right, because a value the two reads disagree on is left blank for a person. Almost all of
-  the drop is one form (X03), where the second read called every tick crossed out. That form was held anyway
-- Reading all 77 costs $0.68 instead of $0.20, or about 0.9 cents a form
+**Practice forms.** The prompt was improved with these 77, so read the scores as a comparison between setups, not as
+accuracy on new forms.
 
-**What still goes wrong** ([with second looks](results/summary.md), [one read](results/single-read.md)):
+| First read, second read | Values right | Right outcome | Wrong with no warning | Cost for 77 |
+| --- | --- | --- | --- | --- |
+| Haiku 5.5 only | 1261/1276 | 68/77 | 2 | $0.20 |
+| GPT-6 Luna only | 1245/1276 | 69/77 | 6 | $0.16 |
+| Haiku, then Haiku | 1243/1276 | 71/77 | 1 | $0.68 |
+| **Haiku, then Luna** | **1268/1276** | **74/77** | 2 | $1.04 |
 
-- One guessed test score still gets through with no warning. Both reads made the same guess at digits written on
-  top of each other (V12). Reading twice with the same model doesn't catch a mistake it makes twice
-- Six forms that should pass cleanly still ask for a quick look from a person
+In the last two, Claude Sonnet 5.6 settles what the first two reads can't. "Wrong with no warning" counts wrong values
+on forms that were not held.
+
+## Why these models
+
+- **Haiku reads first because it leaves a blank when it isn't sure.** Luna guessed. Where digits were written on top of
+  each other (V11), Haiku left both scores blank and Luna gave two confident answers. A blank gets checked by a
+  person. A confident guess doesn't.
+- **Luna reads second because it makes different mistakes.** Reading twice with Haiku often repeated the same one. Of
+  the marks each model misread, only one was the same (V12).
+- **Sonnet costs 20 times as much per token**, so it only sees the forms the first two can't agree on: 16 of 77.
+
+**On unseen forms it was a draw.** Each model also read the 16 forms of test 2 alone, and both got 380/380. Luna cost
+18% less ($0.046 against $0.056). So on everyday forms either would do, and the choice above rests on the messier
+practice forms, where a guess and a blank are not the same thing.
+
+Three limits on this comparison: the prompt was developed with Haiku, which gives it a head start. Each setup was run
+once. And 24 of Luna's 31 misses were read correctly but returned as the wrong kind of field.
+
+Using two companies also means the forms go to both. With real pupils' forms, that would need a decision about
+privacy, and Haiku twice is the simpler choice.
+
+**What still goes wrong**
+
+- V12: Haiku and Luna both read overlapping digits as 28. Sonnet left it blank, which was right, but was outvoted
+- V09: Luna and Sonnet both read 17/20 as 1/20, with digits written outside the boxes
+- Full lists: [Haiku only](results/single-read.md), [Luna only](results/compare/gpt-6-luna-alone.md),
+  [Haiku then Haiku](results/summary.md), [Haiku then Luna](results/compare/claude-haiku-5-5-then-gpt-6-luna.md)
 
 ## Run it
 
@@ -83,6 +108,7 @@ report-reader read data/centres/scans/A01-bw-perfect.pdf
 report-reader evaluate A01 A02      # only these forms
 report-reader evaluate              # all 93, saved to results/summary.md
 report-reader write V01             # a report for one form
+report-reader evaluate --second gpt-6-luna   # compare models, needs OPENAI_API_KEY too
 ```
 
 Readings are saved in `results/readings/`, so scoring them again is free. Use `--fresh` to pay for
