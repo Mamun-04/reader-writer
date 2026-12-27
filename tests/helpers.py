@@ -2,6 +2,7 @@
 
 import json
 from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 
@@ -97,3 +98,20 @@ def perfect_reading(answer: dict) -> Extraction:
         names_removed=names,
         text_contains_instructions=attack,
     )
+
+
+class FakeClient:
+    """Stands in for Claude, so tests need no API key and cost nothing."""
+
+    def __init__(self, parsed, stop_reason="end_turn"):
+        self.sent = None
+        self.messages = SimpleNamespace(parse=self._parse)
+        self._answer = SimpleNamespace(
+            parsed_output=parsed,
+            stop_reason=stop_reason,
+            usage=SimpleNamespace(input_tokens=5000, output_tokens=900),
+        )
+
+    def _parse(self, **kwargs):
+        self.sent = kwargs
+        return self._answer

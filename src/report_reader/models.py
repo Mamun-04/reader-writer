@@ -70,6 +70,27 @@ class Reading(BaseModel):
     output_tokens: int
 
 
+# ---- What the writer returns for one checked form ----
+
+
+class Report(BaseModel):
+    """A short progress report for a parent."""
+
+    headline: str = Field(description="One short, warm sentence that sums up the month.")
+    summary: str = Field(description="Four to six short sentences about how the month went.")
+    strengths: list[str] = Field(description="Two or three things that went well.")
+    next_steps: list[str] = Field(description="Only what the facts say to work on. Can be empty.")
+
+
+class Draft(BaseModel):
+    """One call to the writer: the report and what it used."""
+
+    report: Report
+    model: str
+    input_tokens: int
+    output_tokens: int
+
+
 # ---- What the centre already knows ----
 
 

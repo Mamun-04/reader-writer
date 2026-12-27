@@ -13,7 +13,10 @@ def collect_facts(result: CheckResult) -> list[str]:
             facts.append(f"{item.label}: {item.value_text}")
 
         if item.kind == "number" and item.value_number is not None:
-            facts.append(f"{item.label}: {item.value_number:g}")
+            fact = f"{item.label}: {item.value_number:g}"
+            if item.scale_max is not None:
+                fact += f"/{item.scale_max:g}"
+            facts.append(fact)
 
         if item.kind == "test" and item.test and item.test.score is not None:
             if item.test.out_of is not None:

@@ -1,4 +1,4 @@
-"""Command line: `report-reader read form.pdf` and `report-reader evaluate`."""
+"""Command line: `report-reader read form.pdf`, `write V01` and `evaluate`."""
 
 import argparse
 import sys
@@ -7,8 +7,28 @@ from pathlib import Path
 import anthropic
 
 from .config import FAST_MODEL, cost_usd
-from .evaluate import evaluate, summary
+from .evaluate import checked_form, evaluate, summary
+from .facts import collect_facts
+from .models import Outcome, Severity
 from .reader import ReadError, read_form
+from .writer import WriteError, report_text, write_report
+
+
+def write(root: Path, name: str) -> int:
+    """Print a report for one mock form. A held form gets no report."""
+    form, result = checked_form(root, name)
+    print(f"{form}: {result.outcome}\n")
+    if result.outcome == Outcome.HOLD_FOR_REVIEW:
+        print("Held for a person, so no report was written:")
+        for flag in result.flags:
+            if flag.severity == Severity.HOLD:
+                print(f"- {flag.detail}")
+        return 0
+    draft = write_report(collect_facts(result))
+    print(report_text(draft.report))
+    cost = cost_usd(draft.model, draft.input_tokens, draft.output_tokens)
+    print(f"\n{draft.model}, ${cost:.4f}", file=sys.stderr)
+    return 0
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -18,6 +38,10 @@ def main(argv: list[str] | None = None) -> int:
     read = commands.add_parser("read", help="read one PDF and print the result")
     read.add_argument("pdf", type=Path)
     read.add_argument("--model", default=FAST_MODEL)
+
+    report = commands.add_parser("write", help="write a report for one mock form")
+    report.add_argument("form", help="a form name or the start of one, such as V01")
+    report.add_argument("--root", type=Path, default=Path.cwd(), help="folder holding data/")
 
     score = commands.add_parser("evaluate", help="score the reader on the mock forms")
     score.add_argument("only", nargs="*", help="form names or prefixes, such as A01 or V")
@@ -34,11 +58,16 @@ def main(argv: list[str] | None = None) -> int:
             cost = cost_usd(reading.model, reading.input_tokens, reading.output_tokens)
             print(f"{reading.model}, ${cost:.4f}", file=sys.stderr)
             return 0
+        if args.command == "write":
+            return write(args.root, args.form)
         if args.offline and args.fresh:
             parser.error("--offline and --fresh can't be used together")
         results, skipped = evaluate(args.root, args.only, args.offline, args.fresh, args.single)
     except (ReadError, anthropic.AnthropicError) as error:
         print(f"Could not read the form: {error}", file=sys.stderr)
+        return 1
+    except (WriteError, FileNotFoundError) as error:
+        print(f"Could not write the report: {error}", file=sys.stderr)
         return 1
     except NotImplementedError as error:
         print(f"{error} is not written yet.", file=sys.stderr)

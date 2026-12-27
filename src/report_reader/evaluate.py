@@ -82,6 +82,17 @@ def read_and_check(
     return result.cleaned, result
 
 
+def checked_form(root: Path, name: str) -> tuple[str, CheckResult]:
+    """Read and check the first mock form whose name starts with `name`, reusing saved readings."""
+    for pack in PACKS:
+        folder = root / "data" / pack
+        for pdf in sorted((folder / "scans").glob(f"{name}*.pdf")):
+            register = Register.model_validate_json((folder / "register.json").read_text())
+            reads = SavedReads(pdf, root / "results" / "readings", offline=False, fresh=False)
+            return pdf.stem, gated_read(reads, register)
+    raise FileNotFoundError(f"No mock form starts with {name}")
+
+
 def evaluate(
     root: Path, only: list[str], offline: bool = False, fresh: bool = False, single: bool = False
 ) -> tuple[list[FormResult], list[str]]:

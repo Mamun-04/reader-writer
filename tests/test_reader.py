@@ -1,29 +1,12 @@
 """read_form is tested with a fake client, so no test needs an API key or costs anything."""
 
 import base64
-from types import SimpleNamespace
 
 import pytest
-from helpers import form
+from helpers import FakeClient, form
 
 from report_reader.models import Extraction
 from report_reader.reader import ReadError, read_form
-
-
-
-class FakeClient:
-    def __init__(self, parsed, stop_reason="end_turn"):
-        self.sent = None
-        self.messages = SimpleNamespace(parse=self._parse)
-        self._answer = SimpleNamespace(
-            parsed_output=parsed,
-            stop_reason=stop_reason,
-            usage=SimpleNamespace(input_tokens=5000, output_tokens=900),
-        )
-
-    def _parse(self, **kwargs):
-        self.sent = kwargs
-        return self._answer
 
 
 @pytest.fixture
