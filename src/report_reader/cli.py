@@ -11,6 +11,7 @@ from .evaluate import checked_form, evaluate, summary
 from .facts import collect_facts
 from .models import Outcome, Severity
 from .reader import ReadError, read_form
+from .report_checks import unknown_numbers
 from .writer import WriteError, report_text, write_report
 
 
@@ -24,8 +25,15 @@ def write(root: Path, name: str) -> int:
             if flag.severity == Severity.HOLD:
                 print(f"- {flag.detail}")
         return 0
-    draft = write_report(collect_facts(result))
-    print(report_text(draft.report))
+    facts = collect_facts(result)
+    draft = write_report(facts)
+    text = report_text(draft.report)
+    print(text)
+    unknown = unknown_numbers(text, facts)
+    if unknown:
+        print(f"\nHELD: not on the form: {', '.join(unknown)}. A person must check this report.")
+    else:
+        print("\nChecked: every number in the report is on the form.")
     cost = cost_usd(draft.model, draft.input_tokens, draft.output_tokens)
     print(f"\n{draft.model}, ${cost:.4f}", file=sys.stderr)
     return 0

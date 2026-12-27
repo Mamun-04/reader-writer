@@ -4,8 +4,8 @@ Plenty of information still lives on paper forms. This project reads a scanned f
 the result in plain Python, and holds anything doubtful for a person to look at. It also measures how
 often it is right. The example forms are made-up tuition progress reports.
 
-> **Status: in progress.** The reader, checks, second reads, scoring and evaluation work. The writer, which
-> will turn a checked form into a short report, is still to come.
+> **Status.** The reader and the writer both work. Still to do: a second test on forms the reader has never
+> seen, and a proper evaluation of the writer.
 
 ## How it works
 
@@ -16,6 +16,11 @@ often it is right. The example forms are made-up tuition progress reports.
 3. **Look again if needed.** A clean form is read once by a small, cheap model. A doubtful one is
    read again, and a stronger model settles disagreements ([gate.py](src/report_reader/gate.py)).
 4. **Decide.** Each form is accepted, accepted with flags, or held for a person.
+5. **Write.** Code turns an accepted form into a list of facts ([facts.py](src/report_reader/facts.py)). Claude
+   writes a short report for a parent from those facts, and never sees the scan. A held form gets no report
+   ([writer.py](src/report_reader/writer.py)).
+6. **Check the report.** Code looks up every number in the report. If one is not on the form, the report is held
+   ([report_checks.py](src/report_reader/report_checks.py)).
 
 The model never decides whether its own answer is good enough. That is the job of the checks.
 
@@ -75,6 +80,7 @@ The tests and `--offline` need no API key. To read forms, set `ANTHROPIC_API_KEY
 report-reader read data/centres/scans/A01-bw-perfect.pdf
 report-reader evaluate A01 A02      # only these forms
 report-reader evaluate              # all 77, saved to results/summary.md
+report-reader write V01             # a report for one form
 ```
 
 Readings are saved in `results/readings/`, so scoring them again is free. Use `--fresh` to pay for
@@ -92,3 +98,5 @@ docker run --rm report-reader
 - Font handwriting is easier to read than real handwriting, so expect lower scores on real forms.
 - The prompt was developed against forms like these. They work as a regression test, not as proof
   of accuracy on forms it has never seen.
+- The writer has not been measured the way the reader has. It can leave out a low rating, and nothing checks for
+  that yet. The number check only sees digits, so it would miss a wrong number written as a word.
