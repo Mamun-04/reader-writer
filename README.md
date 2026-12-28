@@ -67,14 +67,14 @@ on forms that were not held.
 
 ## Why these models
 
-- **Haiku reads first because it leaves a blank when it isn't sure.** Luna guessed. Where digits were written on top of
+- Haiku reads first because it leaves a blank when it isn't sure. Luna guessed. Where digits were written on top of
   each other (V11), Haiku left both scores blank and Luna gave two confident answers. A blank gets checked by a
   person. A confident guess doesn't.
-- **Luna reads second because it makes different mistakes.** Reading twice with Haiku often repeated the same one. Of
+- Luna reads second because it makes different mistakes. Reading twice with Haiku often repeated the same one. Of
   the marks each model misread, only one was the same (V12).
-- **Sonnet costs 20 times as much per token**, so it only sees the forms the first two can't agree on: 16 of 77.
+- Sonnet costs 20 times as much per token, so it only sees the forms the first two can't agree on: 16 of 77.
 
-**On unseen forms it was a draw.** Each model also read the 16 forms of test 2 alone, and both got 380/380. Luna cost
+On unseen forms it was a draw. Each model also read the 16 forms of test 2 alone, and both got 380/380. Luna cost
 18% less ($0.046 against $0.056). So on everyday forms either would do, and the choice above rests on the messier
 practice forms, where a guess and a blank are not the same thing.
 
